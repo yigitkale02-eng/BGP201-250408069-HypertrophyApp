@@ -386,5 +386,9 @@
   "weighted-crunch": {
     "bytes": 515602,
     "sha256": "94ca8aa1346a66ec4477be3dd6f4d276b82fd6d27460029a36c36af0bc75eef5"
+  },
+  "legend-incline": {
+    "bytes": 5002873,
+    "sha256": "15c0811fc9353d13349df8478778ad2fb4bca8472cf60a148e1de42d9ef7273c"
   }
 }

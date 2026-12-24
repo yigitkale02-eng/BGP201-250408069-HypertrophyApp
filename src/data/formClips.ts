@@ -2,6 +2,7 @@
 import type { ImageSourcePropType } from 'react-native';
 import ids from './formIds.json';
 const clips: Record<string, {source: number | string; poster: ImageSourcePropType}> = {
+  'legend-incline': {source:require('../../assets/forms/legend-incline.mp4'),poster:require('../../assets/forms/legend-incline.jpg')},
   '45-degree-leg-press-calf-raise': { source: require('../../assets/forms/45-degree-leg-press-calf-raise.mp4'), poster: require('../../assets/forms/45-degree-leg-press-calf-raise.jpg') },
   'abdominal-barbell-rollouts': { source: require('../../assets/forms/abdominal-barbell-rollouts.mp4'), poster: require('../../assets/forms/abdominal-barbell-rollouts.jpg') },
   'alternating-standing-dumbbell-curl': { source: require('../../assets/forms/alternating-standing-dumbbell-curl.mp4'), poster: require('../../assets/forms/alternating-standing-dumbbell-curl.jpg') },

@@ -34,7 +34,7 @@ function Viewer({ ex, height, female }: Props & { female: boolean }) {
     [busy, wait] = useState(false),
     [error, report] = useState(''),
     [attempt, increment] = useState(0),
-    [mode, select] = useState<Mode>(local && sameModel ? 'hd' : female && women ? 'preview' : 'model');
+    [mode, select] = useState<Mode>(local && sameModel ? 'hd' : !female && clip ? 'remote' : (female ? women : video) ? 'preview' : 'model');
   useEffect(() => {
     let live = true;
     if (Platform.OS !== 'web')
@@ -105,7 +105,7 @@ function Viewer({ ex, height, female }: Props & { female: boolean }) {
       : start === 'remote'
         ? 'Video · ' + clip?.mb + ' MB'
         : 'Formu izle';
-  const label = mode === 'hd' ? 'HD 720p · Çevrimdışı' : mode === 'own' ? 'Kişisel klip' : 'wger · ' + clip?.mb + ' MB';
+  const label = mode === 'hd' ? id==='machine_incline_press'?'1080p · Goulart · CC BY-SA':'HD 720p · Çevrimdışı' : mode === 'own' ? 'Kişisel klip' : 'wger · ' + clip?.mb + ' MB';
   const archive = mode === 'hd' || mode === 'remote' || mode === 'own';
   const tabs: [Mode, string][] = [['model', female ? 'Kadın modeli' : 'Erkek modeli']];
   if (local && sameModel) tabs.push(['hd', 'HD form']);

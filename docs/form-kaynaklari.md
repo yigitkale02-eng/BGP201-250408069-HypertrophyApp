@@ -4,7 +4,7 @@ Aynı ana hareketi kullanan varyasyonlar ortak kaynak içerebilir. Klipler ve ba
 
 | Hareket | Çevrimdışı HD | Kadın sporcu | Genel kaynak | wger |
 |---|---|---|---|---|
-| Incline Chest Press Machine | — | [İzle](https://www.youtube.com/watch?v=vcLMdnlhqB0) | — | [İzle](https://wger.de/media/exercise-video/1773/616c91f9-2970-4632-958f-a41a4a699bdd.MP4) |
+| Incline Chest Press Machine | [male](../assets/forms/legend-incline.mp4) | [İzle](https://www.youtube.com/watch?v=vcLMdnlhqB0) | — | [İzle](https://wger.de/media/exercise-video/1773/616c91f9-2970-4632-958f-a41a4a699bdd.MP4) |
 | Smith Machine Incline Bench Press | — | [İzle](https://www.youtube.com/watch?v=QUDq7dcBvp4) | [İzle](https://www.youtube.com/watch?v=yFQshytandQ) | — |
 | Incline Bench Press | [male](../assets/forms/incline-bench-press.mp4) | — | [İzle](https://www.youtube.com/watch?v=98HWfiRonkE) | [İzle](https://wger.de/media/exercise-video/538/1add5513-4c51-49d1-affe-e8ccfc6a4526.mp4) |
 | Dumbbell Incline Chest Press | [male](../assets/forms/incline-dumbbell-bench-press.mp4) | [İzle](https://www.youtube.com/watch?v=wLH4fZdBnc8) | [İzle](https://www.youtube.com/watch?v=8fXfwG4ftaQ) | [İzle](https://wger.de/media/exercise-video/537/e8987644-a057-43e4-a404-b9794dfe23ad.mp4) |

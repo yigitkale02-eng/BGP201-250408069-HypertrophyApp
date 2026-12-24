@@ -137,5 +137,6 @@
   "wger-135": "pec-dec",
   "wger-139": "machine-reverse-fly",
   "wger-146": "45-degree-leg-press-calf-raise",
-  "wger-158": "v-bar-pull-down"
+  "wger-158": "v-bar-pull-down",
+  "machine_incline_press": "legend-incline"
 }

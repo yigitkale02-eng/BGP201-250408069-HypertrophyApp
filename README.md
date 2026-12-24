@@ -92,6 +92,8 @@ npx expo export --platform android --platform ios --output-dir .expo/verify
 
 ## Kaynaklar ve medya
 
+- Ek çevrimdışı video [Legend Incline Bench Press](https://wger.de/media/exercise-video/1773/616c91f9-2970-4632-958f-a41a4a699bdd.MP4) · Goulart / wger · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). MP4 özgün dosyadır, kapak görseli videodan alınmıştır.
+
 - [Ağırsağlam uygulama tanıtımı](https://www.agirsaglam.com/fitness-uygulama/) ve [App Store sayfası](https://apps.apple.com/tr/app/id1580231861) ile paylaşılan ekran kayıtları arayüz ve iş akışı referanslarıdır. KaleFit bağımsız bir ders projesidir.
 - [Free Exercise DB](https://github.com/yuhonas/free-exercise-db) egzersiz verileri, İngilizce açıklamalar ve görsel çiftleri sağlar. Bazı görseller için internet gerekir.
 - [wger REST API](https://wger.de/api/v2/exerciseinfo/?limit=40&language=2) liste verisi sağlar. 81 video bağlantısının eser, üretici ve lisans bilgileri [hareket dizininde](docs/hareketler.md) bulunur. Bağlantılar zamanla değişebilir.

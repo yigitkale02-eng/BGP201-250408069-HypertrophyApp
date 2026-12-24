@@ -10,7 +10,7 @@ import { ExerciseGuide } from '../components/ExerciseGuide';
 import { FormModel } from '../components/FormModel';
 import { FormPlayer, YoutubeForm } from '../components/FormPlayer';
 import { localForm } from '../data/formClips';
-import { clipModel, womenForm } from '../services/formVideo';
+import { clipModel, womenForm, formLink, remoteForm } from '../services/formVideo';
 import { Media, heatFor, rearView } from '../components/ExerciseMedia';
 import { Atlas } from '../components/Atlas';
 import { useCatalog } from '../hooks/useCatalog';
@@ -87,7 +87,8 @@ export default function BrowseScreen() {
                 const h = Math.max(110, height - (e.name.length > 25 ? 306 : 280));
                 const hd = clipModel(e.id) === atlasModel ? localForm(e.id) : null;
                 const playing = i === index && !panel;
-                const trainer = atlasModel === 'female' ? womenForm(e.id) : undefined;
+                const trainer = atlasModel === 'female' ? womenForm(e.id) : formLink(e.id);
+                const clip=atlasModel==='male'?remoteForm(e.id,e.formClip):undefined;
                 const label =
                   atlasModel === 'female'
                     ? womenForm(e.id)
@@ -107,16 +108,16 @@ export default function BrowseScreen() {
                         key={e.id + retry}
                         source={hd.source}
                         height={h - 48}
-                        label="HD 720p"
+                        label={e.id==='machine_incline_press'?'1080p · Goulart · CC BY-SA':'HD 720p'}
                         retry={() => attempt((n) => n + 1)}
                       />
-                    ) : playing && trainer ? (
+                    ) : playing && clip ? <FormPlayer key={e.id+retry} source={clip.url} height={h-48} label={'wger · '+clip.author+' · CC BY-SA'} retry={()=>attempt(n=>n+1)}/> : playing && trainer ? (
                       stream === e.id ? (
                         <YoutubeForm link={trainer} height={h - 48} />
                       ) : (
                         <Pressable
                           accessibilityRole="button"
-                          accessibilityLabel="Kadın eğitmen videosunu oynat"
+                          accessibilityLabel={label}
                           style={U.center}
                           onPress={() => setStream(e.id)}
                         >
@@ -134,7 +135,7 @@ export default function BrowseScreen() {
                               },
                             ]}
                           >
-                            <Text style={U.label}>▶ Kadın eğitmen</Text>
+                            <Text style={U.label}>▶ {label}</Text>
                           </View>
                         </Pressable>
                       )
