@@ -1,0 +1,4436 @@
+{
+  "smith_incline": {
+    "video": "yFQshytandQ",
+    "kinetic": "63fcfee2-6944-480b-a861-08a7f2bb8531"
+  },
+  "incline_bb": {
+    "video": "98HWfiRonkE",
+    "kinetic": "1d43bc87-0c78-4e48-b9a8-339caccab2ca"
+  },
+  "incline_db": {
+    "video": "8fXfwG4ftaQ",
+    "kinetic": "18a90d51-558e-4595-a721-19fa9fa68e06"
+  },
+  "db-Decline_Push-Up": {
+    "video": "dcV-ATSeryA",
+    "kinetic": "117e367e-f144-482e-b194-b9e16460c648"
+  },
+  "pec_deck": {
+    "video": "fgXSA2-o0NM",
+    "kinetic": "4aba0e31-4c5b-45d3-b32b-1bc3480b06c7"
+  },
+  "cable_fly": {
+    "video": "50BDseX8lTY",
+    "kinetic": "38727539-abb7-47a9-95f3-f4043d91d999"
+  },
+  "kf-deficitpushup": {
+    "video": "kdOh9nQmioQ"
+  },
+  "kf-spotopress": {
+    "video": "ydJEnuvvgNU"
+  },
+  "db-Single-Arm_Push-Up": {
+    "video": "8Thi-CST9yk",
+    "kinetic": "ddc39f9d-a25e-4a55-9c5e-51558aa92dcc"
+  },
+  "kf-doublepausebenchpress": {
+    "video": "O4o5wJbpZqI"
+  },
+  "kf-pinbenchpress": {
+    "video": "h26Sznl4Abk"
+  },
+  "kf-pausebenchpress": {
+    "video": "sPztihNMB0w"
+  },
+  "chest_press": {
+    "video": "CqSa88orYIc",
+    "kinetic": "a679cb2b-7a29-4f59-9e5e-7faf06664e6d"
+  },
+  "kf-kneepushup": {
+    "video": "lFR1GWy1Dcs"
+  },
+  "kf-declinechestpressmachine": {
+    "video": "xK9zpXvjFUg",
+    "kinetic": "46c9feca-18ed-450f-8397-f96b73761176"
+  },
+  "flat_bench": {
+    "video": "hWbUlkb5Ms4",
+    "kinetic": "d586b5aa-c2f4-4cb5-8038-d10b03c3b763"
+  },
+  "kf-singlearmdumbbellchestpress": {
+    "video": "SrrZF7-1Cbo",
+    "kinetic": "d2c1bc9f-9e3c-415a-8ab6-ffda8c100e74"
+  },
+  "push_up": {
+    "video": "HHRDXEG1YCU",
+    "kinetic": "b3fe5199-037e-4c0e-af10-f8c00e78050e"
+  },
+  "db-Plyo_Push-up": {
+    "video": "hDP-oskzYUs",
+    "kinetic": "ec97abf6-5940-4208-9714-cb2addbe8dc1"
+  },
+  "kf-handreleasepushup": {
+    "video": "kfnMuP5JgIw"
+  },
+  "db-Incline_Push-Up": {
+    "video": "49jfZ_z7-us",
+    "kinetic": "0598c242-49d9-4889-b663-78433cbc9eae"
+  },
+  "band_pushup": {
+    "video": "bhWJO7ROhpY"
+  },
+  "kf-barbellfloorpress": {
+    "video": "tK01048YImw"
+  },
+  "smith_flat": {
+    "video": "CqSa88orYIc",
+    "kinetic": "e62eee5f-5f31-4a9a-8b88-9e4b0ef94e5e"
+  },
+  "db_bench": {
+    "video": "1V3vpcaxRYQ",
+    "kinetic": "040c3ef8-9101-4d01-a6e0-262695aefa9f"
+  },
+  "kf-larsenpress": {
+    "video": "QO3VSs93v0A"
+  },
+  "db-Dumbbell_Floor_Press": {
+    "video": "UBmpZ7l5Nlk",
+    "kinetic": "d6afecc6-9ada-4641-a2af-8be40640a248"
+  },
+  "kf-glutebridgedumbbellfloorpress": {
+    "video": "htCbv-AamrE"
+  },
+  "kf-inclinekneepushup": {
+    "video": "TdaVgnWOPY0"
+  },
+  "kf-weighteddips": {
+    "video": "IUpu0oK_lxI"
+  },
+  "chest_dip": {
+    "video": "l5d_LyuaWKk",
+    "kinetic": "a9107762-bcb4-4de9-a4ce-600fb717dca9"
+  },
+  "kf-machineassisteddips": {
+    "video": "sdp7ya_G52I"
+  },
+  "kf-singlearmlandmineoverheadpress": {
+    "video": "JUwKEVtY-gM"
+  },
+  "kf-dumbbellzpress": {
+    "video": "pCdBHuPw9cg"
+  },
+  "kf-dumbbelloverheadpress": {
+    "video": "k6tzKisR3NY",
+    "kinetic": "d609bdf6-3be2-4206-9198-095e33fffbf8"
+  },
+  "arnold_press": {
+    "video": "6K_N9AGhItQ",
+    "kinetic": "774fd9ba-a8cd-4acf-9dbb-9d6be2383970"
+  },
+  "kf-smithmachineoverheadpress": {
+    "video": "kYZ0aUEzgEQ",
+    "kinetic": "637cb83c-0cbd-409d-8993-0839b899c6d2"
+  },
+  "machine_shoulder": {
+    "video": "RwheHIggxps",
+    "kinetic": "bec3123a-b17d-42b7-a30e-75c6354978eb"
+  },
+  "kf-feetelevatedpikepushup": {
+    "video": "8URA3YSur2M"
+  },
+  "kf-singlearmdumbbellshoulderpress": {
+    "video": "lcaWpewC3Wg",
+    "kinetic": "7b00959c-83f9-47f7-9066-f10aa787a195"
+  },
+  "barbell_ohp": {
+    "video": "4LBVP2Oe7fg",
+    "kinetic": "eb5423a2-e3d3-4cfe-a6d9-c12ba3fcfe97"
+  },
+  "kf-pinoverheadpress": {
+    "video": "CiGtP8zGgy8"
+  },
+  "db_shoulder_press": {
+    "video": "k6tzKisR3NY",
+    "kinetic": "d609bdf6-3be2-4206-9198-095e33fffbf8"
+  },
+  "kf-handstandpushup": {
+    "video": "Dg0WeX3Ky1A"
+  },
+  "z_press": {
+    "video": "zIOTYPL6o4Q"
+  },
+  "db-Push_Press": {
+    "video": "Hqxjk5Z35SM",
+    "kinetic": "f4ff15b1-fce1-4233-bd51-801ce06471f8"
+  },
+  "kf-dumbbellpushpress": {
+    "video": "3bmP_zRZHgY"
+  },
+  "kf-pikepushup": {
+    "video": "XckEEwa1BPI"
+  },
+  "kf-singlearmdumbbellpushpress": {
+    "video": "8KRLMzySL_8"
+  },
+  "kf-singlearmbandedohp": {
+    "video": "rtqZLw8IeyU"
+  },
+  "kf-bandedoverheadpress": {
+    "video": "0rLjkQweIDg",
+    "kinetic": "922d6e17-8b62-4661-9534-bfc236f21f30"
+  },
+  "kf-cablefrontraise": {
+    "video": "KjqHI59JizY",
+    "kinetic": "0e67aca8-5133-4307-82b9-3a99605bcaec"
+  },
+  "kf-dumbbellfrontraise": {
+    "video": "-t7fuZ0KhDA",
+    "kinetic": "cb6252e6-88b5-48b7-8204-0c427c64932c"
+  },
+  "kf-dumbbellpowerraise": {
+    "video": "CruostSBlec",
+    "variant": "Power Raise için öne kaldırışın temel biçimi"
+  },
+  "kf-dumbbelluprightrow": {
+    "video": "Fsc86d_JIXI"
+  },
+  "lateral_raise": {
+    "video": "Kl3LEzQ5Zqs",
+    "kinetic": "95d63886-d777-414e-b6fd-89a09f251b91"
+  },
+  "kf-chestsupporteddumbbelllateralraise": {
+    "video": "LFadnnqQ8Co"
+  },
+  "kf-cableuprightrow": {
+    "video": "ueU1cra8lA0"
+  },
+  "cable_lateral": {
+    "video": "f_OGBg2KxgY",
+    "kinetic": "df22c721-0468-4d77-b56b-181e3b994b36"
+  },
+  "band_lateral_raise": {
+    "video": "MZLeQnL_9AY"
+  },
+  "kf-hangpowercleanpushpress": {
+    "video": "KB1TJtyA71E"
+  },
+  "kf-dumbbellthruster": {
+    "video": "1KYPZ-Jzo3w"
+  },
+  "kf-hangpowersnatchaboveknee": {
+    "video": "z1j2QMBJF6c",
+    "variant": "Askıdan koparma örneği. Başlangıç yüksekliği farklı olabilir."
+  },
+  "kf-devilpress": {
+    "video": "ghacPZ9fuFU"
+  },
+  "kf-hangcleanaboveknee": {
+    "video": "WCdhjfg7fv4",
+    "kinetic": "012ca1e3-84a0-49e8-92f5-257c0b600066"
+  },
+  "kf-hangpowercleanaboveknee": {
+    "video": "LY1PLioYVto",
+    "variant": "Askıdan güç çekişi örneği. Başlangıç yüksekliği değişebilir."
+  },
+  "db-Power_Clean": {
+    "video": "E2z5zK5V-MM",
+    "kinetic": "c6c15875-49a4-4a9e-975d-8c4cc2cc9b31"
+  },
+  "kf-singlearmdbhangclean": {
+    "video": "uLSwoSPhmqI"
+  },
+  "kf-dumbbellsnatch": {
+    "video": "R0mhHuVrLHA"
+  },
+  "kf-burpee": {
+    "video": "O3cfsO0WQ2E"
+  },
+  "kf-singlearmdbhangpowercleanpushpress": {
+    "video": "xjEbZDoscUc"
+  },
+  "db-Barbell_Ab_Rollout": {
+    "video": "O-d6HC9gLcw",
+    "kinetic": "5f0bdce6-6be1-4cb2-ba44-73547fdd587c"
+  },
+  "kf-dragonflysitups": {
+    "video": "EmtFxG2mIZ4"
+  },
+  "ab_wheel_rollout": {
+    "video": "kMjbpumsN9U",
+    "kinetic": "5747bc8e-4013-4852-958c-8c1392faf3bc"
+  },
+  "kf-ghdsitup": {
+    "video": "pMS2dU0FuPk"
+  },
+  "db-Rope_Crunch": {
+    "video": "b9FJ4hIK3pI",
+    "kinetic": "70b22253-51fb-4ad3-8fdc-74cd77d7066c"
+  },
+  "kf-alternatingvups": {
+    "video": "dJIaE6sQ6vk"
+  },
+  "db-Sit-Up": {
+    "video": "pCX65Mtc_Kk",
+    "kinetic": "84d240d5-1379-4c43-8ca2-eff0c271fea9"
+  },
+  "kf-curlup": {
+    "video": "lsWQ0XpiNkE"
+  },
+  "kf-hollowhold": {
+    "video": "wFwDgJxNHJI"
+  },
+  "plank": {
+    "video": "pvIjsG5Svck",
+    "kinetic": "e415dbf1-eb35-4d84-a126-bf4b4f3bb295"
+  },
+  "kf-crunch": {
+    "video": "AREJ8xla1dA"
+  },
+  "reverse_crunch": {
+    "video": "gAyTBB4lm3I",
+    "kinetic": "689fc233-6e6f-441c-9bb6-886cb3995fbe"
+  },
+  "dead_bug": {
+    "video": "g_BYB0R-4Ws",
+    "kinetic": "66e9349c-4c36-4b74-a5a6-4448af654e64"
+  },
+  "kf-stabilityballplank": {
+    "video": "7f_htgPOAYQ"
+  },
+  "kf-turkishgetup": {
+    "video": "ZutpEZ2B7Uc"
+  },
+  "kf-hangingkneeraise": {
+    "video": "O7iDA3ory-w"
+  },
+  "kf-lsit": {
+    "video": "_HbccxgnCg0"
+  },
+  "kf-toestobar": {
+    "video": "UmWDstJQz9Y"
+  },
+  "kf-duallegliftover": {
+    "video": "odUkF_JVmhg"
+  },
+  "db-Mountain_Climbers": {
+    "video": "hZb6jTbCLeE",
+    "kinetic": "fe52468c-e55d-4773-a490-92061c70b1e3"
+  },
+  "kf-highknees": {
+    "video": "HmPKrk2anCg"
+  },
+  "kf-lyinglegraise": {
+    "video": "U4L_6JEv9Jg",
+    "kinetic": "1c1074ec-89db-468b-9e76-e994f11f1ae3"
+  },
+  "db-Flutter_Kicks": {
+    "video": "ANVdMDaYRts",
+    "kinetic": "cf65dab9-777a-4bf0-9b1a-22d21e3bd76b"
+  },
+  "kf-bandedpallofhold": {
+    "video": "pzoRrxQLbKk",
+    "variant": "Lastikle Pallof örneği"
+  },
+  "kf-cablepallofhold": {
+    "video": "AV4vW89ok5g"
+  },
+  "kf-feetelevatedsideplank": {
+    "video": "wx5gsU7s3bU"
+  },
+  "kf-squatpositionpallofhold": {
+    "video": "JLbfl-vULjc",
+    "variant": "Çömelme pozisyonunda Pallof örneği"
+  },
+  "kf-cablehightolowchop": {
+    "video": "hZlZu5gln1Q"
+  },
+  "kf-halfkneelingdumbbellchop": {
+    "video": "sd_BAdlhXww"
+  },
+  "kf-cablesidebend": {
+    "video": "GIDwdm_xz9I"
+  },
+  "kf-medballrotationalthrow": {
+    "video": "vSo6zTb1quM"
+  },
+  "kf-sideplankrotation": {
+    "video": "gL0wT0SSURE"
+  },
+  "side_plank": {
+    "video": "ae4hmh40Sww",
+    "kinetic": "7942be37-f65d-46a2-9488-1b300c79d88c"
+  },
+  "kf-standingwoodchopper": {
+    "video": "DoACGlPyQTI",
+    "kinetic": "1057673a-abab-48e1-9b1b-3df1ee355e29"
+  },
+  "kf-halfkneelingcablechop": {
+    "video": "0MirCHsRFY8"
+  },
+  "kf-zerchershold": {
+    "video": "F7PzdHniEA8"
+  },
+  "kf-singlearmcarry": {
+    "video": "VD6u03iRsD8"
+  },
+  "kf-singlearmbarbellhold": {
+    "video": "V25nsdeUx8M",
+    "variant": "Tek kolla bar tutuşu"
+  },
+  "kf-suitcasedeadlift": {
+    "video": "-8I9SORl6Zo"
+  },
+  "kf-singlearmoverheadcarry": {
+    "video": "1grTH_YfK_0"
+  },
+  "kf-pausesumodeadlift": {
+    "video": "AAjbDc-SWcY"
+  },
+  "db-Trap_Bar_Deadlift": {
+    "video": "zCc86nyFzQo",
+    "kinetic": "e75767eb-0443-417b-a3c3-6dc162c3ef3a"
+  },
+  "kf-rackpull": {
+    "video": "9vYBWV5OeKg"
+  },
+  "kf-blockdeadlift": {
+    "video": "D10s05-jtig"
+  },
+  "conventional_deadlift": {
+    "video": "ZaTM37cfiDs",
+    "kinetic": "042ce42d-96e8-4801-8407-9279396cbd18"
+  },
+  "kf-doublepausedeadlift": {
+    "video": "WSDWjUwDCNU"
+  },
+  "kf-pausedeadlift": {
+    "video": "Dj2Mc1fzntU"
+  },
+  "sumo_deadlift": {
+    "video": "JbY72Him34Q",
+    "kinetic": "b7698955-a3ad-46f3-89c3-1fd689ad77d8"
+  },
+  "kf-blocksumodeadlift": {
+    "video": "YbHWwy8Cc5Y"
+  },
+  "kf-kettlebelldeadlift": {
+    "video": "h_Whw0G825I"
+  },
+  "kf-bandeddeadlift": {
+    "video": "F6xPIZC6lhM",
+    "kinetic": "44c111bd-2674-4193-a789-c3238acd9963"
+  },
+  "kf-bodyweightdeadlift": {
+    "video": "e3bJ56AgCss"
+  },
+  "kf-pauselowbarsquat": {
+    "video": "C8MYeGhmn-U",
+    "variant": "Duraklamalı squat örneği. Bar konumu farklı olabilir."
+  },
+  "pause_back_squat": {
+    "video": "awOK70LVF-g"
+  },
+  "kf-pauseaboveparallelsquat": {
+    "video": "GCjoVDa6xiw"
+  },
+  "kf-temposquat": {
+    "video": "I5CmIUg9QKg"
+  },
+  "hack_squat": {
+    "video": "0tn5K9NlCfo",
+    "kinetic": "fafb2d9c-3867-4340-8214-7e6d5a9acea0"
+  },
+  "front_squat": {
+    "video": "r6Z_h_WAX5o",
+    "kinetic": "b24c2cec-af52-4fb2-af56-0d13f137f319"
+  },
+  "back_squat": {
+    "video": "MLoZuAkIyZI",
+    "kinetic": "605ab3e8-4491-4737-aa22-f06598adadf5"
+  },
+  "kf-lowbarpinsquat": {
+    "video": "ot1rrHWETsc",
+    "variant": "Pin squat örneği. Bar konumu değişebilir."
+  },
+  "kf-dumbbellsinglelegboxsquat": {
+    "video": "Vfx_yw72puA"
+  },
+  "kf-heelselevatedgobletsquat": {
+    "video": "L7_WSjGgLR4"
+  },
+  "kf-barbellboxsquat": {
+    "video": "nMqwIeurt48"
+  },
+  "db-Smith_Machine_Squat": {
+    "video": "2HIgg3MG29k",
+    "kinetic": "7f31d328-8f85-4728-8874-2dfcb849feac"
+  },
+  "kf-lowbarsquat": {
+    "video": "vmNPOjaGrVE"
+  },
+  "kf-dumbbellfrontracksquat": {
+    "video": "3J0D3ijZIe4"
+  },
+  "kf-barbelloverheadsquat": {
+    "video": "HGSUSRP7idw"
+  },
+  "kf-airsquat": {
+    "video": "UDktkAg8aEo"
+  },
+  "kf-singlelegboxsquat": {
+    "video": "Ffp3YwhDiMs"
+  },
+  "kf-singlearmdumbbelloverheadsquat": {
+    "video": "AyuOhrT-9J4"
+  },
+  "kf-gobletboxsquat": {
+    "video": "uzjfcTvgpoc"
+  },
+  "kf-airboxsquat": {
+    "video": "Pk5z9K2iKq4"
+  },
+  "goblet_squat": {
+    "video": "lRYBbchqxtI",
+    "kinetic": "bd6fc10e-7e7a-4ad3-883e-b462c17a4622"
+  },
+  "leg_extension": {
+    "video": "4bSCM9_0u6A",
+    "kinetic": "96ed3edb-556b-4b09-beee-106aeffdec76"
+  },
+  "kf-wallsit": {
+    "video": "6Li55TURhVg"
+  },
+  "kf-snatchgripjumpshrug": {
+    "video": "lH2hlVUepho"
+  },
+  "kf-barbellsnatchgripshrug": {
+    "video": "2xdpdR7mW84"
+  },
+  "kf-powershrug": {
+    "video": "96NFt3oTvpI"
+  },
+  "kf-snatchgriphanghighpull": {
+    "video": "BCmGLdOvbc0"
+  },
+  "kf-snatchhighpull": {
+    "video": "9WRp0a5hcb0"
+  },
+  "kf-trapbarshrug": {
+    "video": "IJiEOqZgTz0"
+  },
+  "kf-cleanhighpull": {
+    "video": "2Qv8pEnprpU"
+  },
+  "kf-barbellgoodmorning": {
+    "video": "0Syp9iyINZ4",
+    "kinetic": "b6058e96-7d25-4ee4-8d83-8e28a2a2512b"
+  },
+  "kf-barbellstifflegdeadlift": {
+    "video": "VFIKI6ihCmc",
+    "kinetic": "e475ba2b-238a-4ddd-a302-eacc70390262"
+  },
+  "rdl": {
+    "video": "5rIqP63yWFg",
+    "kinetic": "15f4d417-d0fc-4e5d-b274-2f83a89f1c68"
+  },
+  "db_rdl": {
+    "video": "oQwnGfZFfzw",
+    "kinetic": "27ce438e-60db-4128-8f39-f85025cab1b7"
+  },
+  "kf-bandedkettlebellswing": {
+    "video": "PN9dppWJcGQ"
+  },
+  "kf-singlelegdumbbellrdl": {
+    "video": "gPE_sXiQHrs"
+  },
+  "kf-dumbbellgoodmorning": {
+    "video": "wUbsMNkkpLk"
+  },
+  "kf-kettlebellswing": {
+    "video": "HXVrtSMbQxI"
+  },
+  "kf-singlearmcableoverheadextension": {
+    "video": "4Xf2zwFnY14"
+  },
+  "kf-singlearmsupinatedpushdown": {
+    "video": "nt7YrUb5Y2I"
+  },
+  "kf-dumbbellskullcrusher": {
+    "video": "iuYB_fLp26Q",
+    "kinetic": "a4f69c7a-3e1c-40fa-b4e6-9b9b7487fd82"
+  },
+  "kf-dumbbellkickback": {
+    "video": "3Bv1n7-DN7c",
+    "kinetic": "8481f0ac-5e42-48e9-90f9-22b7de32a98a"
+  },
+  "skullcrusher": {
+    "video": "zR9gty7LUxE",
+    "kinetic": "4b98c4ad-5c09-4561-87a4-6b0f48145d1a"
+  },
+  "kf-proneoverheadtricepsextension": {
+    "video": "z2WrQG0UKA0",
+    "variant": "Yüzüstü triseps açışı. Kol açısı farklı olabilir."
+  },
+  "kf-ropepushdown": {
+    "video": "NvZKjiZ8NYc",
+    "kinetic": "e4ee0194-ca75-4f99-a067-67c494b6921d"
+  },
+  "pushdown": {
+    "video": "Rc7-euA8FDI",
+    "kinetic": "400b84e2-d746-49dc-af45-e1615fb00c71"
+  },
+  "db-Bench_Dips": {
+    "video": "c3ZGl4pAwZ4",
+    "kinetic": "ccf107d1-2600-4981-b424-fb3cf6628185"
+  },
+  "kf-singlearmdumbbelloverheadextension": {
+    "video": "F3w6m0aENVQ",
+    "kinetic": "04537f63-35e9-47ce-b52f-767b4d19da19"
+  },
+  "db-Smith_Machine_Calf_Raise": {
+    "video": "Si2z1bf4_IQ",
+    "kinetic": "3e672a8f-01b7-42af-8ad5-87d9d103029c"
+  },
+  "bayesian_cable_curl": {
+    "video": "fV9BpknCjGM"
+  },
+  "preacher_machine": {
+    "video": "jGhd1pIcQ74",
+    "kinetic": "d0fe029f-5665-45ef-b98f-e302c720361f"
+  },
+  "kf-singlearmdumbbellpreachercurl": {
+    "video": "WK5yZMlgMb4",
+    "kinetic": "06fed747-0a3e-45f1-8ce5-db862e8c7575"
+  },
+  "incline_curl": {
+    "video": "S2cYwsDhpI4",
+    "kinetic": "c90e90a5-55a4-4b74-868c-b21e6f4792ff"
+  },
+  "kf-alternatingdumbbellcurl": {
+    "video": "BYfbajT1KCA",
+    "kinetic": "82d1ac9b-c306-4508-a492-f4916b7a989a"
+  },
+  "kf-dumbbellbicepscurl": {
+    "video": "cBSD6mQIPQk",
+    "kinetic": "dc04b2c1-9a52-41c0-9dfd-eeb6e2639e55"
+  },
+  "db-EZ-Bar_Curl": {
+    "video": "B2I8dj-5ZA4",
+    "kinetic": "d449c653-6ace-431f-ac2a-94e9256b6098"
+  },
+  "kf-invertedbicepscurl": {
+    "video": "krAQBaSedLE"
+  },
+  "zottman_curl": {
+    "video": "D7bMA4WEKMI",
+    "kinetic": "dae43f28-f10f-4154-9130-c891e75241a7"
+  },
+  "cable_hammer_curl": {
+    "video": "V8AR3SGzboU",
+    "kinetic": "b486c98b-9976-4106-9168-885b2243ae40"
+  },
+  "hammer_curl": {
+    "video": "8H5oWMNWWeQ",
+    "kinetic": "f6f0744e-8c52-4323-87ee-21c25de4e24e"
+  },
+  "reverse_barbell_curl": {
+    "video": "Zv0-vIhlDIk",
+    "kinetic": "36cb5d45-0bd8-411c-b234-6e5e8c4896c4"
+  },
+  "chin_up": {
+    "video": "yVxa1-2QnBY",
+    "kinetic": "ef081851-bab0-46a4-bf67-bfd376d2c5c9"
+  },
+  "supinated_pulldown": {
+    "video": "5YC67yVpBGE",
+    "kinetic": "26d8bcd3-8faa-4cd0-b91f-53e8e069084c"
+  },
+  "kf-machineassistedchinup": {
+    "video": "bs02BThv4Lc"
+  },
+  "kf-bandassistedchinup": {
+    "video": "fS1p5IPqsCA"
+  },
+  "kf-latpulldownnarrowgrip": {
+    "video": "Rkuua2mx1Ws",
+    "kinetic": "19555d90-6ae1-46e1-a109-82acd3b70f38"
+  },
+  "pull_up": {
+    "video": "l6-aIZTbAR0",
+    "kinetic": "c426c642-3c77-409c-848c-6b6bcdf0fe8d"
+  },
+  "kf-singlearmlatpulldown": {
+    "video": "M9xUoJYtXtc",
+    "kinetic": "3b92f71e-2a8d-4cb1-bbaa-8b07218ffb87"
+  },
+  "kf-weightedpullup": {
+    "video": "WYfy2KWYO4w",
+    "kinetic": "2099b43d-9683-4711-b6a4-d7e5d9773d73"
+  },
+  "kf-towelpullup": {
+    "video": "ji7KCyukYKQ"
+  },
+  "band_pulldown": {
+    "video": "84D8bVJWB3s",
+    "kinetic": "ad468263-dd17-4b56-a8df-4e69f21fac0c"
+  },
+  "kf-weightedchinup": {
+    "video": "2Et_hE2K-uE"
+  },
+  "lat_pulldown": {
+    "video": "HWGntttgJQw",
+    "kinetic": "eb499497-bc63-451d-9e3d-4e1ca6bfd6dc"
+  },
+  "kf-supinatedinvertedrow": {
+    "video": "1unZoqoM9C8"
+  },
+  "barbell_row": {
+    "video": "UL8ZcK64KxA",
+    "kinetic": "44ca00db-6c3b-4e4b-a3e0-1e44c2deda08"
+  },
+  "machine_row": {
+    "video": "VHXOmrs56GU",
+    "kinetic": "daebe8a5-3a9b-4a64-acb1-c097260acb43"
+  },
+  "cable_row": {
+    "video": "CsROhQ1onAg",
+    "kinetic": "a864edeb-6dc9-487b-b70e-6043e4d3e8f7"
+  },
+  "singlearm_cable_row": {
+    "video": "NwyhyKyFgf4",
+    "kinetic": "8d3da002-5de4-40f5-aecb-5b4cfdf68c14"
+  },
+  "kf-smithmachinerow": {
+    "video": "7PhvyukQ4Sw",
+    "kinetic": "5c86721e-1d35-42d2-8dfb-13c7caf991c2"
+  },
+  "kf-widegripbarbellrow": {
+    "video": "Z-IoFDbVFGk"
+  },
+  "kf-cheatrow": {
+    "video": "xwDtTLy3Yvs"
+  },
+  "db-Inverted_Row": {
+    "video": "9fItzuh9Iok",
+    "kinetic": "62732990-7b44-4bd5-b3ce-7e201f0551ff"
+  },
+  "kf-dumbbellbentoverrow": {
+    "video": "5PoEksoJNaw",
+    "kinetic": "4b06c746-bd8a-4cc6-85c1-4a22d077e6fe"
+  },
+  "kf-feetupinvertedrow": {
+    "video": "e2D3RXdf798"
+  },
+  "kf-chestsupporteddumbbellrow": {
+    "video": "2LxN3_3atps",
+    "kinetic": "40c83bfa-9011-4113-9c05-295f21c0bdf8"
+  },
+  "onearm_db_row": {
+    "video": "qN54-QNO1eQ",
+    "kinetic": "25a42cb6-a4aa-4c88-a955-f131760c8a38"
+  },
+  "chest_row": {
+    "video": "dU8JAMQikdc"
+  },
+  "kf-dumbbellrenegaderow": {
+    "video": "7TKRdvjSxHk"
+  },
+  "kf-bandedbentoverrow": {
+    "video": "3jm8uuXxgZA"
+  },
+  "kf-singlearmbandedrow": {
+    "video": "i8bwIc-Wdn0"
+  },
+  "wide_seated_row": {
+    "video": "FXo1YuL1XeM"
+  },
+  "kf-jumpinglunge": {
+    "video": "MRLPd46gTcI",
+    "kinetic": "ed0eb893-bed9-4777-905f-e33e8b5b36e7"
+  },
+  "kf-dumbbellassistedsplitsquat": {
+    "video": "1ipfDuffH9U"
+  },
+  "kf-frontfootelevatedsplitsquat": {
+    "video": "-1p7J51pLc0"
+  },
+  "split_squat": {
+    "video": "YXZbptZtKCE",
+    "kinetic": "533b4a8b-556a-4d88-93f6-576f677b7d0d"
+  },
+  "reverse_lunge": {
+    "video": "Q2k3kYbtOcI",
+    "kinetic": "ff896ffe-c2c5-4037-82d1-fe8524d31d0a"
+  },
+  "kf-dumbbellsplitsquat": {
+    "video": "cGJFvlz_O2A"
+  },
+  "kf-backsteppinglunge": {
+    "video": "MRNXHUewLYY"
+  },
+  "stepup": {
+    "video": "64Lj285kiU4"
+  },
+  "kf-dumbbellfrontlunge": {
+    "video": "mJilHWIBWO8",
+    "kinetic": "c1bf50be-2329-4dd8-8306-834690dd42dc"
+  },
+  "kf-bodyweightsplitsquat": {
+    "video": "SGHnCftrZkA",
+    "kinetic": "0038bbaf-a5ad-42ef-8db1-c40379e175b7"
+  },
+  "kf-lateralsplitsquat": {
+    "video": "ir64BxfFo-c"
+  },
+  "kf-splitsquatisometrichold": {
+    "video": "zzUZOMiE-mg"
+  },
+  "kf-eccentricfocusedoneleglegpress": {
+    "video": "2Px5JwKxlNg"
+  },
+  "leg_press": {
+    "video": "nDh_BlnLCGc",
+    "kinetic": "89d7e2eb-bd09-46bb-9aa0-ad68550cb6c5"
+  },
+  "singleleg_press": {
+    "video": "sxF9BcDt-yY"
+  },
+  "kf-wristextension": {
+    "video": "GY0A8zz3h-U"
+  },
+  "kf-barbellhold": {
+    "video": "sE-ud24iagc"
+  },
+  "kf-platehold": {
+    "video": "jFTV3DQf3HE"
+  },
+  "kf-wristcurl": {
+    "video": "yio7CGPjQ-8"
+  },
+  "kf-rackhold": {
+    "video": "EadmSaAGjKk",
+    "variant": "Süreli bar tutuşu"
+  },
+  "reverse_pec": {
+    "video": "nc2dAacSYJE",
+    "kinetic": "0bc6c3be-db6f-4858-8456-a62a466639bc"
+  },
+  "kf-singlearmcablereversefly": {
+    "video": "QQE5K39T8JY"
+  },
+  "kf-dumbbellreversefly": {
+    "video": "xvEkgGUrGPM",
+    "kinetic": "960b59d9-e989-4bf1-ad45-37f1e0868de2"
+  },
+  "kf-chestsupportedelbowingrow": {
+    "video": "2BtWoaRHqoI",
+    "variant": "Dirsekler açık, göğüs destekli çekiş örneği"
+  },
+  "face_pull": {
+    "video": "Q_bf9TtWxTU",
+    "kinetic": "08f3b9ff-74e1-4b52-ab08-a3f2ea84bb53"
+  },
+  "kf-seatedcablefacepull": {
+    "video": "4UhV4cCkugM"
+  },
+  "kf-widegripbandedrow": {
+    "video": "6Ftb5raU8bo"
+  },
+  "kf-suspensiontrainerwidegriprow": {
+    "video": "BZE7HhpqFjE"
+  },
+  "kf-bandedpullapart": {
+    "video": "3OYSIWaJJk4",
+    "kinetic": "345bddc6-e863-4d52-a801-11522cf7e67d"
+  },
+  "kf-suspensiontrainerfacepull": {
+    "video": "XTYxDgbsJTc"
+  },
+  "kf-bandedexternalrotation": {
+    "video": "ybNV36DoRfY"
+  },
+  "band_face_pull": {
+    "video": "aonDh-appmU"
+  },
+  "kf-proneexternalrotation": {
+    "video": "zbE9YoqmhNk"
+  },
+  "kf-bandedoverheadisometrichold": {
+    "video": "cxwFRE1VmN8",
+    "variant": "Lastikle baş üstü tutuş ve itiş"
+  },
+  "kf-chestsupportedyraise": {
+    "video": "MkRTvNkGyWY"
+  },
+  "kf-hipthruster": {
+    "video": "_jPpHwTzGTs"
+  },
+  "kf-dumbbellglutebridge": {
+    "video": "KjoL5FXJGQE"
+  },
+  "kf-singlelegglutebridge": {
+    "video": "egs6m4J8u8c",
+    "kinetic": "6c164b1f-8663-4bc2-909e-22f394d3c881"
+  },
+  "kf-singlelegglutefocusedextension": {
+    "video": "2qHz20MvFVY"
+  },
+  "kf-minibandhipabduction": {
+    "video": "Hdp9z8ULg8M"
+  },
+  "frog_pump": {
+    "video": "wklI-e2WpFQ"
+  },
+  "kf-singlelegfeetelevatedhambridge": {
+    "video": "_U6cs4c276g"
+  },
+  "db-Barbell_Glute_Bridge": {
+    "video": "vlRIWTCsBpE",
+    "kinetic": "72fd2ecd-aaa9-42cd-9e4a-ee4154a1d0f3"
+  },
+  "kf-machineglutekickback": {
+    "video": "0ezIRbkqzoI"
+  },
+  "kf-glutefocusedghdbarbellbackextension": {
+    "video": "u2rMgr61gxs",
+    "variant": "Ağırlıklı GHD kalça açışı. Yük ve tutuş değişebilir."
+  },
+  "db-Glute_Kickback": {
+    "video": "BNDw4ciQoQI",
+    "kinetic": "f78368a3-c8c5-415b-9b30-ea5efad33167"
+  },
+  "kf-smithmachinehipthrust": {
+    "video": "qKz4Va7GkUI"
+  },
+  "hip_thrust": {
+    "video": "pUdIL5x0fWg",
+    "kinetic": "0d2914a1-143f-4c76-a712-d845972822bf"
+  },
+  "kf-singlelegdumbbellglutebridge": {
+    "video": "M3PIWxxIUEg"
+  },
+  "kf-standingmachinehipabduction": {
+    "video": "h_GFj05NehY"
+  },
+  "kf-glutefocusedghddumbbellbackextension": {
+    "video": "kmcaDKPxV30",
+    "variant": "Ağırlıklı GHD kalça açışı. Yük değişebilir."
+  },
+  "cable_pullthrough": {
+    "video": "4oZ_0_bQcOg",
+    "kinetic": "b130e2ff-cb8d-4a39-a508-5a2977ecf500"
+  },
+  "kf-45dumbbellglutefocusedextension": {
+    "video": "rldDk_3id_A",
+    "variant": "Kalça odaklı 45° örneği. Ek yük değişebilir."
+  },
+  "kf-45dumbbellsinglelegglutefocusedextension": {
+    "video": "Ut5VkGJb-Ik",
+    "variant": "Tek bacaklı 45° örneği. Ek yük değişebilir."
+  },
+  "kf-lyingminibandclamshellhipabduction": {
+    "video": "DAAjOdwZdks"
+  },
+  "kf-glutefocusedghdbackextension": {
+    "video": "l8GtCVixR9k"
+  },
+  "glute_bridge": {
+    "video": "eedJTiasudk",
+    "kinetic": "8a110130-5382-47e4-b9c3-fd686216095d"
+  },
+  "kf-45dumbbellbackfocusedextension": {
+    "video": "cJ-2ty0W_M8"
+  },
+  "kf-ghdbackextension": {
+    "video": "xMyFXMZ6Ch0"
+  },
+  "kf-ghddumbbellbackextension": {
+    "video": "JY03FS7tU2c",
+    "variant": "Ağırlıklı GHD örneği. Kullanılan yük farklı olabilir."
+  },
+  "kf-ghdbarbellbackextension": {
+    "video": "tIxtyWW0vF4",
+    "variant": "Ağırlıklı sırt açışı. Yükün konumu farklı olabilir."
+  },
+  "cable_pullover": {
+    "video": "wcVDItawocI",
+    "kinetic": "81819240-e46e-4a32-bb97-959e0b0b4d42"
+  },
+  "cross_extension": {
+    "video": "xzs9RTtt5y8"
+  },
+  "overhead_rope": {
+    "video": "mRozZKkGIfg",
+    "kinetic": "b921879c-7b32-45b4-9d4c-06456223b2ef"
+  },
+  "cable_curl": {
+    "video": "cikXJydntCk",
+    "kinetic": "4b1f659e-3c18-4662-a905-7a451bc611b7"
+  },
+  "barbell_curl": {
+    "video": "54x2WF1_Suc",
+    "kinetic": "e8db53da-73ac-4a4b-af78-132775a0cdbd"
+  },
+  "belt_squat": {
+    "video": "15-IdvkYbfY"
+  },
+  "seated_curl": {
+    "video": "t9sTSr-JYSs",
+    "kinetic": "cf2c608b-ad21-4932-956b-03b716911524"
+  },
+  "lying_curl": {
+    "video": "jxctD6fL_FQ",
+    "kinetic": "a7e1453b-9243-460d-94c5-59802178d804"
+  },
+  "nordic": {
+    "video": "dt0YcFf1E8E",
+    "kinetic": "6c16a45d-04c7-4540-924d-2de9deacacb3"
+  },
+  "kickback": {
+    "video": "xO5WVJGVJ2w",
+    "kinetic": "1e182513-8c1f-46ac-be6c-38b81ccc466d"
+  },
+  "standing_calf": {
+    "video": "k8ipHzKeAkQ",
+    "kinetic": "ac6024f7-ab06-466a-88c2-7159cb149e93"
+  },
+  "seated_calf": {
+    "video": "BxfKOyI8sUg",
+    "kinetic": "b7385c7f-1e55-4df6-b2a8-b9bf0f4752c0"
+  },
+  "press_calf": {
+    "video": "IrxfRHGiGE0",
+    "kinetic": "c7f8ce72-a495-49cb-89a5-1e13ff363b9e"
+  },
+  "cable_crunch": {
+    "video": "Bvhz7Rfnrr4",
+    "kinetic": "561a3b19-45e0-4834-b8d0-20b98a90d20a"
+  },
+  "straightarm_pulldown": {
+    "video": "wcVDItawocI",
+    "kinetic": "81819240-e46e-4a32-bb97-959e0b0b4d42"
+  },
+  "cable_rear_delt": {
+    "video": "FeERX9UwspY",
+    "kinetic": "a559b3e5-7719-440f-b265-da54173213ee"
+  },
+  "lean_away_raise": {
+    "video": "8P9a5nnqPaM"
+  },
+  "preacher_cable_curl": {
+    "video": "HssKSVyJ6EU",
+    "kinetic": "8a2ebc0e-8b9b-44b7-9fd7-c2b4a610b183"
+  },
+  "closegrip_pushup": {
+    "video": "aWixj7ey758",
+    "kinetic": "a6093cd6-8a56-40a8-b237-8da214af7c4f"
+  },
+  "band_triceps": {
+    "video": "yEyY_MrMEqw"
+  },
+  "hip_hinge_band": {
+    "video": "CTRaCzE8pWU",
+    "kinetic": "076d57b1-60d2-4c03-bc8f-da0be6ce0ccb"
+  },
+  "leg_curl": {
+    "video": "Z053-kKjesQ",
+    "kinetic": "33e3e773-94b3-4262-bb22-d40a0b705c01"
+  },
+  "pallof_press": {
+    "video": "WeAw8G6yTZ0"
+  },
+  "hanging_leg_raise": {
+    "video": "2n4UqRIJyk4",
+    "kinetic": "7ef2c76c-5e74-45ba-9d11-31c103d5b3d4"
+  },
+  "woodchop": {
+    "video": "DoACGlPyQTI",
+    "kinetic": "1057673a-abab-48e1-9b1b-3df1ee355e29"
+  },
+  "decline_barbell_press": {
+    "video": "NM5lbuq92Aw",
+    "kinetic": "a9c86ea9-553b-42c5-8d3e-ee7567ca6382"
+  },
+  "decline_dumbbell_press": {
+    "video": "Pf1nDoqx_1A",
+    "kinetic": "b594efb0-f31e-4fff-a865-57c10afb1319"
+  },
+  "cable_chest_press": {
+    "video": "H1xkzPbvqDU",
+    "kinetic": "2d609346-e46d-4ece-91d7-3c7e4f6c1eb1"
+  },
+  "singlearm_cable_press": {
+    "video": "8j_BuK6REjo"
+  },
+  "dumbbell_squeeze_press": {
+    "video": "1iQt5BwSWYg"
+  },
+  "singlearm_pec_deck": {
+    "video": "ojEPc8qr7V8"
+  },
+  "incline_cable_fly": {
+    "video": "LGDCjwO-hFg"
+  },
+  "decline_cable_fly": {
+    "video": "Rwz69lvgJys"
+  },
+  "standing_cable_crossover": {
+    "video": "50BDseX8lTY",
+    "kinetic": "38727539-abb7-47a9-95f3-f4043d91d999"
+  },
+  "low_cable_crossover": {
+    "video": "77UbTnqvVzE",
+    "kinetic": "5c67c6f4-7006-43b4-9c25-723801048192"
+  },
+  "landmine_press": {
+    "video": "rUPm5VK_XUk"
+  },
+  "leaning_dumbbell_raise": {
+    "video": "6pYLxGYOb6s"
+  },
+  "cable_y_raise": {
+    "video": "Xj0vKjvuWhM"
+  },
+  "front_plate_raise": {
+    "video": "HN8HYJTOl8c"
+  },
+  "seal_row": {
+    "video": "-f-GK3PNfwc"
+  },
+  "neutral_grip_pulldown": {
+    "video": "zTrAP_4YQ80"
+  },
+  "singlearm_lat_pulldown": {
+    "video": "xGYSujjFfSo",
+    "kinetic": "1f720c4f-3a85-4344-a80a-8289a7651b48"
+  },
+  "dumbbell_pullover": {
+    "video": "Sgyn8Dc7QWs",
+    "kinetic": "214a4ec1-72ed-4d6b-8807-1fc05adee588"
+  },
+  "spider_curl": {
+    "video": "nvufDW-MSQk",
+    "kinetic": "7a163292-1c55-49ce-ad5f-5a92b605dc2a"
+  },
+  "concentration_curl": {
+    "video": "VMbDQ8PZazY",
+    "kinetic": "1aaa2611-fc89-49fe-98bf-002330cbe291"
+  },
+  "triceps_dip": {
+    "video": "uW8aNI6EN30"
+  },
+  "jm_press": {
+    "video": "Tih5iHyELsE",
+    "kinetic": "8fd0e131-6952-4118-a5f6-0f570fb9741b"
+  },
+  "reverse_grip_pushdown": {
+    "video": "o2HRy4ay4rE",
+    "kinetic": "1387d8f8-0edc-4ee2-a9de-318f1911b636"
+  },
+  "crossbody_hammer_curl": {
+    "video": "JzNxtFpbiCQ",
+    "kinetic": "ae263ea7-039d-47c1-865e-1763edf8c56e"
+  },
+  "smith_split_squat": {
+    "video": "MXrSCU4P9L4",
+    "kinetic": "13a8dadd-c6b2-4f68-a6ac-e461bff71080"
+  },
+  "step_down": {
+    "video": "oJmY2IyjGgg"
+  },
+  "sissy_squat": {
+    "video": "27h1Ew5GWgM"
+  },
+  "pendulum_squat": {
+    "video": "SvKixoc933A"
+  },
+  "singleleg_extension": {
+    "video": "82IuSLk5zNc"
+  },
+  "prone_leg_curl": {
+    "video": "jxctD6fL_FQ",
+    "kinetic": "a7e1453b-9243-460d-94c5-59802178d804"
+  },
+  "singleleg_hip_thrust": {
+    "video": "qCObDXTe4KY"
+  },
+  "band_lateral_walk": {
+    "video": "gVztZCGQRFA"
+  },
+  "copenhagen_plank": {
+    "video": "7NyXQtjUmBM"
+  },
+  "singleleg_calf": {
+    "video": "XWzZ6jOE4So"
+  },
+  "tibialis_raise": {
+    "video": "VzIcGAgBiaM"
+  },
+  "weighted_plank": {
+    "video": "E2pK5NvSxAQ"
+  },
+  "decline_situp": {
+    "video": "N7hf1_vcX5w"
+  },
+  "cable_pallof_hold": {
+    "video": "L_GRq0bNSUQ"
+  },
+  "db-3_4_Sit-Up": {
+    "video": "-mwi4nqwrA4",
+    "kinetic": "bc7905ef-0ec4-4c41-b12f-05070571176e"
+  },
+  "db-90_90_Hamstring": {
+    "video": "h_yZV27H684",
+    "kinetic": "82170d16-0465-4c0d-99a9-3b40ec2b73a8"
+  },
+  "db-Ab_Crunch_Machine": {
+    "video": "V7p_DmkYLZw",
+    "kinetic": "c6b22507-b54f-465b-a6cb-040d737b0c78"
+  },
+  "db-Ab_Roller": {
+    "video": "ndc391RFNUM",
+    "kinetic": "8fa123b2-cc06-4c69-a5be-8129bc29c4c5"
+  },
+  "db-Adductor": {
+    "video": "h1xQabdHdes",
+    "kinetic": "6b2025e3-1242-44c3-a270-d27b7f3297db"
+  },
+  "db-Adductor_Groin": {
+    "video": "lfwFB-35DEY",
+    "kinetic": "efdfc700-40e8-4bd3-8d0c-7addbd895704"
+  },
+  "db-Advanced_Kettlebell_Windmill": {
+    "video": "H8fmeaq8ewI",
+    "kinetic": "cb7f3889-a430-4400-b857-00a14f5a507e"
+  },
+  "db-Air_Bike": {
+    "video": "i6mPCVUrtNk",
+    "kinetic": "3b60cf18-cb41-45b6-a84f-4a857c9bcb09"
+  },
+  "db-All_Fours_Quad_Stretch": {
+    "video": "xdFKT1R2Ot0",
+    "kinetic": "235e106e-2648-48d5-aced-aeb78f552ac3"
+  },
+  "db-Alternate_Hammer_Curl": {
+    "video": "srVH-esa9-Q",
+    "kinetic": "5fda84b2-bae7-483a-9756-76805bd10a5e"
+  },
+  "db-Alternate_Heel_Touchers": {
+    "video": "2zhFTw2epoc",
+    "kinetic": "1bbd2534-8e9f-4ce2-bb39-9baa746367de"
+  },
+  "db-Alternate_Incline_Dumbbell_Curl": {
+    "video": "Ur1q-OL8VcA",
+    "kinetic": "ddd5e7ea-8eec-4619-8f0a-c541218fdc0d"
+  },
+  "db-Alternate_Leg_Diagonal_Bound": {
+    "video": "9eonoveQ3Vo",
+    "kinetic": "e7e7854a-a948-4445-b370-c090b0db67b0"
+  },
+  "db-Alternating_Cable_Shoulder_Press": {
+    "video": "RnrWvpYcbzU",
+    "kinetic": "e3a985df-e4b6-4e2b-a5b9-c11e07300dbe"
+  },
+  "db-Alternating_Deltoid_Raise": {
+    "video": "pZVm-ZlyPoI",
+    "kinetic": "0ebe78ae-60b8-431e-bfee-069c127bc45f"
+  },
+  "db-Alternating_Floor_Press": {
+    "video": "5t9ggij1eXk",
+    "kinetic": "75ce1388-50b5-43ef-b7d2-aee5e6fdad96"
+  },
+  "db-Alternating_Hang_Clean": {
+    "video": "oa-k5WPM64U",
+    "kinetic": "8e7db3d8-bb62-4941-8538-bca86644fde6"
+  },
+  "db-Alternating_Kettlebell_Press": {
+    "video": "_WyBqDZeYbo",
+    "kinetic": "8de95376-59cb-4091-a50a-1e7a9c705dda"
+  },
+  "db-Alternating_Kettlebell_Row": {
+    "video": "YTJw0Ko3tcg",
+    "kinetic": "1307c16f-f211-4cc0-a661-88c52c8da377"
+  },
+  "db-Alternating_Renegade_Row": {
+    "video": "kMMdNnA819U",
+    "kinetic": "c63873bc-b5ab-469d-9891-8727cb284ff8"
+  },
+  "db-Ankle_Circles": {
+    "video": "uV0I5adTRXw",
+    "kinetic": "ec45c21c-8c30-47b4-aec3-0ed2a1809199"
+  },
+  "db-Ankle_On_The_Knee": {
+    "video": "REBydDyYacE",
+    "kinetic": "2a4a7b3e-7ab0-419b-b0e5-5eee3e52f184"
+  },
+  "db-Anterior_Tibialis-SMR": {
+    "video": "vSUIBqrldkU",
+    "kinetic": "221ed546-9676-40ff-81c7-79ad5d22ab67"
+  },
+  "db-Anti-Gravity_Press": {
+    "video": "HXbetYIM-AY",
+    "kinetic": "2f09caca-536e-49be-9da1-0672b9e8b1e5"
+  },
+  "db-Aqua_Jogging": {
+    "video": "N86Y6iuF0rk"
+  },
+  "db-Arm_Circles": {
+    "video": "140RTNMciH8",
+    "kinetic": "d8bb214b-a098-4635-8a8b-978547aba43d"
+  },
+  "db-Around_The_Worlds": {
+    "video": "TQa0zH8Mvf4",
+    "kinetic": "593a8591-994c-425b-b1c2-564db23b4bd9"
+  },
+  "db-Atlas_Stone_Trainer": {
+    "video": "0IEJjQUqlgE",
+    "kinetic": "8226a050-0c3d-4638-842f-37e98d020d57"
+  },
+  "db-Atlas_Stones": {
+    "video": "go0WMsBSN6w",
+    "kinetic": "a549f82c-c51d-4049-8f11-d227f4e658e9"
+  },
+  "db-Axle_Deadlift": {
+    "video": "BTsNP5zhCL4",
+    "kinetic": "d99d8830-1823-46fe-be4b-7ed17b14584e"
+  },
+  "db-Back_Flyes_-_With_Bands": {
+    "video": "cc1HZ6EuGps",
+    "kinetic": "eea73292-6532-4422-a83c-7b49bf066603"
+  },
+  "db-Backward_Drag": {
+    "video": "hbCeJFBFyYk",
+    "kinetic": "23892126-71cb-4c60-a6cb-ae65fe90d990"
+  },
+  "db-Backward_Medicine_Ball_Throw": {
+    "video": "fU1O_5bfFXY",
+    "kinetic": "0a677207-8da5-4f44-916e-c26fe99b31d5"
+  },
+  "db-Balance_Board": {
+    "video": "Wi_dIWMQy_M",
+    "kinetic": "1b1d1f5c-4c54-4af9-a934-63f7f22f47cc"
+  },
+  "db-Ball_Leg_Curl": {
+    "video": "XkESHgkTdFw",
+    "kinetic": "a8e3dec1-55b2-443b-93bd-fbf0429d3ffd"
+  },
+  "db-Band_Assisted_Pull-Up": {
+    "video": "XxV8q2Qxhrc",
+    "kinetic": "45e14530-4a8a-4f5a-80f9-94c807e4ad8f"
+  },
+  "db-Band_Good_Morning": {
+    "video": "CTRaCzE8pWU",
+    "kinetic": "076d57b1-60d2-4c03-bc8f-da0be6ce0ccb"
+  },
+  "db-Band_Good_Morning_Pull_Through": {
+    "video": "SGRcNh68sdc",
+    "kinetic": "412913ef-5297-4d94-abfa-2c41a8009a0d"
+  },
+  "db-Band_Hip_Adductions": {
+    "video": "Vce3tIYpzhc",
+    "kinetic": "e8474384-d2c9-42d2-84e9-9945c9807667"
+  },
+  "db-Band_Pull_Apart": {
+    "video": "3OYSIWaJJk4",
+    "kinetic": "345bddc6-e863-4d52-a801-11522cf7e67d"
+  },
+  "db-Band_Skull_Crusher": {
+    "video": "KcVcmUA_UeU",
+    "kinetic": "0df6b08b-9d7e-4ffe-9d18-bcf607252973"
+  },
+  "db-Barbell_Ab_Rollout_-_On_Knees": {
+    "video": "mIYuVpQF3N8",
+    "kinetic": "20c7f901-2911-4808-89c6-91c198855208"
+  },
+  "db-Barbell_Curls_Lying_Against_An_Incline": {
+    "video": "CHK-ISOT0zo",
+    "kinetic": "e3e42358-c903-4240-ae2f-30cbd9d7fee8"
+  },
+  "db-Barbell_Full_Squat": {
+    "video": "iZTxa8NJH2g",
+    "kinetic": "cd608649-3d7f-4bbb-8a71-bafd08db7cb0"
+  },
+  "db-Barbell_Guillotine_Bench_Press": {
+    "video": "y90T12sTukg",
+    "kinetic": "a406695c-9d09-4722-b7bc-481c7db8f8c2"
+  },
+  "db-Barbell_Hack_Squat": {
+    "video": "0tn5K9NlCfo",
+    "kinetic": "24eed82f-285b-49e5-bd65-51f2d88109b9"
+  },
+  "db-Barbell_Incline_Shoulder_Raise": {
+    "video": "3Y_RFoYl-dk",
+    "kinetic": "2dcffb5c-0792-485d-9b7d-f6d631f2b214"
+  },
+  "db-Barbell_Lunge": {
+    "video": "ci4rsmlOk24",
+    "kinetic": "5bd73c95-7e16-4d47-a014-0d66da98896e"
+  },
+  "db-Barbell_Rear_Delt_Row": {
+    "video": "XagV4XfG9fo",
+    "kinetic": "29b1602b-b87a-4a18-b882-bb758186a340"
+  },
+  "db-Barbell_Rollout_from_Bench": {
+    "video": "RVGYevyytlc",
+    "kinetic": "e1a309ba-a48b-4bc1-9a22-0318981f3934"
+  },
+  "db-Barbell_Seated_Calf_Raise": {
+    "video": "ORY-ke6vcgk",
+    "kinetic": "48de30ca-fb8e-43a1-8a2d-705d39590713"
+  },
+  "db-Barbell_Shrug": {
+    "video": "9xGqgGFAtiM",
+    "kinetic": "79ad876c-b0b8-4d34-add6-1840e2773761"
+  },
+  "db-Barbell_Shrug_Behind_The_Back": {
+    "video": "VJyLJAGjptA",
+    "kinetic": "774dfeca-5edf-4e4b-9dc7-e46baead2fdf"
+  },
+  "db-Barbell_Side_Bend": {
+    "video": "2EVZzC88mk4",
+    "kinetic": "da25cbcc-b9ae-4b8e-b970-20a2c57f7951"
+  },
+  "db-Barbell_Side_Split_Squat": {
+    "video": "FQi20qWvy1E",
+    "kinetic": "40a7a477-ed8a-4f36-877b-c62a194ce58b"
+  },
+  "db-Barbell_Squat_To_A_Bench": {
+    "video": "6rpfubNjoqU",
+    "kinetic": "95c25873-9be9-49ff-844a-ba778a018391"
+  },
+  "db-Barbell_Step_Ups": {
+    "video": "860722r7v2E",
+    "kinetic": "48893321-b8ba-498e-9cdc-5da12bbaad4f"
+  },
+  "db-Barbell_Walking_Lunge": {
+    "video": "X9QswJmhBQI",
+    "kinetic": "2a6388aa-9a5a-497f-8453-25e5b1ccb722"
+  },
+  "db-Battling_Ropes": {
+    "video": "pQb2xIGioyQ",
+    "kinetic": "ff3ca38c-b1f3-4296-9d43-47dfebc54238"
+  },
+  "db-Bear_Crawl_Sled_Drags": {
+    "video": "qDFpMH8Xf9Y",
+    "kinetic": "15fd5b76-5f33-4108-9f2a-b0cf32d6a4c1"
+  },
+  "db-Behind_Head_Chest_Stretch": {
+    "video": "Vm8xjOHijek",
+    "kinetic": "18b1a862-2fcc-4a5d-beb1-93e75150af9f"
+  },
+  "db-Bench_Jump": {
+    "video": "So92bGyQ5d4",
+    "kinetic": "6f8a7802-4135-40b6-b9d6-b03555bac497"
+  },
+  "db-Bench_Press_-_Powerlifting": {
+    "video": "axuknfBPFwA",
+    "kinetic": "0c329eab-78eb-444c-8f75-3ee98e2baf4a"
+  },
+  "db-Bench_Press_-_With_Bands": {
+    "video": "QVH4oUuTNmU",
+    "kinetic": "cfc16392-3383-480d-a1ae-dc672c7cf1ce"
+  },
+  "db-Bench_Press_with_Chains": {
+    "video": "MUx0OzQNbDM",
+    "kinetic": "58f5768e-5a7c-406f-ba3c-60facad6646b"
+  },
+  "db-Bench_Sprint": {
+    "video": "wFc-ZrkiSsI",
+    "kinetic": "0a7a9191-3ca7-49b5-8b27-32cbfdfa5e38"
+  },
+  "db-Bent-Arm_Barbell_Pullover": {
+    "video": "qFTbq-4NGu0",
+    "kinetic": "6e2ecd16-4b84-4c30-bd7d-d0cf09f42d1f"
+  },
+  "db-Bent-Arm_Dumbbell_Pullover": {
+    "video": "qFTbq-4NGu0",
+    "kinetic": "de519a53-a5f9-4f27-a940-6a190dbe9aca"
+  },
+  "db-Bent-Knee_Hip_Raise": {
+    "video": "lMhAj27-n3w",
+    "kinetic": "63729d90-d4be-49b2-99d6-d53a59fadfbc"
+  },
+  "db-Bent_Over_Dumbbell_Rear_Delt_Raise_With_Head_On_Bench": {
+    "video": "PQ2JaDQAQVU",
+    "kinetic": "b8c3ac19-251a-4530-8be2-14c1e4c36894"
+  },
+  "db-Bent_Over_Low-Pulley_Side_Lateral": {
+    "video": "Dg__TBaN1qo",
+    "kinetic": "abd766c1-05e8-4b5e-a5de-93f7a77ec289"
+  },
+  "db-Bent_Over_One-Arm_Long_Bar_Row": {
+    "video": "1W1MnqIIZ7k",
+    "kinetic": "dff05ee7-c722-4d9e-b8fb-0b8b3c09315e"
+  },
+  "db-Bent_Over_Two-Arm_Long_Bar_Row": {
+    "video": "e8YF8Z_N0-4",
+    "kinetic": "b290f6f5-a2c2-4f25-96e8-037e405674ec"
+  },
+  "db-Bent_Over_Two-Dumbbell_Row": {
+    "video": "5PoEksoJNaw",
+    "kinetic": "4b06c746-bd8a-4cc6-85c1-4a22d077e6fe"
+  },
+  "db-Bent_Over_Two-Dumbbell_Row_With_Palms_In": {
+    "video": "KIdzT7ZJT0o",
+    "kinetic": "cd77e564-32e6-4d51-8575-1fc09e6cf06e"
+  },
+  "db-Bent_Press": {
+    "video": "cmVXzpLROGw",
+    "kinetic": "d3cc2222-b106-4689-8257-8beb7721f8e8"
+  },
+  "db-Bicycling": {
+    "video": "eqg47ZuGZXQ",
+    "kinetic": "5cd548e5-5904-4ba9-980d-b1725b345deb"
+  },
+  "db-Bicycling_Stationary": {
+    "video": "NwwDBARCGgo",
+    "kinetic": "32f4967a-cf3d-4830-80e6-d82172a49443"
+  },
+  "db-Board_Press": {
+    "video": "iIBp-my013I",
+    "kinetic": "345169b1-80dd-4841-b24b-ded750cd3b14"
+  },
+  "db-Body-Up": {
+    "video": "p14Ehwqy-Zs",
+    "kinetic": "7eaa66a1-8d04-4ce0-a876-570eca417e6e"
+  },
+  "db-Body_Tricep_Press": {
+    "video": "gtCNypYeQKY",
+    "kinetic": "b4636a02-d8b4-41ba-8bcf-8a2e4c16d8aa"
+  },
+  "db-Bodyweight_Flyes": {
+    "video": "-KaTdZ7aen4",
+    "kinetic": "d8f07e16-d5b3-471c-af28-7e1513226a15"
+  },
+  "db-Bodyweight_Mid_Row": {
+    "video": "PGcTxvw6-lo",
+    "kinetic": "702770c4-737f-48be-b48f-57649b94a645"
+  },
+  "db-Bodyweight_Squat": {
+    "video": "P-yaD24bUE8",
+    "kinetic": "cb879fff-8feb-4a28-b71a-fbd17a03548b"
+  },
+  "db-Bodyweight_Walking_Lunge": {
+    "video": "tQNktxPkSeE",
+    "kinetic": "37db639e-6a5c-4629-b7e6-1adabae7b150"
+  },
+  "db-Bosu_Ball_Cable_Crunch_With_Side_Bends": {
+    "video": "4mIbpBoWuWo",
+    "kinetic": "06658e54-ff47-46ec-8286-67868a9fc2d3"
+  },
+  "db-Bottoms-Up_Clean_From_The_Hang_Position": {
+    "video": "If7VfmUPzgA",
+    "kinetic": "1f87d0ec-503b-4aed-98ab-0a74a307467c"
+  },
+  "db-Bottoms_Up": {
+    "video": "skKkSXYyybo",
+    "kinetic": "3dfe45e1-8e0c-404c-89be-ebd3edea87b5"
+  },
+  "db-Box_Jump_Multiple_Response": {
+    "video": "XxLwtzSsO9w",
+    "kinetic": "51a916e7-d5d0-41f8-b893-c080ecd2da52"
+  },
+  "db-Box_Skip": {
+    "video": "dgC4wwqnkp4",
+    "kinetic": "4c70c2b1-fd3a-470f-bfbd-da736a7928ef"
+  },
+  "db-Box_Squat": {
+    "video": "j4Tu3rVThFM",
+    "kinetic": "1e61f233-d0d2-46f4-805d-332892b39ee6"
+  },
+  "db-Box_Squat_with_Bands": {
+    "video": "zwa-VtaB4S0",
+    "kinetic": "6fef2576-fc27-4dbe-b38e-b17b2c21083f"
+  },
+  "db-Box_Squat_with_Chains": {
+    "video": "5tKk7sJICdk",
+    "kinetic": "309b88f2-17c4-4d34-97f3-356efa6cae13"
+  },
+  "db-Brachialis-SMR": {
+    "video": "0UClo99x2mY",
+    "kinetic": "67bce02f-94b1-488d-b440-7797d8ab546f"
+  },
+  "db-Bradford_Rocky_Presses": {
+    "video": "utxC_-PuRVs",
+    "kinetic": "00c47fde-4b21-42f6-8740-54228ab2fccf"
+  },
+  "db-Burpees": {
+    "video": "O3cfsO0WQ2E"
+  },
+  "db-Butt-Ups": {
+    "video": "fKbwSN6hwxw",
+    "kinetic": "aecca420-df92-4a5c-b500-8659e5f8735c"
+  },
+  "db-Butt_Lift_Bridge": {
+    "video": "eedJTiasudk",
+    "kinetic": "8a110130-5382-47e4-b9c3-fd686216095d"
+  },
+  "db-Cable_Chest_Press": {
+    "video": "FVWJglwid4I",
+    "kinetic": "42b9c7bf-549a-4c99-9020-df47f800653a"
+  },
+  "db-Cable_Crossover": {
+    "video": "50BDseX8lTY",
+    "kinetic": "38727539-abb7-47a9-95f3-f4043d91d999"
+  },
+  "db-Cable_Deadlifts": {
+    "video": "_4U_5JO3oiE",
+    "kinetic": "e2e44060-cdea-4fe5-ab95-4a2bc1910586"
+  },
+  "db-Cable_Hammer_Curls_-_Rope_Attachment": {
+    "video": "V8AR3SGzboU",
+    "kinetic": "b486c98b-9976-4106-9168-885b2243ae40"
+  },
+  "db-Cable_Hip_Adduction": {
+    "video": "P1pLE1jmnI0",
+    "kinetic": "204a61c5-0640-4174-8c33-14488fd97f93"
+  },
+  "db-Cable_Incline_Pushdown": {
+    "video": "6kFxX7PAYjM",
+    "kinetic": "128b791c-c036-4588-a083-19d39713caa5"
+  },
+  "db-Cable_Incline_Triceps_Extension": {
+    "video": "SeLB9dFAl1M",
+    "kinetic": "ebd5d9ce-7678-4251-a5e0-c59bb32784da"
+  },
+  "db-Cable_Internal_Rotation": {
+    "video": "0TxfJCE8yqU",
+    "kinetic": "e0fe3c92-0a82-4448-a895-77c6cd2ee063"
+  },
+  "db-Cable_Iron_Cross": {
+    "video": "SyrQiwTukUg",
+    "kinetic": "6c8fc4e4-794b-4f66-af5f-c189e7b938df"
+  },
+  "db-Cable_Judo_Flip": {
+    "video": "ZXgLEBdBD_8",
+    "kinetic": "8d5f3e56-9d62-49ad-b883-8327a02b7dcd"
+  },
+  "db-Cable_Lying_Triceps_Extension": {
+    "video": "SzQ9_1fwVZ0",
+    "kinetic": "dae640cc-f600-47b5-a5a7-f548beaacc45"
+  },
+  "db-Cable_One_Arm_Tricep_Extension": {
+    "video": "8rl4ioij6lc",
+    "kinetic": "fdfe3fce-94e7-4b38-ba77-5b4fdfb93dae"
+  },
+  "db-Cable_Reverse_Crunch": {
+    "video": "OdDUPN0JBBY",
+    "kinetic": "645938b3-1fcf-4815-8051-90bcb6fcf7a5"
+  },
+  "db-Cable_Rope_Rear-Delt_Rows": {
+    "video": "oDHr3vaZE0Y",
+    "kinetic": "5b9a142b-774f-41c1-b2bf-92726b25b144"
+  },
+  "db-Cable_Russian_Twists": {
+    "video": "KUsvxlmpPoI",
+    "kinetic": "f6bddd3b-6443-43de-bb69-9db65fb72389"
+  },
+  "db-Cable_Seated_Crunch": {
+    "video": "dxoOPAqDgos",
+    "kinetic": "81d7effe-2662-47a7-a70a-6333da8daf25"
+  },
+  "db-Cable_Seated_Lateral_Raise": {
+    "video": "eozOiJMU2f8",
+    "kinetic": "704e8b12-30c3-4798-a904-7f4813939a3d"
+  },
+  "db-Cable_Shoulder_Press": {
+    "video": "PqZNN-v8vJk",
+    "kinetic": "023df5e5-9fdf-4426-bf58-724d69e43de6"
+  },
+  "db-Cable_Shrugs": {
+    "video": "Wab3-dsZohU",
+    "kinetic": "a3e78eb7-25e9-4b51-8e19-4e3dd4d099f3"
+  },
+  "db-Cable_Wrist_Curl": {
+    "video": "WVAaKJvToe0",
+    "kinetic": "6b60aece-11f5-4116-9769-d081ee68908e"
+  },
+  "db-Calf-Machine_Shoulder_Shrug": {
+    "video": "8Qla9t5I8rc",
+    "kinetic": "b099dd30-8abf-4c5c-9dab-290c5446f5c7"
+  },
+  "db-Calf_Press": {
+    "video": "OMUvfMZOcSA",
+    "kinetic": "af803d51-5b1a-450a-9392-8b6c798f5138"
+  },
+  "db-Calf_Raise_On_A_Dumbbell": {
+    "video": "SRUtMJ0tE2A",
+    "kinetic": "a92100bf-c132-466d-a91b-fd1372c89ad7"
+  },
+  "db-Calf_Raises_-_With_Bands": {
+    "video": "ZDmCGE7gnak",
+    "kinetic": "bb3a74f6-e1f3-44db-b806-1ac5f9daf883"
+  },
+  "db-Calf_Stretch_Elbows_Against_Wall": {
+    "video": "_k9ZNkxelCA",
+    "kinetic": "fa735e61-9e3e-4c04-8a62-0f6e4096c586"
+  },
+  "db-Calf_Stretch_Hands_Against_Wall": {
+    "video": "tUA4MO1kXV8",
+    "kinetic": "c8a13e1a-2cb2-49cf-8a2a-a5ac66b8e610"
+  },
+  "db-Calves-SMR": {
+    "video": "w-e7YIpiok0",
+    "kinetic": "be4adec3-830e-49d4-9cda-7376f7cce862"
+  },
+  "db-Car_Deadlift": {
+    "video": "ktOWmBr4GFE",
+    "kinetic": "6177e55c-5947-4338-9b48-813db223ceb6"
+  },
+  "db-Car_Drivers": {
+    "video": "imTQ3AfwKSc",
+    "kinetic": "3473be57-ae04-4f5f-9ea6-ed9fc09a8f94"
+  },
+  "db-Carioca_Quick_Step": {
+    "video": "9iruUPg7PVI",
+    "kinetic": "762cbdb0-8ca5-4359-b361-5159b125933f"
+  },
+  "db-Cat_Stretch": {
+    "video": "GFBuCooCD6Y",
+    "kinetic": "3dbc26cb-514c-4d0c-8590-1f21e0f27df5"
+  },
+  "db-Catch_and_Overhead_Throw": {
+    "video": "THcoBHQ3Czw",
+    "kinetic": "830855f7-e0f9-43c6-904e-2a01afb5475b"
+  },
+  "db-Chain_Handle_Extension": {
+    "video": "W8DU99rAvXA",
+    "kinetic": "2f14858b-8f4d-4517-b267-541311f32ea8"
+  },
+  "db-Chain_Press": {
+    "video": "6gazJ4RTyAo",
+    "kinetic": "0a953385-0e06-4d53-aae4-aca2f10992de"
+  },
+  "db-Chair_Leg_Extended_Stretch": {
+    "video": "8_zQcRf9wEk",
+    "kinetic": "e992c0f6-4d1e-48e8-9154-684c5406dcf6"
+  },
+  "db-Chair_Lower_Back_Stretch": {
+    "video": "bEDH_uTcdf4",
+    "kinetic": "8e951965-4d70-4936-9936-1b7913a923b1"
+  },
+  "db-Chair_Squat": {
+    "video": "GIz1C3yfE1s"
+  },
+  "db-Chair_Upper_Body_Stretch": {
+    "video": "JUgWhMBNIU0",
+    "kinetic": "ba5fa89b-1215-46b4-9459-447cff0b42cc"
+  },
+  "db-Chest_And_Front_Of_Shoulder_Stretch": {
+    "video": "ICi4iiAn_n4",
+    "kinetic": "772c9901-5cdf-4337-a616-66f92bafe0f2"
+  },
+  "db-Chest_Push_from_3_point_stance": {
+    "video": "7r7D-pX7n3w",
+    "kinetic": "bd294614-9d3c-4f7d-a90a-010d6356bf51"
+  },
+  "db-Chest_Push_multiple_response": {
+    "video": "zkEy0iWYaBY",
+    "kinetic": "95398017-5510-4793-8b20-851fbb0e333b"
+  },
+  "db-Chest_Push_single_response": {
+    "video": "u2xZRCDNI30",
+    "kinetic": "8f3b36ea-8ac4-4c03-9ed0-eba3d22aa88c"
+  },
+  "db-Chest_Push_with_Run_Release": {
+    "video": "vFrzJ3oxJC8",
+    "kinetic": "c25fdf79-cca9-4f3d-83db-28c9440f1554"
+  },
+  "db-Chest_Stretch_on_Stability_Ball": {
+    "video": "UIEXBznkTGc",
+    "kinetic": "bdc3e192-8aca-4edd-8b3f-56f5605bb985"
+  },
+  "db-Childs_Pose": {
+    "video": "kH12QrSGedM",
+    "kinetic": "fd5f7934-3778-40d5-a771-07a23afd4367"
+  },
+  "db-Circus_Bell": {
+    "video": "aaQoWXfnddE",
+    "kinetic": "67ce33ef-adb7-4f02-be11-0e975dd82ead"
+  },
+  "db-Clean": {
+    "video": "8sTXxyK501Q",
+    "kinetic": "7e3b2b65-2020-4318-a00f-295e3e31ab93"
+  },
+  "db-Clean_Deadlift": {
+    "video": "iCWAMA9Zeus",
+    "kinetic": "d230e5b8-3772-4205-b52a-7929a741866f"
+  },
+  "db-Clean_Pull": {
+    "video": "xx8WkFrST2Y",
+    "kinetic": "f2e3faa9-85da-44bc-b009-d11631953177"
+  },
+  "db-Clean_Shrug": {
+    "video": "l5CVf0ztMMs",
+    "kinetic": "4b541a27-413e-44fc-bf52-bfe2221f89bd"
+  },
+  "db-Clean_and_Jerk": {
+    "video": "PjY1rH4_MOA",
+    "kinetic": "41566377-5e73-47e5-b4e8-d13f41397322"
+  },
+  "db-Clean_and_Press": {
+    "video": "MsOSMJ33CNA",
+    "kinetic": "3bf15186-0157-4014-9654-2dd165ab3b23"
+  },
+  "db-Clean_from_Blocks": {
+    "video": "T4EAdzwVEg4",
+    "kinetic": "230e0214-b3bc-4608-997e-7d1917cfc96a"
+  },
+  "db-Clock_Push-Up": {
+    "video": "Y2oTRppxnL0",
+    "kinetic": "446aca55-d6f7-4d4d-a122-28567a71d45c"
+  },
+  "db-Close-Grip_Barbell_Bench_Press": {
+    "video": "4yKLxOsrGfg",
+    "kinetic": "6467cd06-8f0e-4654-90ff-b6e14309abad"
+  },
+  "db-Close-Grip_Dumbbell_Press": {
+    "video": "eebXpmPGy2Y",
+    "kinetic": "173094b9-b589-45a8-a559-0b56676ad0c2"
+  },
+  "db-Close-Grip_EZ-Bar_Curl_with_Band": {
+    "video": "ZV-IMad-o9w",
+    "kinetic": "7ce676e1-3174-4383-a3c7-7e20b1ac1712"
+  },
+  "db-Close-Grip_EZ-Bar_Press": {
+    "video": "btrCQonIHKA",
+    "kinetic": "70c4f41c-c85c-4424-98ab-4ee487d66c40"
+  },
+  "db-Close-Grip_EZ_Bar_Curl": {
+    "video": "o74HeVd6BIw",
+    "kinetic": "9bf6f180-c2f3-43c8-8b58-441d66903273"
+  },
+  "db-Close-Grip_Front_Lat_Pulldown": {
+    "video": "ecRF8ERf2q4",
+    "kinetic": "8e10b953-e3a3-4b00-82ef-cd9c71be64e9"
+  },
+  "db-Close-Grip_Push-Up_off_of_a_Dumbbell": {
+    "video": "kkcrI1Dn5U0",
+    "kinetic": "b70fe763-4ea0-4ce2-87b9-6007637df5eb"
+  },
+  "db-Close-Grip_Standing_Barbell_Curl": {
+    "video": "vSupPQiBkeY",
+    "kinetic": "96424a87-79bf-4fc9-83a1-f192a5e41762"
+  },
+  "db-Cocoons": {
+    "video": "anSY8wZtnqk",
+    "kinetic": "538ff3a1-14d9-4c2f-8df3-01d7a41c1170"
+  },
+  "db-Conans_Wheel": {
+    "video": "edReRpYEX5w",
+    "kinetic": "88a13ef7-ada4-432f-825a-12775c416a6c"
+  },
+  "db-Cross-Body_Crunch": {
+    "video": "En69Xp29Ecs",
+    "kinetic": "1c385513-ca49-409f-b5c1-70baa8e74fb3"
+  },
+  "db-Cross_Over_-_With_Bands": {
+    "video": "ZY-O8MWvLsw",
+    "kinetic": "6379f1b8-a403-4ed3-aaad-35812c964266"
+  },
+  "db-Crossover_Reverse_Lunge": {
+    "video": "3Y___fVQbnc",
+    "kinetic": "2782e2b0-3c8d-4f9f-8a25-649ae6823668"
+  },
+  "db-Crucifix": {
+    "video": "5cbUeYKu6CA",
+    "kinetic": "05e21b44-ba67-490f-ad09-19ab5e72aad1"
+  },
+  "db-Crunch_-_Hands_Overhead": {
+    "video": "XbrA2n8aEHE",
+    "kinetic": "e3ea7c68-0cdf-4ad6-a6dd-77f0402153d4"
+  },
+  "db-Crunch_-_Legs_On_Exercise_Ball": {
+    "video": "meo3bhh8NPk",
+    "kinetic": "4e5d695e-8ad0-41b3-85d8-1ed98fc597e8"
+  },
+  "db-Crunches": {
+    "video": "cQ5JKgEZCU4",
+    "kinetic": "b76d7d8f-4fe9-4e80-a906-97c7ac75e90e"
+  },
+  "db-Cuban_Press": {
+    "video": "oQJoK0a3h44",
+    "kinetic": "f7fc2ed2-0dba-4a40-ab56-994c3f43fd63"
+  },
+  "db-Dancers_Stretch": {
+    "video": "zANH3GMOMG4",
+    "kinetic": "8aa2b6c2-6809-4574-ac5a-7ecc330c53d4"
+  },
+  "db-Deadlift_with_Bands": {
+    "video": "F6xPIZC6lhM",
+    "kinetic": "44c111bd-2674-4193-a789-c3238acd9963"
+  },
+  "db-Deadlift_with_Chains": {
+    "video": "RS6R7pAD6Ao",
+    "kinetic": "7581471c-9d3e-47d2-8c59-83ad51d65b5f"
+  },
+  "db-Decline_Close-Grip_Bench_To_Skull_Crusher": {
+    "video": "sLae_WpobiM",
+    "kinetic": "1e381773-ea1c-40f4-b9de-76d8bf9d6084"
+  },
+  "db-Decline_Crunch": {
+    "video": "FRzQXeN1hro",
+    "kinetic": "b9c6174b-f5c6-4ec3-b638-950a169e00b5"
+  },
+  "db-Decline_Dumbbell_Flyes": {
+    "video": "IMALXhhHRKM",
+    "kinetic": "2f6757b4-2f04-4232-9264-1b7dd3ce3a02"
+  },
+  "db-Decline_Dumbbell_Triceps_Extension": {
+    "video": "KBzVTsTMgqA",
+    "kinetic": "7dc03a42-4af6-4d2f-a8fb-1dd785621f97"
+  },
+  "db-Decline_EZ_Bar_Triceps_Extension": {
+    "video": "BPfkZ0COUJs",
+    "kinetic": "1896e407-c8f1-4610-9cb8-1bf7b44599e8"
+  },
+  "db-Decline_Oblique_Crunch": {
+    "video": "YAPmiC58U3U",
+    "kinetic": "9d7316a7-8dd7-442d-9279-c26b1a2059bc"
+  },
+  "db-Decline_Reverse_Crunch": {
+    "video": "YcMj0EEadQo",
+    "kinetic": "3d18f2a2-a51b-42e9-ad13-7d41b2a069d4"
+  },
+  "db-Decline_Smith_Press": {
+    "video": "aoOKIxHbhGE",
+    "kinetic": "710d2013-c457-4b36-afff-bd1e0d4ee129"
+  },
+  "db-Deficit_Deadlift": {
+    "video": "CpWsUsqBtN8",
+    "kinetic": "029f2f9b-ad43-4731-bd29-e3dfe360e034"
+  },
+  "db-Depth_Jump_Leap": {
+    "video": "AzPJZHOmGEg",
+    "kinetic": "646beb97-d22c-499f-b85b-300b5b745d66"
+  },
+  "db-Dip_Machine": {
+    "video": "kbmVlw-i0Vs",
+    "kinetic": "0fc77a47-891c-4a1a-a057-6b555890ba38"
+  },
+  "db-Dips_-_Chest_Version": {
+    "video": "NuhXmq6x9Sk",
+    "kinetic": "73f26c0a-abce-4534-9457-3bfa6c0f2b60"
+  },
+  "db-Dips_-_Triceps_Version": {
+    "video": "x5BXzsPkaww",
+    "kinetic": "90a97df1-5e9e-445c-bdca-297a58578d34"
+  },
+  "db-Donkey_Calf_Raises": {
+    "video": "r30EoMPSNns",
+    "kinetic": "5ed7db60-3c20-49ca-ab18-6adcb08f9376"
+  },
+  "db-Double_Kettlebell_Alternating_Hang_Clean": {
+    "video": "F0gKY1eMK8M",
+    "kinetic": "e9147cfd-021b-4e20-8a97-f47e4bd8934f"
+  },
+  "db-Double_Kettlebell_Jerk": {
+    "video": "rXoIpTfY3e4",
+    "kinetic": "337140c5-af4d-4da0-9f24-c733558a2d28"
+  },
+  "db-Double_Kettlebell_Push_Press": {
+    "video": "nCNmFdiuqBc",
+    "kinetic": "22ae201b-07c7-4404-bcd5-8e035d230418"
+  },
+  "db-Double_Kettlebell_Snatch": {
+    "video": "1lusE5oVlyI",
+    "kinetic": "a314653e-50a0-415d-8df3-72d977dac24e"
+  },
+  "db-Double_Kettlebell_Windmill": {
+    "video": "E6gpvI1pFnY",
+    "kinetic": "a5948ca7-1d5d-4552-9918-721a7b8ad8fc"
+  },
+  "db-Double_Leg_Butt_Kick": {
+    "video": "RoQnv1L74jg",
+    "kinetic": "17709c84-79b4-43c1-a0c1-184773d08d22"
+  },
+  "db-Downward_Facing_Balance": {
+    "video": "PRja65swvic",
+    "kinetic": "8215c34f-7787-4729-ad89-337feeb653c0"
+  },
+  "db-Drag_Curl": {
+    "video": "Xh-NdDOUqhE",
+    "kinetic": "4f630124-c5ed-4dba-a349-4fe4df5ec82f"
+  },
+  "db-Drop_Push": {
+    "video": "xeYtZkHNPjg",
+    "kinetic": "611c600c-1bb9-4e3f-97c6-c2f9c7d5eaa5"
+  },
+  "db-Dumbbell_Alternate_Bicep_Curl": {
+    "video": "BYfbajT1KCA",
+    "kinetic": "82d1ac9b-c306-4508-a492-f4916b7a989a"
+  },
+  "db-Dumbbell_Bench_Press_with_Neutral_Grip": {
+    "video": "Oq5MMAbUE2o",
+    "kinetic": "c5b0fcc0-c6c5-4047-a499-6b8ee4b84007"
+  },
+  "db-Dumbbell_Bicep_Curl": {
+    "video": "cBSD6mQIPQk",
+    "kinetic": "dc04b2c1-9a52-41c0-9dfd-eeb6e2639e55"
+  },
+  "db-Dumbbell_Clean": {
+    "video": "lRxrXPiZ7fw",
+    "kinetic": "48ade2c4-964c-49f0-ab3d-eea1112bf4b4"
+  },
+  "db-Dumbbell_Flyes": {
+    "video": "eozdVDA78K0",
+    "kinetic": "dbef58d1-bda6-44e3-8f8d-e0af657ef47e"
+  },
+  "db-Dumbbell_Incline_Shoulder_Raise": {
+    "video": "--JuKZkqeIE",
+    "kinetic": "9ab7b182-9fb1-4adb-8c5c-0a28393430e5"
+  },
+  "db-Dumbbell_Lunges": {
+    "video": "mJilHWIBWO8",
+    "kinetic": "c1bf50be-2329-4dd8-8306-834690dd42dc"
+  },
+  "db-Dumbbell_Lying_One-Arm_Rear_Lateral_Raise": {
+    "video": "hsglKkHnGDs",
+    "kinetic": "afe43f4e-8544-4cd8-9f4e-d36ec09bfd23"
+  },
+  "db-Dumbbell_Lying_Pronation": {
+    "video": "M_pkj9o2cnM",
+    "kinetic": "f69d553a-89ee-4b26-9873-432a79f51029"
+  },
+  "db-Dumbbell_Lying_Rear_Lateral_Raise": {
+    "video": "xGfezA8nYAE",
+    "kinetic": "d22e2203-d618-4f51-954e-da3bbe1c87a1"
+  },
+  "db-Dumbbell_Lying_Supination": {
+    "video": "STPrYroEy1g",
+    "kinetic": "03230ce7-643b-4bef-b8cb-f3961b28786c"
+  },
+  "db-Dumbbell_One-Arm_Shoulder_Press": {
+    "video": "lcaWpewC3Wg",
+    "kinetic": "7b00959c-83f9-47f7-9066-f10aa787a195"
+  },
+  "db-Dumbbell_One-Arm_Triceps_Extension": {
+    "video": "F3w6m0aENVQ",
+    "kinetic": "b503ddd7-922a-4e2e-9590-1dd81bc098c1"
+  },
+  "db-Dumbbell_One-Arm_Upright_Row": {
+    "video": "2XHji5tl6qY",
+    "kinetic": "f6a3cb02-3b32-49bb-bf1f-b1435156a0f7"
+  },
+  "db-Dumbbell_Prone_Incline_Curl": {
+    "video": "0zsvm1h_-M4",
+    "kinetic": "4e48d2e4-b09d-460c-94a4-a6153f472b7f"
+  },
+  "db-Dumbbell_Raise": {
+    "video": "xyK8UiC-BUw",
+    "kinetic": "8cd73f45-3b1e-4e12-8af1-aad2113cc32e"
+  },
+  "db-Dumbbell_Rear_Lunge": {
+    "video": "Q2k3kYbtOcI",
+    "kinetic": "ff896ffe-c2c5-4037-82d1-fe8524d31d0a"
+  },
+  "db-Dumbbell_Scaption": {
+    "video": "v1Tn5yb29Ag",
+    "kinetic": "9e994a1d-f4d9-4549-9142-b5752050f687"
+  },
+  "db-Dumbbell_Seated_Box_Jump": {
+    "video": "uozrKs3YPAI",
+    "kinetic": "ee763933-3c46-4a99-bf28-4c24ee012c4d"
+  },
+  "db-Dumbbell_Seated_One-Leg_Calf_Raise": {
+    "video": "_3l43m-1Gew",
+    "kinetic": "bd77cd32-2dd5-4424-a2f1-9e73af449b08"
+  },
+  "db-Dumbbell_Shrug": {
+    "video": "rFsSeClGnNA",
+    "kinetic": "cf1b4593-ff7a-4665-8698-aede18272ee2"
+  },
+  "db-Dumbbell_Side_Bend": {
+    "video": "BDXhn8ta3Vo",
+    "kinetic": "06d09a31-0821-407c-8031-47736fe94cf0"
+  },
+  "db-Dumbbell_Squat": {
+    "video": "v_c67Omje48",
+    "kinetic": "486e1ee3-ced8-4022-8ab7-eb5e0a4c47aa"
+  },
+  "db-Dumbbell_Squat_To_A_Bench": {
+    "video": "SbXUg0YHvBk",
+    "kinetic": "d7197b65-849e-4d1b-9359-5c64b906916f"
+  },
+  "db-Dumbbell_Step_Ups": {
+    "video": "9ZknEYboBOQ",
+    "kinetic": "5ba27461-f8d4-44b4-9c33-3391273091b2"
+  },
+  "db-Dumbbell_Tricep_Extension_-Pronated_Grip": {
+    "video": "2GtAcrzUAYo",
+    "kinetic": "300d97ba-198f-48a9-a789-33345dc0f822"
+  },
+  "db-Dynamic_Back_Stretch": {
+    "video": "tC3ZHGcgbWs",
+    "kinetic": "d3f47842-118c-4146-92b3-3cae67c0f697"
+  },
+  "db-Dynamic_Chest_Stretch": {
+    "video": "urICkMgMrjk",
+    "kinetic": "380df765-ce99-4518-8947-50c163c6e8f4"
+  },
+  "db-Elbow_Circles": {
+    "video": "2nb5jTSVRjo",
+    "kinetic": "f19b5409-a38d-4b9e-969c-cc36662a533e"
+  },
+  "db-Elbow_to_Knee": {
+    "video": "FcjwuLMdGyM",
+    "kinetic": "d2830a16-e9e2-4264-a9bf-f56f3b4ba5ec"
+  },
+  "db-Elbows_Back": {
+    "video": "rhtadqkrWo0",
+    "kinetic": "907ffbc8-eab8-4614-914b-848efadd19cf"
+  },
+  "db-Elevated_Back_Lunge": {
+    "video": "Hgsq3pY1oZw",
+    "kinetic": "a275ef79-91b2-4171-ba9a-c86c26aa45d2"
+  },
+  "db-Elevated_Cable_Rows": {
+    "video": "1dY7ovFjLmE",
+    "kinetic": "b1fa9b4a-0c85-4685-824b-1782500bb786"
+  },
+  "db-Elliptical_Trainer": {
+    "video": "YWfswVvOaiI",
+    "kinetic": "1ab35247-3d4a-4988-9642-a2a97c4cae03"
+  },
+  "db-Exercise_Ball_Crunch": {
+    "video": "3aQXaB4PU_A",
+    "kinetic": "9746aa95-d060-4187-adb8-14b682ed64bb"
+  },
+  "db-Exercise_Ball_Pull-In": {
+    "video": "ZvSwTGgETIo",
+    "kinetic": "56670074-cb06-4d35-a87a-414770608f56"
+  },
+  "db-Extended_Range_One-Arm_Kettlebell_Floor_Press": {
+    "video": "B340QckIfJM",
+    "kinetic": "8cc7d39e-1c69-4d44-8c39-222902435614"
+  },
+  "db-External_Rotation": {
+    "video": "uDckBZPRjF4"
+  },
+  "db-External_Rotation_with_Band": {
+    "video": "_UvmPNGtlPM",
+    "kinetic": "781f6d63-2286-43a5-91e5-9782580ed20d"
+  },
+  "db-External_Rotation_with_Cable": {
+    "video": "GxDF2AYsI1Q",
+    "kinetic": "12a2db34-cc62-46da-a48b-9da697b8dc97"
+  },
+  "db-Fan_Bike": {
+    "video": "RPY7HTGfOiU"
+  },
+  "db-Farmers_Walk": {
+    "video": "lLAw6fUccKA",
+    "kinetic": "9ce29b8d-f815-4e9a-904c-676efd4a8808"
+  },
+  "db-Fast_Skipping": {
+    "video": "UDhuaNieats",
+    "kinetic": "dc59aedc-619a-4b9b-9806-6aae4d913496"
+  },
+  "db-Finger_Curls": {
+    "video": "gnDRXH2J5Yc",
+    "kinetic": "da09d79e-194b-4fb2-a14b-aab44ea05d13"
+  },
+  "db-Flat_Bench_Cable_Flyes": {
+    "video": "D04sUKQi85Y",
+    "kinetic": "9ef63f45-4929-4365-ab05-c4a25f0c7afd"
+  },
+  "db-Flat_Bench_Leg_Pull-In": {
+    "video": "GPBVNHl5cS8",
+    "kinetic": "6e37b810-d9a2-45c8-8145-592799bf95d2"
+  },
+  "db-Flat_Bench_Lying_Leg_Raise": {
+    "video": "3WbEUWavHtE",
+    "kinetic": "3daddfc1-14f2-41fb-9b81-8d72d41be053"
+  },
+  "db-Flexor_Incline_Dumbbell_Curls": {
+    "video": "DCe8f6vMe9A",
+    "kinetic": "b90cadfe-59f0-4b1d-bba9-dd9c4899afd9"
+  },
+  "db-Floor_Glute-Ham_Raise": {
+    "video": "dt0YcFf1E8E",
+    "kinetic": "6c16a45d-04c7-4540-924d-2de9deacacb3"
+  },
+  "db-Floor_Press": {
+    "video": "UBmpZ7l5Nlk",
+    "kinetic": "fca3a9f1-d730-48a1-b4ee-d8180d4d6063"
+  },
+  "db-Floor_Press_with_Chains": {
+    "video": "lEr39_Yz5-Y",
+    "kinetic": "b22f89de-5c9e-472e-84d6-c4fbbb32f3d7"
+  },
+  "db-Foot-SMR": {
+    "video": "o7_yW9ROeHs",
+    "kinetic": "46e41677-9e7d-4746-b67e-1ef93091b902"
+  },
+  "db-Forward_Drag_with_Press": {
+    "video": "u3RZXe1kqLA",
+    "kinetic": "f9c771ab-242b-4873-ba8b-9b510ff87013"
+  },
+  "db-Frankenstein_Squat": {
+    "video": "QP24iQjcYCk",
+    "kinetic": "c6adee72-1ae4-4d76-8052-0a4acdda1db7"
+  },
+  "db-Freehand_Jump_Squat": {
+    "video": "dtJ6kOV5dUc",
+    "kinetic": "327000e7-d991-4a9e-a335-a4a74ce3228e"
+  },
+  "db-Frog_Hops": {
+    "video": "C54LoE13DUo",
+    "kinetic": "341e53f5-f6bc-47b8-97d2-678bb09e73ef"
+  },
+  "db-Frog_Sit-Ups": {
+    "video": "TLJbFKgkonQ",
+    "kinetic": "12f092f8-52cd-4ac9-ba92-1d308570865e"
+  },
+  "db-Front_Barbell_Squat_To_A_Bench": {
+    "video": "2K_DrX3xiRA",
+    "kinetic": "adaa7ecb-2899-449f-b735-f7ead38ced5b"
+  },
+  "db-Front_Box_Jump": {
+    "video": "G-bxQY57mKc",
+    "kinetic": "22de226f-213d-43ff-a333-6832df722b26"
+  },
+  "db-Front_Cable_Raise": {
+    "video": "KjqHI59JizY",
+    "kinetic": "0e67aca8-5133-4307-82b9-3a99605bcaec"
+  },
+  "db-Front_Cone_Hops_or_hurdle_hops": {
+    "video": "kkSdFLo2Yhc",
+    "kinetic": "6162d53c-fc5f-4060-b51b-62f7f8f0b3c5"
+  },
+  "db-Front_Dumbbell_Raise": {
+    "video": "-t7fuZ0KhDA",
+    "kinetic": "cb6252e6-88b5-48b7-8204-0c427c64932c"
+  },
+  "db-Front_Incline_Dumbbell_Raise": {
+    "video": "pJklk7UR69s",
+    "kinetic": "0ddd37d0-66e6-414f-a6cb-9648fa9f7987"
+  },
+  "db-Front_Leg_Raises": {
+    "video": "3b5eUR2STik",
+    "kinetic": "eb66433a-2569-47a6-ad6a-d40e038bc9fb"
+  },
+  "db-Front_Plate_Raise": {
+    "video": "-TlT6aXNok4",
+    "kinetic": "7a5c3f92-727f-4221-ab52-e7d1cc3ef4d8"
+  },
+  "db-Front_Raise_And_Pullover": {
+    "video": "X_eGLtiWZSs",
+    "kinetic": "924f3265-d476-464a-9592-e0dbe7b1bbff"
+  },
+  "db-Front_Squat_Clean_Grip": {
+    "video": "tW2H0Ib_hQw",
+    "kinetic": "ce6fb600-256c-409a-b456-5c32abd5b4d1"
+  },
+  "db-Front_Squats_With_Two_Kettlebells": {
+    "video": "yv1Nygxx7rk",
+    "kinetic": "d1875026-d5c8-406d-8bd4-56a89855bf6a"
+  },
+  "db-Front_Two-Dumbbell_Raise": {
+    "video": "-t7fuZ0KhDA",
+    "kinetic": "0f476cd9-b501-45fc-a4e7-8cce242a8022"
+  },
+  "db-Full_Range-Of-Motion_Lat_Pulldown": {
+    "video": "SALxEARiMkw",
+    "kinetic": "244273ca-007b-4f42-a3cf-c6fa17f3b4e2"
+  },
+  "db-Gironda_Sternum_Chins": {
+    "video": "58QkcGVA12A",
+    "kinetic": "34955e51-b9f6-4a74-ad4b-65523a76a779"
+  },
+  "db-Glute_Ham_Raise": {
+    "video": "Co7xAWe3hwo",
+    "kinetic": "cd74ef6b-3ef0-4053-9fc3-d15b1f91e973"
+  },
+  "db-Good_Morning": {
+    "video": "0Syp9iyINZ4",
+    "kinetic": "b6058e96-7d25-4ee4-8d83-8e28a2a2512b"
+  },
+  "db-Good_Morning_off_Pins": {
+    "video": "8DxlaI1dGho",
+    "kinetic": "f65e29fa-bfc2-4d18-8d8c-d24a9b291d80"
+  },
+  "db-Gorilla_Chin_Crunch": {
+    "video": "4cXIO4_HGsw",
+    "kinetic": "59977ebe-2f1a-4815-a24b-24cac8a5c6a1"
+  },
+  "db-Groin_and_Back_Stretch": {
+    "video": "6sLC_x1tUT0",
+    "kinetic": "39cf962c-2916-4836-90c4-9321826117eb"
+  },
+  "db-Groiners": {
+    "video": "qdSSM1VWIMM",
+    "kinetic": "6aad78ee-5135-4f97-a61d-9ebfdfbe4cba"
+  },
+  "db-Hammer_Grip_Incline_DB_Bench_Press": {
+    "video": "G4qnXn5BjhI",
+    "kinetic": "24b4964b-df04-4e9b-a1f7-a236f10a8fd4"
+  },
+  "db-Hamstring-SMR": {
+    "video": "wQ6uUuBWCbw",
+    "kinetic": "45815f43-d9c5-4307-8faf-62e95a3051b2"
+  },
+  "db-Hamstring_Stretch": {
+    "video": "Nzy6_F9s6QI",
+    "kinetic": "d3328096-e7cf-4163-8772-7c16f4d02e1c"
+  },
+  "db-Handstand_Push-Ups": {
+    "video": "PDKmh0OJ6Ic",
+    "kinetic": "1479318c-85fd-4df8-bf36-c4023aa63c24"
+  },
+  "db-Hang_Clean": {
+    "video": "WCdhjfg7fv4",
+    "kinetic": "012ca1e3-84a0-49e8-92f5-257c0b600066"
+  },
+  "db-Hang_Clean_-_Below_the_Knees": {
+    "video": "OM_olNPOeck",
+    "kinetic": "323a1a41-1c3d-4cda-974f-eec6e5e5e9da"
+  },
+  "db-Hang_Snatch": {
+    "video": "Php-RclQ1yU",
+    "kinetic": "a2e49b37-0db8-41c1-8d2c-ea8a4d52acce"
+  },
+  "db-Hang_Snatch_-_Below_Knees": {
+    "video": "OE3haqtWJpo",
+    "kinetic": "839097f7-7a34-4d39-8c9c-48f93191dd4d"
+  },
+  "db-Hanging_Bar_Good_Morning": {
+    "video": "wp4lOBIKQh4",
+    "kinetic": "9908c147-7391-4227-9e3e-ec1e7f526e93"
+  },
+  "db-Hanging_Pike": {
+    "video": "wVRlRmGsZ2w",
+    "kinetic": "707f3078-1613-44dc-9287-45d82bdfa3a0"
+  },
+  "db-Heaving_Snatch_Balance": {
+    "video": "xoXwoXoJo_Y",
+    "kinetic": "7a0df3b5-2eac-4cd0-96ab-4d435257133a"
+  },
+  "db-Heavy_Bag_Thrust": {
+    "video": "Av0hD5PNNpA",
+    "kinetic": "4caa2585-e248-4076-bd8b-9a338b56666a"
+  },
+  "db-High_Cable_Curls": {
+    "video": "ONzEBGwCAQU",
+    "kinetic": "4ec14da6-499f-4293-a40a-412881edcb88"
+  },
+  "db-Hip_Circles_prone": {
+    "video": "c9qsW_OnpTc",
+    "kinetic": "f2fd561b-2b29-4497-a23b-f5574d4380ff"
+  },
+  "db-Hip_Extension_with_Bands": {
+    "video": "UHQt49fxraQ",
+    "kinetic": "0ac91260-dbac-40b7-8e68-d82faaefd7cd"
+  },
+  "db-Hip_Flexion_with_Band": {
+    "video": "drh1C9wVVYI",
+    "kinetic": "45a2bc69-ce60-42d0-b394-4c6607b54834"
+  },
+  "db-Hip_Lift_with_Band": {
+    "video": "fp36r4LYV_Q",
+    "kinetic": "70c694dd-6f2f-4393-897c-cdbdaba90ba3"
+  },
+  "db-Hug_A_Ball": {
+    "video": "ZeI9hra6E8A",
+    "kinetic": "12302cd5-5f76-404a-a95a-32efd88400e4"
+  },
+  "db-Hug_Knees_To_Chest": {
+    "video": "7xy99ZgARVA",
+    "kinetic": "3de05e1f-a3f8-4783-b85e-4c3988a1a3f7"
+  },
+  "db-Hurdle_Hops": {
+    "video": "SuddHMMcK5I",
+    "kinetic": "de510070-de01-4fad-a636-9714674f3e4c"
+  },
+  "db-Hyperextensions_Back_Extensions": {
+    "video": "qtjJUWCnDyE",
+    "kinetic": "5c571184-2754-48ea-8470-dcf6041ce1e3"
+  },
+  "db-Hyperextensions_With_No_Hyperextension_Bench": {
+    "video": "jebYweZO9wU",
+    "kinetic": "07be9be1-afb2-4fdc-b7d2-daa6a0a99855"
+  },
+  "db-IT_Band_and_Glute_Stretch": {
+    "video": "T5CYbfByXPo",
+    "kinetic": "1e175282-67f9-4407-a66f-a6e6628be380"
+  },
+  "db-Iliotibial_Tract-SMR": {
+    "video": "Ncl0oa4pD-8",
+    "kinetic": "7235fa09-2480-4d40-b773-2668642ef0e9"
+  },
+  "db-Inchworm": {
+    "video": "IwhxkfdFIvA",
+    "kinetic": "39a90e51-d140-4988-ac2b-eb4794879f48"
+  },
+  "db-Incline_Barbell_Triceps_Extension": {
+    "video": "ceBWWifK11M",
+    "kinetic": "f68299b6-094d-4ee0-9a7c-a29431f82697"
+  },
+  "db-Incline_Bench_Pull": {
+    "video": "H_QxZG2bz20",
+    "kinetic": "a6d1ff7c-6391-49a5-9dc3-519d101f2d4f"
+  },
+  "db-Incline_Cable_Chest_Press": {
+    "video": "K88hDCAfjMU",
+    "kinetic": "6b4326d6-9dc7-48c0-8c28-ff3c999b14ed"
+  },
+  "db-Incline_Cable_Flye": {
+    "video": "bptdQtH7IQA",
+    "kinetic": "cab6b423-6d3b-4fcc-84a5-55f563ca6806"
+  },
+  "db-Incline_Dumbbell_Bench_With_Palms_Facing_In": {
+    "video": "SQF1eEo6phU",
+    "kinetic": "71047df5-02ec-48b5-b481-4c6e354b97bf"
+  },
+  "db-Incline_Dumbbell_Flyes": {
+    "video": "idAvu2HvqSQ",
+    "kinetic": "11ef841c-5be4-43e5-8080-400a0f295671"
+  },
+  "db-Incline_Dumbbell_Flyes_-_With_A_Twist": {
+    "video": "JcThMhNOKlw",
+    "kinetic": "4f84af03-3394-4a19-853b-64805586f1e8"
+  },
+  "db-Incline_Hammer_Curls": {
+    "video": "cbRSu8Ws_hs",
+    "kinetic": "a12d01ac-feeb-42df-9dc2-2c5564b23971"
+  },
+  "db-Incline_Inner_Biceps_Curl": {
+    "video": "L9nnbFzdl3Y",
+    "kinetic": "0b4c8108-e1dc-4b22-993d-eb3d68eccf9d"
+  },
+  "db-Incline_Push-Up_Close-Grip": {
+    "video": "XARFPzMnEJU",
+    "kinetic": "5c754ba7-1f8a-4c38-8ca2-e00f4d4ce3bf"
+  },
+  "db-Incline_Push-Up_Depth_Jump": {
+    "video": "x3UvaySw0ys",
+    "kinetic": "c1548b2a-17da-4ac9-9393-568498d9a79d"
+  },
+  "db-Incline_Push-Up_Medium": {
+    "video": "cfns5VDVVvk",
+    "kinetic": "85beec99-ffc5-4e66-8d68-5b64f35dd80b"
+  },
+  "db-Incline_Push-Up_Reverse_Grip": {
+    "video": "VTL6dlwQhmc",
+    "kinetic": "7f35ba4b-bf75-4202-a2a5-3f5414df5b88"
+  },
+  "db-Incline_Push-Up_Wide": {
+    "video": "cfns5VDVVvk",
+    "kinetic": "e4fe9f22-9f45-46b0-adc4-6ce212d7f77c"
+  },
+  "db-Intermediate_Groin_Stretch": {
+    "video": "YANA2VJeJRY",
+    "kinetic": "e70a7e66-f5e1-4a43-9ef9-3d38c1d781be"
+  },
+  "db-Intermediate_Hip_Flexor_and_Quad_Stretch": {
+    "video": "x9OBsC8zyzE",
+    "kinetic": "2808b5ed-d408-446c-a367-55fd7721e614"
+  },
+  "db-Internal_Rotation_with_Band": {
+    "video": "ZXncuZKonas",
+    "kinetic": "04926f64-2493-4bf5-9468-1fda037f16d6"
+  },
+  "db-Inverted_Row_with_Straps": {
+    "video": "utTuYn6ncGE",
+    "kinetic": "10404924-0101-45e5-ac74-2c201daa9b0c"
+  },
+  "db-Iron_Cross": {
+    "video": "PcJO0gfKEAc",
+    "kinetic": "2f0b8724-97bb-4bbd-8c93-580e34d94d19"
+  },
+  "db-Iron_Crosses_stretch": {
+    "video": "24nPU3J_1e8",
+    "kinetic": "047f91d9-7d61-4054-b26a-135b2b7000ae"
+  },
+  "db-Isometric_Chest_Squeezes": {
+    "video": "anxpxp0rbHs",
+    "kinetic": "c957f1cc-d678-4f63-a8f0-7c9f08180236"
+  },
+  "db-Isometric_Wipers": {
+    "video": "XtQ-Kx_1OVs",
+    "kinetic": "2ebe40e5-f60d-4cb9-a674-15d2e076dcba"
+  },
+  "db-Jackknife_Sit-Up": {
+    "video": "GEZ8NLbtc8Q",
+    "kinetic": "0a29fd0f-7d93-4507-a170-f77e3f52e8d4"
+  },
+  "db-Janda_Sit-Up": {
+    "video": "d_2-bJFmqWw",
+    "kinetic": "31ecc35c-8506-4f91-817a-8fcb022adbd1"
+  },
+  "db-Jefferson_Squats": {
+    "video": "9TbV93ZQEXY",
+    "kinetic": "c72612c9-cc2a-4f9d-8caf-fb9b37afc88b"
+  },
+  "db-Jerk_Balance": {
+    "video": "VWU_0OwXoPQ",
+    "kinetic": "6dacb3a2-f211-42a1-b983-2727b746ef5d"
+  },
+  "db-Jerk_Dip_Squat": {
+    "video": "2eu_TTpkPN8",
+    "kinetic": "1ae0780f-a488-4d48-834f-f0e59fdd7f47"
+  },
+  "db-Jogging_Treadmill": {
+    "video": "5PjFRBEAM8I",
+    "kinetic": "a8dc67ad-c43e-4d81-a587-99652aaae969"
+  },
+  "db-Jumping_Jacks": {
+    "video": "4QcSLaqUJBo"
+  },
+  "db-Keg_Load": {
+    "video": "GtI0Z0MHvDQ",
+    "kinetic": "1125fd60-4f7e-44a9-ab5a-717d31bff9c9"
+  },
+  "db-Kettlebell_Arnold_Press": {
+    "video": "pTLPIpSFI9c",
+    "kinetic": "f2978d89-b785-4a6a-b256-0e41095c3ea4"
+  },
+  "db-Kettlebell_Dead_Clean": {
+    "video": "VJ_3XuYlrKY",
+    "kinetic": "0b651522-45bd-42e3-b364-b81089fca5ab"
+  },
+  "db-Kettlebell_Figure_8": {
+    "video": "xpHWMC2_e3c",
+    "kinetic": "fdb0da1f-a26e-4943-8daa-ae3c261522e0"
+  },
+  "db-Kettlebell_Halo": {
+    "video": "XzqwVP_wSpc"
+  },
+  "db-Kettlebell_Halo_With_Overhead_Extension": {
+    "video": "U3VjpxONIGw"
+  },
+  "db-Kettlebell_Hang_Clean": {
+    "video": "WdO6TfgWis8",
+    "kinetic": "da7b09f0-720c-4055-97fb-9782dbd89eb0"
+  },
+  "db-Kettlebell_One-Legged_Deadlift": {
+    "video": "b9bHy3ojQWA",
+    "kinetic": "ed4b7570-ab5f-4800-abe6-57c3a4658fc4"
+  },
+  "db-Kettlebell_Overhead_Triceps_Extension": {
+    "video": "55ynz3DR-xA"
+  },
+  "db-Kettlebell_Pass_Between_The_Legs": {
+    "video": "dPqGBoegbj8",
+    "kinetic": "c37bc0cd-ff5f-488c-bd5f-c5589383701a"
+  },
+  "db-Kettlebell_Pirate_Ships": {
+    "video": "Q9t1xZRFnow",
+    "kinetic": "8a7de472-62a7-4874-bc3f-7eeb2dc64fea"
+  },
+  "db-Kettlebell_Pistol_Squat": {
+    "video": "3dMMJMSpFV0",
+    "kinetic": "77b89983-da93-4e96-987a-9af8a743d97c"
+  },
+  "db-Kettlebell_Seated_Press": {
+    "video": "vSjthx8vHNs",
+    "kinetic": "f1666307-f7d1-448f-9e43-20d494852468"
+  },
+  "db-Kettlebell_Seesaw_Press": {
+    "video": "U7zru_zkHDM",
+    "kinetic": "62db4613-9448-444c-b273-002030ec31ac"
+  },
+  "db-Kettlebell_Sumo_High_Pull": {
+    "video": "P6FmhYC3PYM",
+    "kinetic": "12623794-574f-4d27-b88b-c86438b4df50"
+  },
+  "db-Kettlebell_Thruster": {
+    "video": "is3SP_5TW8Q",
+    "kinetic": "3a28921a-a3d0-44dc-8e56-e987c2a0566d"
+  },
+  "db-Kettlebell_Turkish_Get-Up_Lunge_style": {
+    "video": "rB2Uce6kJJc",
+    "kinetic": "4600bd41-5765-471a-a02e-0e127d471811"
+  },
+  "db-Kettlebell_Turkish_Get-Up_Squat_style": {
+    "video": "ApoAgK2MGgM",
+    "kinetic": "7d9a22d8-f434-4f9a-b151-baa2f4d78304"
+  },
+  "db-Kettlebell_Windmill": {
+    "video": "l77n4NJDLmA",
+    "kinetic": "cc97e340-1eb5-435f-9365-a4be1c454833"
+  },
+  "db-Kickboard_Swimming": {
+    "video": "z2Ra8v57-HA"
+  },
+  "db-Kipping_Muscle_Up": {
+    "video": "eJyewErF9z0",
+    "kinetic": "efcabc03-7fc7-4af5-91a2-1cf01100bea6"
+  },
+  "db-Knee_Across_The_Body": {
+    "video": "MOlGILgdzOU",
+    "kinetic": "9fe09830-9053-4510-983b-0d48071757d3"
+  },
+  "db-Knee_Circles": {
+    "video": "fM9xWOcEPeQ",
+    "kinetic": "3a929467-a23c-4034-8858-c749c7658408"
+  },
+  "db-Knee_Hip_Raise_On_Parallel_Bars": {
+    "video": "mXkWDktMPPM",
+    "kinetic": "bcbd618b-c969-4155-9ca9-ef412d9dfb17"
+  },
+  "db-Knee_Tuck_Jump": {
+    "video": "BDA3DERQKFk",
+    "kinetic": "f3e03ab2-db7f-4360-b132-c67daaab52a0"
+  },
+  "db-Kneeling_Arm_Drill": {
+    "video": "4aWY_Qji8qk",
+    "kinetic": "0bb1e661-b620-4ef2-8492-d77475d4a023"
+  },
+  "db-Kneeling_Cable_Crunch_With_Alternating_Oblique_Twists": {
+    "video": "Bgpt62VKuGg"
+  },
+  "db-Kneeling_Cable_Triceps_Extension": {
+    "video": "h9udmN7RfKk",
+    "kinetic": "6c79e724-e75b-4268-9f56-815a7d437e4b"
+  },
+  "db-Kneeling_Forearm_Stretch": {
+    "video": "sUEBYCv3OZY",
+    "kinetic": "6effe9c7-08ed-4a6a-83cf-26e934973fd0"
+  },
+  "db-Kneeling_High_Pulley_Row": {
+    "video": "pfjmv8njdws",
+    "kinetic": "b41b73da-933e-41e3-af5b-76e09846f7b8"
+  },
+  "db-Kneeling_Hip_Flexor": {
+    "video": "34SlL-PPCWQ",
+    "kinetic": "d16ff260-bb5a-4e42-b78d-ed8614bb4520"
+  },
+  "db-Kneeling_Jump_Squat": {
+    "video": "4qK55avGyy4",
+    "kinetic": "ef512d5b-2956-4f18-a93d-d9cd92da16c6"
+  },
+  "db-Kneeling_Single-Arm_High_Pulley_Row": {
+    "video": "xGYSujjFfSo",
+    "kinetic": "1f720c4f-3a85-4344-a80a-8289a7651b48"
+  },
+  "db-Kneeling_Squat": {
+    "video": "2NmRI8AlWtg",
+    "kinetic": "f3ba2dbf-9b6f-4512-b839-7862c335b359"
+  },
+  "db-Landmine_180s": {
+    "video": "YC7poHGaVFE",
+    "kinetic": "01a6e2e6-89ae-4329-9e99-9230f28342fe"
+  },
+  "db-Landmine_Linear_Jammer": {
+    "video": "XkvwvOje1DM",
+    "kinetic": "beb15a66-43ce-4d23-a959-7b42b70ac289"
+  },
+  "db-Lateral_Bound": {
+    "video": "Hc9_FQgIeeg",
+    "kinetic": "c665d47b-089c-4b8e-8e2d-d6a924a99002"
+  },
+  "db-Lateral_Box_Jump": {
+    "video": "kJqEVtWkYHo",
+    "kinetic": "c1bebff1-d335-49b4-abca-da0f827668d5"
+  },
+  "db-Lateral_Cone_Hops": {
+    "video": "viKgp6eLiLA",
+    "kinetic": "13e23199-7633-40d4-a939-eb58bdc75c39"
+  },
+  "db-Lateral_Raise_-_With_Bands": {
+    "video": "gfEyrmxbCbw",
+    "kinetic": "c9cec5b3-7ae6-492a-adba-3bbe59488ed2"
+  },
+  "db-Latissimus_Dorsi-SMR": {
+    "video": "1GaR-a9TWYM",
+    "kinetic": "c7639e7d-e35b-4f68-b7a6-dddc55e4fc5a"
+  },
+  "db-Leg-Over_Floor_Press": {
+    "video": "uUGDRwge4F8",
+    "kinetic": "3ac48b68-7153-42f8-bd32-5a44e86363c2"
+  },
+  "db-Leg-Up_Hamstring_Stretch": {
+    "video": "g_QdfmVB8Yc",
+    "kinetic": "fbfab36a-bc06-4bc2-bb63-b235683211c4"
+  },
+  "db-Leg_Lift": {
+    "video": "fbGDQGHxvHk",
+    "kinetic": "106f332f-3e7f-4d83-8bc2-78e6e597a7de"
+  },
+  "db-Leg_Pull-In": {
+    "video": "4M9WAcIbLFE",
+    "kinetic": "2dcfd040-6cd9-4973-8141-378cf636fd41"
+  },
+  "db-Leverage_Chest_Press": {
+    "video": "2awX3rTGa1k",
+    "kinetic": "8a0a4a20-6adb-4edc-8336-c142276725cb"
+  },
+  "db-Leverage_Deadlift": {
+    "video": "ZaTM37cfiDs",
+    "kinetic": "8c283ba6-81e3-4cf5-bc6b-fc86d216c9a4"
+  },
+  "db-Leverage_Decline_Chest_Press": {
+    "video": "xK9zpXvjFUg",
+    "kinetic": "46c9feca-18ed-450f-8397-f96b73761176"
+  },
+  "db-Leverage_High_Row": {
+    "video": "UHrxqmzGgVg",
+    "kinetic": "f05d3b3d-2e71-4f83-9250-575b0ac1f9fc"
+  },
+  "db-Leverage_Incline_Chest_Press": {
+    "video": "D45sO7jSebI",
+    "kinetic": "a6a2d62f-b826-4fff-91f3-27def445250e"
+  },
+  "db-Leverage_Iso_Row": {
+    "video": "Xeg681mkwgI",
+    "kinetic": "d7474891-7700-40ae-af74-56073ea83d0d"
+  },
+  "db-Leverage_Shrug": {
+    "video": "8ppOGwvaFko",
+    "kinetic": "1b673823-7665-4b60-9ef2-5304181a9f30"
+  },
+  "db-Linear_3-Part_Start_Technique": {
+    "video": "SE0SEbGSA-M",
+    "kinetic": "08d842ac-3840-4851-b8cf-f4a2a1666744"
+  },
+  "db-Linear_Acceleration_Wall_Drill": {
+    "video": "Qt6q--Lx4KM",
+    "kinetic": "64c42f81-b11b-4195-a9d7-ff444d2dbae1"
+  },
+  "db-Linear_Depth_Jump": {
+    "video": "QHXHEuqg4JE",
+    "kinetic": "2f733977-b4c8-4f87-8465-f250d0758652"
+  },
+  "db-Log_Lift": {
+    "video": "CblXR2nHp1E",
+    "kinetic": "5219772f-3902-496f-bcf9-d09b88af8f6f"
+  },
+  "db-London_Bridges": {
+    "video": "EYnZDHs_hRM",
+    "kinetic": "2f8ae40f-43a7-435c-af3a-fa13cebe8f7d"
+  },
+  "db-Looking_At_Ceiling": {
+    "video": "BhybVCbIxb8",
+    "variant": "Boyun hareketleri içinde yukarı bakış örneği"
+  },
+  "db-Low_Cable_Triceps_Extension": {
+    "video": "MegBRxtR14I",
+    "kinetic": "ee19f9a4-5a5a-4c6d-9be0-8fa7c3d60fa3"
+  },
+  "db-Low_Pulley_Row_To_Neck": {
+    "video": "DROW0vaabJo",
+    "kinetic": "13af7ffb-17f4-4bae-bef7-5a2d74992fe3"
+  },
+  "db-Lower_Back-SMR": {
+    "video": "FwJuv_ZKFrQ",
+    "kinetic": "9e0145a9-9a70-44b6-9a94-dcdfffc7f8af"
+  },
+  "db-Lower_Back_Curl": {
+    "video": "Ksue49eKOEY",
+    "kinetic": "0196f477-cef2-4dd8-a0cd-ba16e5d46b19"
+  },
+  "db-Lunge_Pass_Through": {
+    "video": "ktFGdHYDRKQ",
+    "kinetic": "88e63c51-2dfd-4952-b345-14e7b742791f"
+  },
+  "db-Lunge_Sprint": {
+    "video": "-S8EzdIJhnQ",
+    "kinetic": "78cb20cb-b70b-453d-b7d6-9b4a3866c3f3"
+  },
+  "db-Lying_Bent_Leg_Groin": {
+    "video": "YANA2VJeJRY",
+    "kinetic": "b2de597e-a89d-4285-a835-d87cd5895315"
+  },
+  "db-Lying_Cable_Curl": {
+    "video": "khyjpRPUEB0",
+    "kinetic": "cbf0d1fc-2392-403c-9015-945e15b131db"
+  },
+  "db-Lying_Cambered_Barbell_Row": {
+    "video": "QWsHaMO86OY",
+    "kinetic": "8683ad46-1676-4b4c-a6a7-802c3c701e68"
+  },
+  "db-Lying_Close-Grip_Bar_Curl_On_High_Pulley": {
+    "video": "76_uuVdMN10",
+    "kinetic": "e5100064-be5a-4228-bd2a-865aa0ce01e8"
+  },
+  "db-Lying_Close-Grip_Barbell_Triceps_Extension_Behind_The_Head": {
+    "video": "Ma_SNy-WjwU",
+    "kinetic": "95195113-8f47-42ba-abbf-ae821334f448"
+  },
+  "db-Lying_Close-Grip_Barbell_Triceps_Press_To_Chin": {
+    "video": "mauSRcRf7-g",
+    "kinetic": "bc86b2d8-c57f-4996-bd87-1dc9ba0485a6"
+  },
+  "db-Lying_Crossover": {
+    "video": "BwjU4JuG99c",
+    "kinetic": "e46e9777-de7a-4a21-b972-03771012106e"
+  },
+  "db-Lying_Dumbbell_Tricep_Extension": {
+    "video": "Mq9eoGIiCSU",
+    "kinetic": "09dcbf5c-97d1-4512-aa6c-84188f2faf47"
+  },
+  "db-Lying_Glute": {
+    "video": "He6yDUMqUz4",
+    "kinetic": "4c40b44a-3531-416f-8c25-d45da7e2e93a"
+  },
+  "db-Lying_Hamstring": {
+    "video": "SbSNUXPRkc8",
+    "kinetic": "4e321f9f-9845-4c7b-a6e6-3253b0fcd3a5"
+  },
+  "db-Lying_High_Bench_Barbell_Curl": {
+    "video": "HVgvZ4Xf70w",
+    "kinetic": "526f7750-6cff-42ac-9e4d-a59db4cdee3c"
+  },
+  "db-Lying_Machine_Squat": {
+    "video": "0tn5K9NlCfo",
+    "kinetic": "72c04c44-f7d6-4313-9c95-4d8f85b35650"
+  },
+  "db-Lying_One-Arm_Lateral_Raise": {
+    "video": "qx324Lw9ibE",
+    "kinetic": "ddde6ae4-5c88-4957-a2dc-06b06d86ab88"
+  },
+  "db-Lying_Prone_Quadriceps": {
+    "video": "W98_kVhZ_sM",
+    "kinetic": "9e1d056e-7b88-4af4-b00c-09fab70bad2f"
+  },
+  "db-Lying_Rear_Delt_Raise": {
+    "video": "xGfezA8nYAE",
+    "kinetic": "8c9fb5d2-a3df-4e48-9488-10e377d1cbcd"
+  },
+  "db-Lying_Supine_Dumbbell_Curl": {
+    "video": "n3MXFaGzg5U",
+    "kinetic": "9ec0b3a2-5926-4183-b91c-ca11129123e2"
+  },
+  "db-Lying_T-Bar_Row": {
+    "video": "w0KnlQ-b7jw",
+    "kinetic": "8cd1c5d0-cc3f-4c3b-86b6-ad011e79c00b"
+  },
+  "db-Machine_Bicep_Curl": {
+    "video": "M_uPvGrMx_o",
+    "kinetic": "3d2ee0a3-43a9-4b45-82ef-af75458d266e"
+  },
+  "db-Machine_Shoulder_Military_Press": {
+    "video": "WvLMauqrnK8",
+    "kinetic": "01c9dec2-bd6c-4dff-976f-108b3b8fa340"
+  },
+  "db-Machine_Triceps_Extension": {
+    "video": "0yaxe2HMdzA",
+    "kinetic": "6835975f-d644-4022-902c-bf927cc8f860"
+  },
+  "db-Medicine_Ball_Chest_Pass": {
+    "video": "PhxzbdElDnM",
+    "kinetic": "7d7a2ed8-95cf-481d-94ca-82c55cbed9be"
+  },
+  "db-Medicine_Ball_Full_Twist": {
+    "video": "-_iuNMMSCGs",
+    "kinetic": "c110901a-16c8-48fc-8af8-c801e545e67f"
+  },
+  "db-Medicine_Ball_Scoop_Throw": {
+    "video": "b7ix5GglVjE",
+    "kinetic": "45da0e54-b9a0-4016-8f5d-afc066715e67"
+  },
+  "db-Middle_Back_Shrug": {
+    "video": "oDTT5LR1iTY",
+    "kinetic": "5863fd25-b50b-4e32-9ef8-7511abd079f6"
+  },
+  "db-Middle_Back_Stretch": {
+    "video": "NC6TbjFGPa4",
+    "kinetic": "8c2ea3d3-3aae-4770-806b-bc169a1e93e4"
+  },
+  "db-Mixed_Grip_Chin": {
+    "video": "xjME35NboRA",
+    "kinetic": "1f2772e2-f3cb-467f-850c-42631fbdaf62"
+  },
+  "db-Monster_Walk": {
+    "video": "snbNxUIUQPc",
+    "kinetic": "4e1d587b-9239-41d1-9374-158a190ef4c7"
+  },
+  "db-Moving_Claw_Series": {
+    "video": "d6M3mfAt90E",
+    "kinetic": "33b5fd83-5b1d-4508-a83b-d43622411a15"
+  },
+  "db-Muscle_Snatch": {
+    "video": "nJmtGVutszE",
+    "kinetic": "92cebbd2-c13f-445e-87da-e0488d1aac85"
+  },
+  "db-Muscle_Up": {
+    "video": "6v6IsZcvqCA"
+  },
+  "db-Narrow_Stance_Hack_Squats": {
+    "video": "-SoTxdDciAY",
+    "kinetic": "ced52c8f-e615-4764-a134-123006637858"
+  },
+  "db-Narrow_Stance_Leg_Press": {
+    "video": "sK5F0mG94bY",
+    "kinetic": "176b315d-f4a7-4a0a-86b4-ae723d950e30"
+  },
+  "db-Narrow_Stance_Squats": {
+    "video": "sMVyjUCp-XI",
+    "kinetic": "c39a4a69-80c3-42fb-b48d-c9cfd5d8fdc7"
+  },
+  "db-Natural_Glute_Ham_Raise": {
+    "video": "u4lxc1nPv-w",
+    "kinetic": "754a95a6-badd-4b89-b2a6-a5d14e4e0b8f"
+  },
+  "db-Neck_Press": {
+    "video": "hY-_kXsJl3w",
+    "kinetic": "04d6fb75-cd46-4918-a0ca-00e1451ebb31"
+  },
+  "db-Oblique_Crunches": {
+    "video": "-o1Ir2QYjhE",
+    "kinetic": "c89a588a-7876-4212-b74b-800130dc9f4f"
+  },
+  "db-Oblique_Crunches_-_On_The_Floor": {
+    "video": "QxaKQG-gmPY",
+    "kinetic": "9c842c0b-1eed-4a98-9535-fa8970230ea8"
+  },
+  "db-Olympic_Squat": {
+    "video": "Akd5xmZlsvg",
+    "kinetic": "13c3e93f-09e6-42c1-8db3-63e77b5fc36a"
+  },
+  "db-On-Your-Back_Quad_Stretch": {
+    "video": "BhQimqvU1tM",
+    "kinetic": "babd14b0-892f-4006-92c9-fbdd0f04bed2"
+  },
+  "db-On_Your_Side_Quad_Stretch": {
+    "video": "uRRwljV-Nlk",
+    "kinetic": "f7091336-b2ce-4acc-b90c-c0fcfa9435d0"
+  },
+  "db-One-Arm_Flat_Bench_Dumbbell_Flye": {
+    "video": "7LnGW4ik3hU",
+    "kinetic": "014aee9f-4f3a-4464-ba66-f2bf5d267548"
+  },
+  "db-One-Arm_High-Pulley_Cable_Side_Bends": {
+    "video": "JSFj7Fzq2yE",
+    "kinetic": "9208c886-bb16-42db-8ef7-ece2fddc5424"
+  },
+  "db-One-Arm_Incline_Lateral_Raise": {
+    "video": "2Eji49v7Nl0",
+    "kinetic": "01c8b904-a1de-42c2-becc-3027c39db207"
+  },
+  "db-One-Arm_Kettlebell_Clean": {
+    "video": "IVvmnmG0BfE",
+    "kinetic": "452ff433-6a25-41ed-9a72-1789833e494f"
+  },
+  "db-One-Arm_Kettlebell_Clean_and_Jerk": {
+    "video": "fsoMy6M3lAE",
+    "kinetic": "45213aaf-c21a-43ef-9a2c-9a02b20d9074"
+  },
+  "db-One-Arm_Kettlebell_Floor_Press": {
+    "video": "B340QckIfJM",
+    "kinetic": "210669e9-126b-4981-a1d9-f53fd7f771f1"
+  },
+  "db-One-Arm_Kettlebell_Jerk": {
+    "video": "19UTShhUhR4",
+    "kinetic": "a00bf0aa-4bef-4a88-94ab-b57d0edc0549"
+  },
+  "db-One-Arm_Kettlebell_Military_Press_To_The_Side": {
+    "video": "IlMFcqpg1T8",
+    "kinetic": "dd3c75ba-b10f-407c-b58e-9616e7d625be"
+  },
+  "db-One-Arm_Kettlebell_Para_Press": {
+    "video": "wn1AfnU7bb8",
+    "kinetic": "adf11060-6605-438e-b67a-bc3e25de614f"
+  },
+  "db-One-Arm_Kettlebell_Push_Press": {
+    "video": "eoCVm1-D3-E",
+    "kinetic": "10b24ba8-3951-4da8-a196-e6d3706adc42"
+  },
+  "db-One-Arm_Kettlebell_Row": {
+    "video": "l5qelXL5nfs",
+    "kinetic": "50ec36d6-78fc-4d2c-a47f-c09f41ecd581"
+  },
+  "db-One-Arm_Kettlebell_Snatch": {
+    "video": "6l2Iu26oWW8",
+    "kinetic": "adacbf29-2169-4eb3-9555-8dc377a96caf"
+  },
+  "db-One-Arm_Kettlebell_Split_Jerk": {
+    "video": "c_o_TQ8vM1o",
+    "kinetic": "d1976c53-093e-4599-bfd8-e7dda88efe06"
+  },
+  "db-One-Arm_Kettlebell_Split_Snatch": {
+    "video": "lnhUi8nbFug",
+    "kinetic": "6fa477dc-df12-4ed7-9aca-031930b9855c"
+  },
+  "db-One-Arm_Kettlebell_Swings": {
+    "video": "axaCQqM0R1k",
+    "kinetic": "a994e4d2-7fda-4827-8881-351b86650811"
+  },
+  "db-One-Arm_Long_Bar_Row": {
+    "video": "1W1MnqIIZ7k",
+    "kinetic": "efe8f6db-2798-45a1-b064-1f65e4f65485"
+  },
+  "db-One-Arm_Medicine_Ball_Slam": {
+    "video": "2vNPgIY28g0",
+    "kinetic": "ed0847ca-6493-4f14-8243-15b089e041db"
+  },
+  "db-One-Arm_Open_Palm_Kettlebell_Clean": {
+    "video": "__YwepqHzAU",
+    "kinetic": "213118d4-5b77-4fcf-a007-c0302a5caf47"
+  },
+  "db-One-Arm_Overhead_Kettlebell_Squats": {
+    "video": "20_crwqOFK8",
+    "kinetic": "f1710e37-ea59-44dc-a80c-d47c512bb9eb"
+  },
+  "db-One-Arm_Side_Deadlift": {
+    "video": "_IzJCx6gmD4",
+    "kinetic": "734647ca-2475-4ab5-8d2b-3090ec6e8c6a"
+  },
+  "db-One-Arm_Side_Laterals": {
+    "video": "rua9sG-Mb0w",
+    "kinetic": "62e39e83-d58a-4c95-9037-acd6946ad0cd"
+  },
+  "db-One-Legged_Cable_Kickback": {
+    "video": "xO5WVJGVJ2w",
+    "kinetic": "1e182513-8c1f-46ac-be6c-38b81ccc466d"
+  },
+  "db-One_Arm_Against_Wall": {
+    "video": "NDIg31duTKA",
+    "kinetic": "4ee30188-5e03-4e5f-8b1f-4042be898cd4"
+  },
+  "db-One_Arm_Chin-Up": {
+    "video": "zoOC1BIriAU",
+    "kinetic": "a7c9e7be-d37f-4652-8719-a26f850cd758"
+  },
+  "db-One_Arm_Dumbbell_Bench_Press": {
+    "video": "SrrZF7-1Cbo",
+    "kinetic": "d2c1bc9f-9e3c-415a-8ab6-ffda8c100e74"
+  },
+  "db-One_Arm_Dumbbell_Preacher_Curl": {
+    "video": "WK5yZMlgMb4",
+    "kinetic": "06fed747-0a3e-45f1-8ce5-db862e8c7575"
+  },
+  "db-One_Arm_Floor_Press": {
+    "video": "Xu7QaebaQRI",
+    "kinetic": "84f0008a-7fc0-4341-929c-f7b683e2c53a"
+  },
+  "db-One_Arm_Lat_Pulldown": {
+    "video": "M9xUoJYtXtc",
+    "kinetic": "3b92f71e-2a8d-4cb1-bbaa-8b07218ffb87"
+  },
+  "db-One_Arm_Pronated_Dumbbell_Triceps_Extension": {
+    "video": "84v-b5LIcf0",
+    "kinetic": "5ad3b6f3-edba-4b8e-adfb-9265dcef39ed"
+  },
+  "db-One_Arm_Supinated_Dumbbell_Triceps_Extension": {
+    "video": "2i2UkUYb_Iw",
+    "kinetic": "e5305e24-b4fb-4eff-bcfb-d6725e32b5fc"
+  },
+  "db-One_Half_Locust": {
+    "video": "0kxczNm1xF4",
+    "kinetic": "9e7352e8-c7fb-4af5-937c-bfa2a6381833"
+  },
+  "db-One_Handed_Hang": {
+    "video": "Pfo176NZEJU",
+    "kinetic": "b45c33ec-15c3-4e9b-a729-06388c625e0f"
+  },
+  "db-One_Knee_To_Chest": {
+    "video": "7xy99ZgARVA",
+    "kinetic": "a7979a55-5d9e-48ce-b8e0-5399dcb5e0d9"
+  },
+  "db-One_Leg_Barbell_Squat": {
+    "video": "P4GiWLqaeQA",
+    "kinetic": "14d91c06-a9ba-45ac-90a4-bd7c168a7443"
+  },
+  "db-Open_Palm_Kettlebell_Clean": {
+    "video": "vp8KG8dz3BY",
+    "kinetic": "6cf74515-35ad-4129-9787-afaeb9ada6fb"
+  },
+  "db-Otis-Up": {
+    "video": "BhtnaHGJa8w",
+    "kinetic": "ae710899-e013-458f-92dd-ee0272d226c2"
+  },
+  "db-Overhead_Cable_Curl": {
+    "video": "5_n3gVeGEqc",
+    "kinetic": "83444f10-c1c6-403f-8f58-f76afa545d01"
+  },
+  "db-Overhead_Lat": {
+    "video": "Cvsaj2AXevI",
+    "kinetic": "fd23a42c-8b44-4396-84d0-c9ee3909d7c9"
+  },
+  "db-Overhead_Slam": {
+    "video": "a7ZnLpLIb8s",
+    "kinetic": "63aabe2f-d46d-4294-b795-942ff7b439ac"
+  },
+  "db-Overhead_Squat": {
+    "video": "rkgvDaM3FKM",
+    "kinetic": "27d92129-689c-4204-9fd7-cb45e50bf957"
+  },
+  "db-Overhead_Stretch": {
+    "video": "VqBxiIeAZ3k",
+    "kinetic": "5275b237-4f9d-4a22-b311-5faa718b9f90"
+  },
+  "db-Overhead_Triceps": {
+    "video": "5crTU1JiMfU",
+    "kinetic": "6552b323-569e-4c3f-9496-e2032f0ec0ae"
+  },
+  "db-Pallof_Press": {
+    "video": "XZkN5MljJY4",
+    "kinetic": "a5abae0c-44fd-445e-b315-ae411e61d77c"
+  },
+  "db-Pallof_Press_With_Rotation": {
+    "video": "ywBp8G9jI_8",
+    "kinetic": "0deaf6bf-ce84-4f93-b476-35cf5070816a"
+  },
+  "db-Palms-Down_Dumbbell_Wrist_Curl_Over_A_Bench": {
+    "video": "SOdcDpS2dpo",
+    "kinetic": "459681e3-2212-48af-944e-5f1d18b8eddc"
+  },
+  "db-Palms-Down_Wrist_Curl_Over_A_Bench": {
+    "video": "SOdcDpS2dpo",
+    "kinetic": "a7a3768a-22e8-4e80-827b-e9d8fe5de29f"
+  },
+  "db-Palms-Up_Barbell_Wrist_Curl_Over_A_Bench": {
+    "video": "dQtMZ3ZEGwU",
+    "kinetic": "e54541e7-6644-43b7-874a-6f7612888485"
+  },
+  "db-Palms-Up_Dumbbell_Wrist_Curl_Over_A_Bench": {
+    "video": "dQtMZ3ZEGwU",
+    "kinetic": "af15955c-a815-4a89-85bd-66e5b7db3267"
+  },
+  "db-Parallel_Bar_Dip": {
+    "video": "_wUdg_4wCCk",
+    "kinetic": "d4df833d-02e7-4bbe-8b6b-3bc19f83cdd4"
+  },
+  "db-Pelvic_Tilt_Into_Bridge": {
+    "video": "7NOGZGBusWQ",
+    "kinetic": "74b6991e-dd19-42ea-8b6c-47a1dd6c5e0e"
+  },
+  "db-Peroneals-SMR": {
+    "video": "mNkT0AbkEy4",
+    "kinetic": "a7af75af-f48f-4104-8606-5d4db482e12b"
+  },
+  "db-Peroneals_Stretch": {
+    "video": "g38uNfDGVwI",
+    "kinetic": "40ff1ae4-c241-4269-8de7-5de88a7accf6"
+  },
+  "db-Physioball_Hip_Bridge": {
+    "video": "TfbhISQoSAE",
+    "kinetic": "33922dac-6d8f-4e09-992a-cb14b1f08883"
+  },
+  "db-Pin_Presses": {
+    "video": "h1hQvDLFYt8",
+    "kinetic": "cea59e9b-a208-4ac3-9750-112c31609208"
+  },
+  "db-Piriformis-SMR": {
+    "video": "ZnoFKVMhxyE",
+    "kinetic": "970ed330-f209-4dc8-9b4f-7da4f3188b29"
+  },
+  "db-Plate_Pinch": {
+    "video": "viEyxih3TLM",
+    "kinetic": "96c6d9a1-0098-4e49-9b4a-67c247a7b66d"
+  },
+  "db-Plate_Twist": {
+    "video": "l1yFpp8PHbM",
+    "kinetic": "31095131-d579-425b-91e7-9bf77c0df8cc"
+  },
+  "db-Platform_Hamstring_Slides": {
+    "video": "Dlazt593cuA",
+    "kinetic": "a4836419-f527-4fd6-9d6d-582962fad769"
+  },
+  "db-Plie_Dumbbell_Squat": {
+    "video": "DlnYtOX5zIo",
+    "kinetic": "e863ebeb-b189-4e97-a3cd-d279a0510f0c"
+  },
+  "db-Plyo_Kettlebell_Pushups": {
+    "video": "hw14FbggBy4",
+    "kinetic": "1aa19a5f-1841-4c4b-aac0-3b38d40911fc"
+  },
+  "db-Posterior_Tibialis_Stretch": {
+    "video": "HnUw1oHqwUA",
+    "kinetic": "97b45fd7-8ecc-464e-af92-1ba9f62352fe"
+  },
+  "db-Power_Clean_from_Blocks": {
+    "video": "D0QwEQLbAYs",
+    "kinetic": "587e0e91-dd5e-4ce5-ad77-09c3e8ba56e1"
+  },
+  "db-Power_Jerk": {
+    "video": "Ir_34nxrk1Q",
+    "kinetic": "6e02237d-75eb-48d4-994d-49271231c27c"
+  },
+  "db-Power_Partials": {
+    "video": "R3nNN6RvpSU",
+    "kinetic": "25d30c57-833c-411d-ab65-8ff834f317df"
+  },
+  "db-Power_Snatch": {
+    "video": "TL8SMp7RdXQ",
+    "kinetic": "b62171ac-6b25-4612-9d9d-1a9cf71fdeda"
+  },
+  "db-Power_Snatch_from_Blocks": {
+    "video": "yN1ouEOGpag",
+    "kinetic": "84439de5-7e72-40dc-bceb-e8a7a05e54d6"
+  },
+  "db-Power_Stairs": {
+    "video": "F32ZA_glI-w",
+    "kinetic": "4b09caa2-4bb7-448b-9600-bdbeb824d010"
+  },
+  "db-Preacher_Curl": {
+    "video": "BPmUhDtdQfw",
+    "kinetic": "968ce507-a7e3-4b79-9537-f54bce50eb63"
+  },
+  "db-Preacher_Hammer_Dumbbell_Curl": {
+    "video": "32W1sB5DkHY",
+    "kinetic": "b9ef5c05-93b2-40c9-b2f2-b3c74bd6187c"
+  },
+  "db-Press_Sit-Up": {
+    "video": "DKL7NaMeLNo",
+    "kinetic": "4197e479-7fb6-46ea-b53c-d5e57291ec26"
+  },
+  "db-Prone_Manual_Hamstring": {
+    "video": "x4aLje2kGKU",
+    "kinetic": "0dad0f81-6a2e-4dfc-aac6-3c372970b6d4"
+  },
+  "db-Prowler_Sprint": {
+    "video": "kvbFK9Z-MG0",
+    "kinetic": "3e2f26a8-0506-4d94-91a0-30e9708cd184"
+  },
+  "db-Pull_Through": {
+    "video": "4oZ_0_bQcOg",
+    "kinetic": "b130e2ff-cb8d-4a39-a508-5a2977ecf500"
+  },
+  "db-Push-Up_Wide": {
+    "video": "pQUsUHvyoI0",
+    "kinetic": "77ac8550-ba52-40ac-a036-681bd5b942b9"
+  },
+  "db-Push-Ups_With_Feet_Elevated": {
+    "video": "yvBlNJCvTOI",
+    "kinetic": "0ad0ef1e-d268-4612-96b6-63e926336617"
+  },
+  "db-Push-Ups_With_Feet_On_An_Exercise_Ball": {
+    "video": "mef57OKETPw",
+    "kinetic": "f425ec45-cac8-4000-a04b-6a0a740838d5"
+  },
+  "db-Push_Press_-_Behind_the_Neck": {
+    "video": "eAkalDSMcbo",
+    "kinetic": "da5d3c60-09ca-43ed-8ca2-7e2248003771"
+  },
+  "db-Push_Up_to_Side_Plank": {
+    "video": "18EZfIzGf_A",
+    "kinetic": "5e042b4e-25b8-4922-982c-5b54f8a93597"
+  },
+  "db-Pushups_Close_and_Wide_Hand_Positions": {
+    "video": "NPmRYbIneTE",
+    "kinetic": "49020daa-ad0e-4ece-b88b-b4a0d746f3f2"
+  },
+  "db-Pyramid": {
+    "video": "iEBvHQGO44Y",
+    "kinetic": "91b7606a-e9f4-4f23-8a32-065083a30420"
+  },
+  "db-Quad_Stretch": {
+    "video": "Td-9CSgSFhs",
+    "kinetic": "e825db4d-8155-406c-97f1-8a7ce9550079"
+  },
+  "db-Quadriceps-SMR": {
+    "video": "vUzmXO56jDI",
+    "kinetic": "10791d9f-bba3-4566-9ef9-2e0790a90fa0"
+  },
+  "db-Quick_Leap": {
+    "video": "gjTwcqLBr1I",
+    "kinetic": "274698d4-0a8e-47d6-8a85-d279729dc657"
+  },
+  "db-Rack_Delivery": {
+    "video": "dqPvGYaVnhA",
+    "kinetic": "85e0524e-605d-40d1-8ee4-24765f3f4d80"
+  },
+  "db-Rack_Pull_with_Bands": {
+    "video": "qPXoEIKctOk",
+    "kinetic": "6ccf2e4b-52ae-46c0-ae0f-06f11c54f176"
+  },
+  "db-Rack_Pulls": {
+    "video": "aAjN8zS7Idg",
+    "kinetic": "7c5ed7cc-be73-4f6d-8e68-f81c246a1a96"
+  },
+  "db-Rear_Leg_Raises": {
+    "video": "B54sRn3f8S0",
+    "kinetic": "b19b6ecd-31fc-472e-9af5-47b2651f737f"
+  },
+  "db-Recumbent_Bike": {
+    "video": "M134EXNHYdA",
+    "kinetic": "2cb7b206-56c5-4769-abbc-a7de30480736"
+  },
+  "db-Return_Push_from_Stance": {
+    "video": "O47WuqYfTss",
+    "kinetic": "2d6231c2-1c48-40e3-beb7-65566d754cae"
+  },
+  "db-Reverse_Band_Bench_Press": {
+    "video": "y9S4D-QHcws",
+    "kinetic": "163be48e-e803-4c88-8f47-01cd246e66e7"
+  },
+  "db-Reverse_Band_Box_Squat": {
+    "video": "oz8dKktTvfs",
+    "kinetic": "bca70ccb-032d-4890-9157-7c589fc58b4f"
+  },
+  "db-Reverse_Band_Deadlift": {
+    "video": "fMv_td9m1ZI",
+    "kinetic": "4c143462-5e93-42e5-bd07-1ff89fb635e6"
+  },
+  "db-Reverse_Band_Power_Squat": {
+    "video": "leumw836kGo",
+    "kinetic": "b324b3ba-aae7-4443-bdc8-a2826f2bd5f2"
+  },
+  "db-Reverse_Band_Sumo_Deadlift": {
+    "video": "DyvafNcsVqg",
+    "kinetic": "203a714c-6efa-4740-883a-cf6ae4a2c67d"
+  },
+  "db-Reverse_Barbell_Preacher_Curls": {
+    "video": "DjqgGTYNtg8",
+    "kinetic": "bb797096-d4c4-4cd9-9225-cb60976acc1d"
+  },
+  "db-Reverse_Cable_Curl": {
+    "video": "HwB-DevuJjU",
+    "kinetic": "aba43efb-d843-4476-8e07-0485bf154e68"
+  },
+  "db-Reverse_Flyes": {
+    "video": "xvEkgGUrGPM",
+    "kinetic": "7fcae6d1-3157-4e1e-b9c4-3f58adb6f262"
+  },
+  "db-Reverse_Flyes_With_External_Rotation": {
+    "video": "_dk6PoEqiC8",
+    "kinetic": "bbb39600-0577-408a-b291-ff3ff8549235"
+  },
+  "db-Reverse_Grip_Bent-Over_Rows": {
+    "video": "SzPxYvZqL6k",
+    "kinetic": "86cf0212-7e53-4127-808e-1fc2a171b51d"
+  },
+  "db-Reverse_Grip_Triceps_Pushdown": {
+    "video": "o2HRy4ay4rE",
+    "kinetic": "1387d8f8-0edc-4ee2-a9de-318f1911b636"
+  },
+  "db-Reverse_Hyperextension": {
+    "video": "7MthYct8yxQ",
+    "kinetic": "3f6d1ba6-1d03-4f34-a4c4-9c28228bf530"
+  },
+  "db-Reverse_Plate_Curls": {
+    "video": "-pu02WL_ID0",
+    "kinetic": "2a9137a3-e88b-43d5-adec-2776cd70e203"
+  },
+  "db-Reverse_Triceps_Bench_Press": {
+    "video": "HGaYGsdTp4g",
+    "kinetic": "249352ae-fd90-49e0-8b21-ac97f9a93c3f"
+  },
+  "db-Rhomboids-SMR": {
+    "video": "_IY1-00YWqs",
+    "kinetic": "2d67445c-282a-4850-8e7b-70071c9035ee"
+  },
+  "db-Rickshaw_Carry": {
+    "video": "pRkHLluG-V8",
+    "kinetic": "2a8ff8d7-a2b5-482a-bc33-79bf106ef2a6"
+  },
+  "db-Rickshaw_Deadlift": {
+    "video": "2d2wXoOsq4k",
+    "kinetic": "0ad154b9-e2d4-4d02-840d-536d9202cc81"
+  },
+  "db-Ring_Dips": {
+    "video": "EznLCDBAPIU",
+    "kinetic": "164b3821-e590-4c32-8824-3f7397f6fd7b"
+  },
+  "db-Rocket_Jump": {
+    "video": "3ASJGWtYeMY",
+    "kinetic": "821ee43e-9247-45d2-a1b5-9e212c0dcda7"
+  },
+  "db-Rocking_Standing_Calf_Raise": {
+    "video": "Gu4I8EaTy1I",
+    "kinetic": "d6268009-d161-47c9-8b44-d23702b0d1d9"
+  },
+  "db-Rocky_Pull-Ups_Pulldowns": {
+    "video": "ozDV_q4FBts",
+    "kinetic": "85179b86-b941-4e6c-a0c7-4eb41d812cd7"
+  },
+  "db-Romanian_Deadlift_from_Deficit": {
+    "video": "uIzg8FZocGY",
+    "kinetic": "34b580ad-d758-48f3-a5f6-94c3c97889b8"
+  },
+  "db-Rope_Climb": {
+    "video": "YN7DcLUSTEs",
+    "kinetic": "77b048a0-770a-484d-a4f8-0e2f5a9bc3f9"
+  },
+  "db-Rope_Jumping": {
+    "video": "kDOGb9C5kp0",
+    "kinetic": "b7500442-0fa7-41b6-9ece-8c7f85762f01"
+  },
+  "db-Rope_Straight-Arm_Pulldown": {
+    "video": "CqsO1bQl9QI",
+    "kinetic": "e6223d5e-334f-4d92-9518-9a5095e688fe"
+  },
+  "db-Round_The_World_Shoulder_Stretch": {
+    "video": "TQa0zH8Mvf4",
+    "kinetic": "baeed574-a23e-4f1e-a97f-48edf43d714d"
+  },
+  "db-Rowing_On_Water": {
+    "video": "g4jiOSEigN8"
+  },
+  "db-Rowing_Stationary": {
+    "video": "uqs9A0B6s9U",
+    "kinetic": "91e5e779-1f63-40ae-939a-c349013a7421"
+  },
+  "db-Runners_Stretch": {
+    "video": "wREPARWyWYs",
+    "kinetic": "35b75424-b386-403d-b81c-18a46ed32de0"
+  },
+  "db-Running_Treadmill": {
+    "video": "5PjFRBEAM8I",
+    "kinetic": "c6378398-8c07-412a-b774-5499ce462abf"
+  },
+  "db-Russian_Twist": {
+    "video": "KUsvxlmpPoI",
+    "kinetic": "8e4dd083-0042-4879-9220-501e29267145"
+  },
+  "db-Sandbag_Load": {
+    "video": "vgY3shLysWQ",
+    "kinetic": "50565d13-d527-471a-9ff1-337a087fda65"
+  },
+  "db-Scapular_Pull-Up": {
+    "video": "-ZIpSoTRsuE",
+    "kinetic": "e91fc5c0-e0b9-47af-b0a6-ea6ca4c9f839"
+  },
+  "db-Scissor_Kick": {
+    "video": "0vDI5aU402c",
+    "kinetic": "de5df434-ede9-407f-9ce6-acf91c35ef07"
+  },
+  "db-Scissors_Jump": {
+    "video": "MRLPd46gTcI",
+    "kinetic": "ed0eb893-bed9-4777-905f-e33e8b5b36e7"
+  },
+  "db-Seated_Band_Hamstring_Curl": {
+    "video": "M_dUNslNjBU",
+    "kinetic": "6c203581-5e84-419b-b9b8-b7c0d4379188"
+  },
+  "db-Seated_Barbell_Military_Press": {
+    "video": "4HCgc4S0z9g",
+    "kinetic": "789b15bb-5770-4eb9-91a4-d416097eb4bf"
+  },
+  "db-Seated_Barbell_Twist": {
+    "video": "cfUXRs1PylY",
+    "kinetic": "b15b12b7-097b-4a4f-ab56-0fcab3381038"
+  },
+  "db-Seated_Bent-Over_One-Arm_Dumbbell_Triceps_Extension": {
+    "video": "F3w6m0aENVQ",
+    "kinetic": "cbde09fb-3b52-45d9-ac0e-6c67b0aa1b93"
+  },
+  "db-Seated_Bent-Over_Rear_Delt_Raise": {
+    "video": "p1yQnTNE808",
+    "kinetic": "3db5734c-fb3a-4e87-b084-4d59b1cee261"
+  },
+  "db-Seated_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension": {
+    "video": "dSdryrEnoSo",
+    "kinetic": "6e5804be-ecf4-4b71-8c12-dacfc8316d1b"
+  },
+  "db-Seated_Biceps": {
+    "video": "nZkCoxZun0Y",
+    "kinetic": "64c28811-139e-4725-9db6-75f6b69883ea"
+  },
+  "db-Seated_Cable_Shoulder_Press": {
+    "video": "wxe9JDl67Yg",
+    "kinetic": "129d90bd-150e-4971-afdc-6026f8c915f3"
+  },
+  "db-Seated_Calf_Stretch": {
+    "video": "JydX2WK2kOI",
+    "kinetic": "5bb97051-e7e7-4bac-836e-f7adc0928234"
+  },
+  "db-Seated_Close-Grip_Concentration_Barbell_Curl": {
+    "video": "Jqb9sLZoONs",
+    "kinetic": "080cfc04-dd1e-41da-b6ca-19f74aae9c0f"
+  },
+  "db-Seated_Dumbbell_Curl": {
+    "video": "BsULGO70tcU",
+    "kinetic": "46a47fa0-df9a-470a-81ee-7d25d8be83ad"
+  },
+  "db-Seated_Dumbbell_Inner_Biceps_Curl": {
+    "video": "BsULGO70tcU",
+    "kinetic": "258f9c0e-19f4-48e7-8403-1687ee061d96"
+  },
+  "db-Seated_Dumbbell_Palms-Down_Wrist_Curl": {
+    "video": "PDHxebi2vDQ",
+    "kinetic": "2731bef8-ea0f-47cc-8458-d7b17f9ec08a"
+  },
+  "db-Seated_Dumbbell_Palms-Up_Wrist_Curl": {
+    "video": "dA9_h9r8YBw",
+    "kinetic": "9123d120-d7d0-455e-b567-b4b7cb65c867"
+  },
+  "db-Seated_Dumbbell_Press": {
+    "video": "qEwKCR5JCog",
+    "kinetic": "c5ee9fe9-a22b-47e0-9239-0c7ad56b0996"
+  },
+  "db-Seated_Flat_Bench_Leg_Pull-In": {
+    "video": "GPBVNHl5cS8",
+    "kinetic": "637c8ae7-a91b-4c1e-aa87-8adb5d581184"
+  },
+  "db-Seated_Floor_Hamstring_Stretch": {
+    "video": "u55F2jOzBVI",
+    "kinetic": "20cb4bab-de14-4e6c-80cd-51369dacf72f"
+  },
+  "db-Seated_Front_Deltoid": {
+    "video": "vMfLbnc-xhs",
+    "kinetic": "9d04d742-a08b-4270-b268-75069d9b136d"
+  },
+  "db-Seated_Glute": {
+    "video": "ZF7j9ECqRRA",
+    "kinetic": "cfe98ff9-9501-4610-a89d-2523f988b932"
+  },
+  "db-Seated_Good_Mornings": {
+    "video": "UtKj5WDFnUE",
+    "kinetic": "fe384b1f-c228-41cd-adf8-a820f82cca2f"
+  },
+  "db-Seated_Hamstring": {
+    "video": "dpWWnT8glpM",
+    "kinetic": "afcc4815-7159-43a0-b406-4b36fac26072"
+  },
+  "db-Seated_Hamstring_and_Calf_Stretch": {
+    "video": "iPD_nUSdJ6o",
+    "kinetic": "3465d04e-03a8-4b12-9750-ca707b3cb794"
+  },
+  "db-Seated_Leg_Tucks": {
+    "video": "3bQjaXBGdDA",
+    "kinetic": "6d0027f7-2cef-4a4c-a64d-37b8b8a19c00"
+  },
+  "db-Seated_One-Arm_Dumbbell_Palms-Down_Wrist_Curl": {
+    "video": "PDHxebi2vDQ",
+    "kinetic": "7c902fed-9df5-4541-be43-3b26dae5a344"
+  },
+  "db-Seated_One-Arm_Dumbbell_Palms-Up_Wrist_Curl": {
+    "video": "dA9_h9r8YBw",
+    "kinetic": "3f832245-9954-483f-a497-8019419a4543"
+  },
+  "db-Seated_One-arm_Cable_Pulley_Rows": {
+    "video": "NwyhyKyFgf4",
+    "kinetic": "8d3da002-5de4-40f5-aecb-5b4cfdf68c14"
+  },
+  "db-Seated_Overhead_Stretch": {
+    "video": "wlalxtQi2vY",
+    "kinetic": "12a97236-236a-4935-aee1-a405237ee0a5"
+  },
+  "db-Seated_Palm-Up_Barbell_Wrist_Curl": {
+    "video": "dA9_h9r8YBw",
+    "kinetic": "abb32cf5-38e2-41f4-a90a-2bcac3a2eff4"
+  },
+  "db-Seated_Palms-Down_Barbell_Wrist_Curl": {
+    "video": "PDHxebi2vDQ",
+    "kinetic": "18f5fbeb-fa7d-4ea5-9a66-0f2f82f02e41"
+  },
+  "db-Seated_Side_Lateral_Raise": {
+    "video": "QbDNpyucYGc",
+    "kinetic": "c2facbbf-9d07-41b0-a71f-113562e301e4"
+  },
+  "db-Seated_Triceps_Press": {
+    "video": "2NOglxsG1wE",
+    "kinetic": "5403528b-e538-44e9-9d47-9d6878504b0e"
+  },
+  "db-Seated_Two-Arm_Palms-Up_Low-Pulley_Wrist_Curl": {
+    "video": "YcXTlq3E3as",
+    "kinetic": "68db2486-e066-4874-b2d9-dc68c9386b8d"
+  },
+  "db-See-Saw_Press_Alternating_Side_Press": {
+    "video": "_LvchLGxNoY",
+    "kinetic": "78a9c5b3-47cb-4aa0-a6ab-53a524923442"
+  },
+  "db-Shadow_Boxing": {
+    "video": "i12A6G_LiJo"
+  },
+  "db-Shotgun_Row": {
+    "video": "m3sY7iJryGQ",
+    "kinetic": "db0d3187-55e7-4868-a315-2e8da6d302a0"
+  },
+  "db-Shoulder_Circles": {
+    "video": "jDbfuzfdVHM",
+    "kinetic": "420a4421-acb9-482a-8a54-7d92c06eda63"
+  },
+  "db-Shoulder_Press_-_With_Bands": {
+    "video": "0rLjkQweIDg",
+    "kinetic": "922d6e17-8b62-4661-9534-bfc236f21f30"
+  },
+  "db-Shoulder_Raise": {
+    "video": "vOqq8BfT3gQ",
+    "kinetic": "3d4766c5-b5d5-4ba2-a6ca-4dac1d007b95"
+  },
+  "db-Shoulder_Stretch": {
+    "video": "6jHsraw2NIk",
+    "kinetic": "44a837fe-9f09-4a8c-9dc0-d0ab57d03403"
+  },
+  "db-Side-Lying_Floor_Stretch": {
+    "video": "DMlSdmsHEeI",
+    "kinetic": "830cc76f-0050-4bca-b988-7f264ba9af12"
+  },
+  "db-Side_Bridge": {
+    "video": "ae4hmh40Sww",
+    "kinetic": "7942be37-f65d-46a2-9488-1b300c79d88c"
+  },
+  "db-Side_Hop-Sprint": {
+    "video": "_d-7mV_C5uE",
+    "kinetic": "1e2e8710-f59d-453e-b029-87665d2e76e5"
+  },
+  "db-Side_Jackknife": {
+    "video": "58yXyh8h2Io",
+    "kinetic": "9b492075-1f52-42b2-9820-ba9b4a84ce84"
+  },
+  "db-Side_Laterals_to_Front_Raise": {
+    "video": "6vdhFbacXms",
+    "kinetic": "af992923-54b3-4a80-ae45-b2dfc61e62cb"
+  },
+  "db-Side_Leg_Raises": {
+    "video": "pNismoYr1Fg",
+    "kinetic": "78fa3795-89f2-4446-bc2f-d5ada2af4e10"
+  },
+  "db-Side_Lying_Groin_Stretch": {
+    "video": "lhwT35sshrI",
+    "kinetic": "9357c926-2937-474c-aa32-c6ad584f89ce"
+  },
+  "db-Side_Standing_Long_Jump": {
+    "video": "a1xE9t-I1lg",
+    "kinetic": "d9ce687a-b0ba-4d18-a624-1dba857b7b0c"
+  },
+  "db-Side_To_Side_Chins": {
+    "video": "e1YSApl-QcM",
+    "kinetic": "cb66ab20-9404-4025-9a51-3ccd78f2b7cf"
+  },
+  "db-Side_Wrist_Pull": {
+    "video": "bOXI-wxepmI",
+    "kinetic": "25169650-162b-415b-ac91-fb4e8b007370"
+  },
+  "db-Side_to_Side_Box_Shuffle": {
+    "video": "ugoS_fU6DZk",
+    "kinetic": "744598da-7278-459e-af16-724bd7ab3eff"
+  },
+  "db-Single-Arm_Cable_Crossover": {
+    "video": "vZI5VIZpG58",
+    "kinetic": "93c45984-0c52-4e69-a5fe-18234c457318"
+  },
+  "db-Single-Arm_Linear_Jammer": {
+    "video": "FkG27LeonTQ",
+    "kinetic": "885d1c75-3e66-444c-87b1-abdd8f9d8a5a"
+  },
+  "db-Single-Cone_Sprint_Drill": {
+    "video": "MCvNd4hBK4A",
+    "kinetic": "fe548e2a-f00f-46ea-baad-568369cb618b"
+  },
+  "db-Single-Leg_High_Box_Squat": {
+    "video": "_OwMpiC0oLE",
+    "kinetic": "c2b87617-22ce-4a61-aa59-a2ceb0f9915b"
+  },
+  "db-Single-Leg_Hop_Progression": {
+    "video": "P6LG2DRoVzU",
+    "kinetic": "5eaa57a7-ab1f-47af-8f13-553dcef1bf5e"
+  },
+  "db-Single-Leg_Lateral_Hop": {
+    "video": "CMkuOg3Krtg",
+    "kinetic": "72cf54a0-ceb2-49a5-b535-01d2f5b71c25"
+  },
+  "db-Single-Leg_Leg_Extension": {
+    "video": "82IuSLk5zNc",
+    "kinetic": "df9265a2-4cd8-445f-ba7f-9f1f7241165f"
+  },
+  "db-Single-Leg_Stride_Jump": {
+    "video": "cX1j823o6A0",
+    "kinetic": "3ab37a83-b438-4e95-a74f-35aa9a1fb6cf"
+  },
+  "db-Single_Dumbbell_Raise": {
+    "video": "RUh78FF3VSM",
+    "kinetic": "72ae817d-4f65-4b39-b459-92ea0dc2c8c9"
+  },
+  "db-Single_Leg_Butt_Kick": {
+    "video": "GsiXDeRdpeM",
+    "kinetic": "747d96da-80ee-4b96-97cd-29a86c9ab05b"
+  },
+  "db-Single_Leg_Push-off": {
+    "video": "NbO4PuVfw_o",
+    "kinetic": "78aad247-d9cf-4563-8bd2-8e95d6a5c782"
+  },
+  "db-Sit_Squats": {
+    "video": "zJV92j_Gtuo",
+    "kinetic": "a9419be4-4640-497e-aaa0-1fe587982058"
+  },
+  "db-Skating": {
+    "video": "0-Kw0wbtmSM",
+    "kinetic": "3fd4c158-e614-4047-98fb-6aeed2c8b348"
+  },
+  "db-Sled_Drag_-_Harness": {
+    "video": "4Mjwf7I8hSU",
+    "kinetic": "d9c32d33-b919-4828-b1d1-cd62145b7efd"
+  },
+  "db-Sled_Overhead_Backward_Walk": {
+    "video": "Nlrq34Mpjj8",
+    "kinetic": "dc0ab048-8a28-47c2-aeac-a096d6421951"
+  },
+  "db-Sled_Overhead_Triceps_Extension": {
+    "video": "k9TDUui2OSc",
+    "kinetic": "c8382b95-cb7f-4b9b-b955-38a7585a5b87"
+  },
+  "db-Sled_Push": {
+    "video": "yKAxMSmHrd0",
+    "kinetic": "af49e471-0bb9-41a1-9253-1235f3826260"
+  },
+  "db-Sled_Reverse_Flye": {
+    "video": "BisIi4cagtI",
+    "kinetic": "40b01adc-08b5-4a72-8714-86e03e48fb8a"
+  },
+  "db-Sled_Row": {
+    "video": "6K4VxgNmYOQ",
+    "kinetic": "5eab28d6-6e1d-4f59-81e5-03120bd6a3ea"
+  },
+  "db-Sledgehammer_Swings": {
+    "video": "MNvV491RaCM",
+    "kinetic": "2ee52294-67b8-44f8-8ab0-5835bcfb72ca"
+  },
+  "db-Smith_Incline_Shoulder_Raise": {
+    "video": "7E5TExnR4W0",
+    "kinetic": "b28ef227-64a6-448a-8d46-f4a0505f7830"
+  },
+  "db-Smith_Machine_Behind_the_Back_Shrug": {
+    "video": "GaHtS9SUqh4",
+    "kinetic": "8c3e0099-bd33-413e-b108-a648137b79c2"
+  },
+  "db-Smith_Machine_Bent_Over_Row": {
+    "video": "7PhvyukQ4Sw",
+    "kinetic": "5c86721e-1d35-42d2-8dfb-13c7caf991c2"
+  },
+  "db-Smith_Machine_Close-Grip_Bench_Press": {
+    "video": "0TPkV7AXX8o",
+    "kinetic": "8d6d7b3d-0195-449c-a02e-72cbea54c448"
+  },
+  "db-Smith_Machine_Decline_Press": {
+    "video": "aoOKIxHbhGE",
+    "kinetic": "3fade67e-d00a-4428-8c59-1be4e62779bf"
+  },
+  "db-Smith_Machine_Hang_Power_Clean": {
+    "video": "YjxK7RppzIM",
+    "kinetic": "ad4f1129-8baa-41e4-b578-ee0f7078b82f"
+  },
+  "db-Smith_Machine_Hip_Raise": {
+    "video": "eCDlRpeo73A",
+    "kinetic": "407c1fec-cefd-44d2-9d5f-f3898092560a"
+  },
+  "db-Smith_Machine_Leg_Press": {
+    "video": "jAcAfsAtHHc",
+    "kinetic": "53f28d92-bc0a-4ca5-ab30-fa0847a63bda"
+  },
+  "db-Smith_Machine_One-Arm_Upright_Row": {
+    "video": "Ycr-mcU0rMc",
+    "kinetic": "5a1bd07e-bee5-496c-9cdb-2c6698b58142"
+  },
+  "db-Smith_Machine_Overhead_Shoulder_Press": {
+    "video": "kYZ0aUEzgEQ",
+    "kinetic": "637cb83c-0cbd-409d-8993-0839b899c6d2"
+  },
+  "db-Smith_Machine_Pistol_Squat": {
+    "video": "kDWP5VI8N_8",
+    "kinetic": "e818652c-000c-44ef-9a5c-94ed676bc9cd"
+  },
+  "db-Smith_Machine_Reverse_Calf_Raises": {
+    "video": "nOtr_C8i0J8",
+    "kinetic": "b7e122ea-f40d-4ba9-8923-dd26514e863d"
+  },
+  "db-Smith_Machine_Stiff-Legged_Deadlift": {
+    "video": "_9CjkdU9w9U",
+    "kinetic": "9595b265-ec07-4a5c-af99-d550417f98eb"
+  },
+  "db-Smith_Machine_Upright_Row": {
+    "video": "StB7qKKJNWI",
+    "kinetic": "5a81f716-9f75-4b39-947b-a74ea2430fb8"
+  },
+  "db-Smith_Single-Leg_Split_Squat": {
+    "video": "MXrSCU4P9L4",
+    "kinetic": "13a8dadd-c6b2-4f68-a6ac-e461bff71080"
+  },
+  "db-Snatch": {
+    "video": "V9dJTdolGw8",
+    "kinetic": "f4b31565-9ee7-4ecd-a503-cfa92f885fd3"
+  },
+  "db-Snatch_Balance": {
+    "video": "8KKQTdnxWso",
+    "kinetic": "a3e85bbb-da79-4de0-b3e0-154ce4101c64"
+  },
+  "db-Snatch_Deadlift": {
+    "video": "mp9gtX-JqB0",
+    "kinetic": "fa6da0b2-b59f-4e88-a11e-2413bd0c72ec"
+  },
+  "db-Snatch_Pull": {
+    "video": "G1QygZ3Kd3w",
+    "kinetic": "7f2cf7f2-6395-4314-92e0-64108116f0ac"
+  },
+  "db-Snatch_Shrug": {
+    "video": "TOfpapB5wF8",
+    "kinetic": "ad75e5af-7eac-45aa-bf2b-13c0693af652"
+  },
+  "db-Snatch_from_Blocks": {
+    "video": "ClpxzYm4Zoo",
+    "kinetic": "df418df9-5b1c-4438-ab52-2e9e4b4a42c1"
+  },
+  "db-Speed_Band_Overhead_Triceps": {
+    "video": "blWRg-eS5fY",
+    "kinetic": "344fec94-d17c-4736-baaa-f0cbc384e8a8"
+  },
+  "db-Speed_Box_Squat": {
+    "video": "iu5axHXd2fQ",
+    "kinetic": "d13e9c52-f702-4652-97a8-7d374d065b3e"
+  },
+  "db-Speed_Squats": {
+    "video": "lWEBiB42FZ8",
+    "kinetic": "0363b0ba-c659-4580-8000-5cb630c5fcc9"
+  },
+  "db-Spell_Caster": {
+    "video": "RP09o5x2jAk",
+    "kinetic": "b5d8447d-5027-410d-bad2-60dbb204fd8c"
+  },
+  "db-Spider_Crawl": {
+    "video": "Izx_JoAsK14",
+    "kinetic": "c214e028-90fe-4ce1-8026-cc5cb946dcae"
+  },
+  "db-Spinal_Stretch": {
+    "video": "ShRHEbxZ9l0",
+    "kinetic": "6b9200fb-0edd-4076-8051-04aba6c44a7c"
+  },
+  "db-Split_Clean": {
+    "video": "a5CR3Bi2Gc8",
+    "kinetic": "c2ea911f-4f03-47b1-a409-855dbbce4963"
+  },
+  "db-Split_Jerk": {
+    "video": "PsiO8lZTU2I",
+    "kinetic": "4b7afb35-3cd5-4a5d-928c-73f0c0e984cf"
+  },
+  "db-Split_Jump": {
+    "video": "72xY37N_Sww",
+    "kinetic": "791ef064-aebd-4076-be55-0a451ba8a849"
+  },
+  "db-Split_Snatch": {
+    "video": "VFdCGK8yk-8",
+    "kinetic": "fca696d2-8f13-4213-9b00-a2e882d6149a"
+  },
+  "db-Split_Squats": {
+    "video": "SGHnCftrZkA",
+    "kinetic": "0038bbaf-a5ad-42ef-8db1-c40379e175b7"
+  },
+  "db-Squat_Jerk": {
+    "video": "iFc4l24llpw",
+    "kinetic": "fc92fdb1-93a0-46eb-9485-e6fc31b0f9f8"
+  },
+  "db-Squat_with_Bands": {
+    "video": "MJQHqSJ6xFo",
+    "kinetic": "01ce2166-2cfd-4d8f-9c3f-09e987cf4002"
+  },
+  "db-Squat_with_Chains": {
+    "video": "ZA14FPIZJM8",
+    "kinetic": "9562aaa0-7c48-4295-892f-edaa0cfbeb22"
+  },
+  "db-Squat_with_Plate_Movers": {
+    "video": "u7SnJiLbCXE",
+    "kinetic": "97e889fb-4b48-46bf-9ffc-1d10e74d9981"
+  },
+  "db-Squats_-_With_Bands": {
+    "video": "byZrVEt3qF8",
+    "kinetic": "dd9a0efb-0171-45c5-a99d-3fd256c6b655"
+  },
+  "db-Stairmaster": {
+    "video": "SZU9Rm0sNOo",
+    "kinetic": "78759dd2-b7ec-48ef-9e1b-ff3fd9095ab6"
+  },
+  "db-Standing_Alternating_Dumbbell_Press": {
+    "video": "yQg0mHo-fjQ",
+    "kinetic": "8e9172d2-b7b4-436e-9fd9-c1f7f51c700d"
+  },
+  "db-Standing_Barbell_Calf_Raise": {
+    "video": "3UWi44yN-wM",
+    "kinetic": "b3d52f18-5439-4808-b81c-90063bd169ea"
+  },
+  "db-Standing_Barbell_Press_Behind_Neck": {
+    "video": "QOrIAbGFjx8",
+    "kinetic": "a975221d-57b4-455c-a0ac-3f5d25b36e2f"
+  },
+  "db-Standing_Bent-Over_One-Arm_Dumbbell_Triceps_Extension": {
+    "video": "66UFfKV0-B0",
+    "kinetic": "f33ce97a-4780-4634-b8e3-2d003f565e5d"
+  },
+  "db-Standing_Bent-Over_Two-Arm_Dumbbell_Triceps_Extension": {
+    "video": "rqefaPkIPqc",
+    "kinetic": "07068e9c-ab0b-43d9-8e53-1ea648ef6166"
+  },
+  "db-Standing_Biceps_Stretch": {
+    "video": "QY4gCIYbGQk",
+    "kinetic": "d8b894b4-8e7c-4fc9-aaab-c0fa5f0c5320"
+  },
+  "db-Standing_Bradford_Press": {
+    "video": "sUOs8v6IzEg",
+    "kinetic": "1473dd5c-7f48-4c0b-bb67-c3e2df14a2a6"
+  },
+  "db-Standing_Cable_Lift": {
+    "video": "LA0-3NJHabk",
+    "kinetic": "385cee09-f972-4d71-b139-ad4f6d15bf74"
+  },
+  "db-Standing_Cable_Wood_Chop": {
+    "video": "DoACGlPyQTI",
+    "kinetic": "1057673a-abab-48e1-9b1b-3df1ee355e29"
+  },
+  "db-Standing_Concentration_Curl": {
+    "video": "eQr2aVqrKdo",
+    "kinetic": "0384997e-0194-4e64-b027-441c57886d5f"
+  },
+  "db-Standing_Dumbbell_Calf_Raise": {
+    "video": "_iYwv4QVFjM",
+    "kinetic": "234dfc64-e4a8-4941-a9b0-fe8b2d8e71aa"
+  },
+  "db-Standing_Dumbbell_Press": {
+    "video": "OM23fjJB3-0",
+    "kinetic": "213070bf-b478-4c55-b07d-d9302c81b5a3"
+  },
+  "db-Standing_Dumbbell_Reverse_Curl": {
+    "video": "BfY-4WuwR8s",
+    "kinetic": "2d76c355-5efa-40d8-9616-4db3806272dc"
+  },
+  "db-Standing_Dumbbell_Straight-Arm_Front_Delt_Raise_Above_Head": {
+    "video": "Uoe-LgnoaeU",
+    "kinetic": "95257de3-1b4c-467e-818d-5e136e76b306"
+  },
+  "db-Standing_Dumbbell_Triceps_Extension": {
+    "video": "-Vyt2QdsR7E",
+    "kinetic": "9b247578-e850-45c2-8dcb-65421883f4f3"
+  },
+  "db-Standing_Dumbbell_Upright_Row": {
+    "video": "IhZLB48kluc",
+    "kinetic": "6c608afe-e461-4abf-8d63-b312ccedd640"
+  },
+  "db-Standing_Elevated_Quad_Stretch": {
+    "video": "Td-9CSgSFhs",
+    "kinetic": "3a02327f-501d-4b85-b6a8-7b03b6cf568d"
+  },
+  "db-Standing_Front_Barbell_Raise_Over_Head": {
+    "video": "Ytffw4cHBh0",
+    "kinetic": "d57e2e73-bfd3-494f-a948-b44a121e599d"
+  },
+  "db-Standing_Gastrocnemius_Calf_Stretch": {
+    "video": "mafo7o7OnFo",
+    "kinetic": "3dd21932-ab12-4137-b7a8-e6322d4d338c"
+  },
+  "db-Standing_Hamstring_and_Calf_Stretch": {
+    "video": "mafo7o7OnFo",
+    "kinetic": "8a2b328b-f45a-4858-a7ba-d66f279b0d00"
+  },
+  "db-Standing_Hip_Circles": {
+    "video": "yFi1FDOFXq0",
+    "kinetic": "6318d43f-397f-4679-a98d-52b7ff044ccb"
+  },
+  "db-Standing_Hip_Flexors": {
+    "video": "ljCDEb_MIto",
+    "kinetic": "a59e88d3-dae7-448c-a0b6-02fc879f8208"
+  },
+  "db-Standing_Inner-Biceps_Curl": {
+    "video": "F95ps05kwWk",
+    "kinetic": "7db8c0be-7f7a-4966-96d1-a2d5192eeba8"
+  },
+  "db-Standing_Lateral_Stretch": {
+    "video": "ioZ-yomA9UQ",
+    "kinetic": "54fc7f7b-a9a9-4775-b527-623ea6b36b74"
+  },
+  "db-Standing_Leg_Curl": {
+    "video": "Z053-kKjesQ",
+    "kinetic": "33e3e773-94b3-4262-bb22-d40a0b705c01"
+  },
+  "db-Standing_Long_Jump": {
+    "video": "dVgtvAXeBQw",
+    "kinetic": "c3724aca-41a9-4aff-8f40-203c17bdfed9"
+  },
+  "db-Standing_Low-Pulley_Deltoid_Raise": {
+    "video": "18PadBGR9qo",
+    "kinetic": "0adf5bef-1ca1-4954-ac19-841c25bdfdad"
+  },
+  "db-Standing_Low-Pulley_One-Arm_Triceps_Extension": {
+    "video": "ZK6dMdPfe_Y",
+    "kinetic": "55602789-71b2-4293-9d46-e2347fcd48d6"
+  },
+  "db-Standing_Military_Press": {
+    "video": "3RdVYQ8l_V8",
+    "kinetic": "a876c8d8-7630-4887-9b5f-2384b9a4c7fa"
+  },
+  "db-Standing_Olympic_Plate_Hand_Squeeze": {
+    "video": "UNxM_LJhpjk",
+    "kinetic": "a81a3863-5337-4420-bcd6-c9c37b54d543"
+  },
+  "db-Standing_One-Arm_Cable_Curl": {
+    "video": "njLoCel5lUI",
+    "kinetic": "7702dbfd-e021-4de7-aaf9-eab0e17738b4"
+  },
+  "db-Standing_One-Arm_Dumbbell_Curl_Over_Incline_Bench": {
+    "video": "T2EpTC4q-pE",
+    "kinetic": "8274c885-8a53-429f-8b2f-722e58d02ad1"
+  },
+  "db-Standing_One-Arm_Dumbbell_Triceps_Extension": {
+    "video": "F3w6m0aENVQ",
+    "kinetic": "04537f63-35e9-47ce-b52f-767b4d19da19"
+  },
+  "db-Standing_Overhead_Barbell_Triceps_Extension": {
+    "video": "xvvN9HZvaBE",
+    "kinetic": "04ce1c78-5792-4672-8937-44c5a94c6e12"
+  },
+  "db-Standing_Palm-In_One-Arm_Dumbbell_Press": {
+    "video": "WDVkcfXPUuA",
+    "kinetic": "4be07c36-999c-4552-9465-573d0c0a3f57"
+  },
+  "db-Standing_Palms-In_Dumbbell_Press": {
+    "video": "6cZm9Hyx1GI",
+    "kinetic": "afa74300-be98-4430-9541-f6401b053c74"
+  },
+  "db-Standing_Palms-Up_Barbell_Behind_The_Back_Wrist_Curl": {
+    "video": "BhnIBEZxseo",
+    "kinetic": "ddb25ac0-724c-469f-913d-6a98c4fa240a"
+  },
+  "db-Standing_Pelvic_Tilt": {
+    "video": "YCHUhG-VG0M",
+    "kinetic": "04f74d97-f9ce-4f91-bb28-72c29420a7f0"
+  },
+  "db-Standing_Rope_Crunch": {
+    "video": "wBzU6_YJPEU",
+    "kinetic": "5ba30e49-802a-4a68-aceb-cb30816355d2"
+  },
+  "db-Standing_Soleus_And_Achilles_Stretch": {
+    "video": "RCjNN6JfSmE",
+    "kinetic": "44215b16-fa77-4289-a528-99adbd13dde6"
+  },
+  "db-Standing_Toe_Touches": {
+    "video": "tNVNSpA_Xkg",
+    "kinetic": "ccb6bfd6-f3d2-4ce9-bde7-21fb1076a5f0"
+  },
+  "db-Standing_Towel_Triceps_Extension": {
+    "video": "fpmhCrrnP0M",
+    "kinetic": "4f4f7022-6f5f-466b-b56d-e91475ff360a"
+  },
+  "db-Standing_Two-Arm_Overhead_Throw": {
+    "video": "SutFe2ijymU",
+    "kinetic": "a8296966-f9e2-444e-a503-1969e6ce11bd"
+  },
+  "db-Star_Jump": {
+    "video": "5umStCF7m6Q",
+    "kinetic": "407072e0-f67c-43c0-b604-9039ad6fa958"
+  },
+  "db-Step-up_with_Knee_Raise": {
+    "video": "P_Pp7aRTau0",
+    "kinetic": "de0d96fa-c5e1-4c7e-bd85-89c60b8d6161"
+  },
+  "db-Step_Mill": {
+    "video": "K8S_sVxJKLM",
+    "kinetic": "808773b0-e161-4e47-bad7-806d325730d1"
+  },
+  "db-Stiff-Legged_Barbell_Deadlift": {
+    "video": "VFIKI6ihCmc",
+    "kinetic": "e475ba2b-238a-4ddd-a302-eacc70390262"
+  },
+  "db-Stiff-Legged_Dumbbell_Deadlift": {
+    "video": "KE2A7G_nDc8",
+    "kinetic": "d8eb15d4-edae-49cd-9738-958f34b1a6e2"
+  },
+  "db-Stiff_Leg_Barbell_Good_Morning": {
+    "video": "xUZRtvrJgSg",
+    "kinetic": "bfad1d62-41bb-454a-bef0-ddd918c03fef"
+  },
+  "db-Stomach_Vacuum": {
+    "video": "N9msEniBkbU",
+    "kinetic": "dbdeefea-4a2a-4f5f-baa5-8554c37e71bd"
+  },
+  "db-Straight-Arm_Dumbbell_Pullover": {
+    "video": "Sgyn8Dc7QWs",
+    "kinetic": "214a4ec1-72ed-4d6b-8807-1fc05adee588"
+  },
+  "db-Straight_Bar_Bench_Mid_Rows": {
+    "video": "1CRJutjGCTE",
+    "kinetic": "19757100-5530-4cf9-a7ca-0a8a03a3381e"
+  },
+  "db-Straight_Raises_on_Incline_Bench": {
+    "video": "XRyzgA2zsZk",
+    "kinetic": "f5fe40db-c809-4d7c-9cd5-14f67cf64cb3"
+  },
+  "db-Stride_Jump_Crossover": {
+    "video": "hsHlBTj3_H8",
+    "kinetic": "fb4c9636-8809-4683-b3f3-2a777bb41b2f"
+  },
+  "db-Sumo_Deadlift_with_Bands": {
+    "video": "WAUvlrF5xqw",
+    "kinetic": "d744ec73-54f9-4461-ae98-660de5a38100"
+  },
+  "db-Sumo_Deadlift_with_Chains": {
+    "video": "_i8tq5NihcE",
+    "kinetic": "d05496d5-74d6-471d-864b-8b8ac08c9182"
+  },
+  "db-Superman": {
+    "video": "z6PJMT2y8GQ",
+    "kinetic": "62371b8b-1665-4439-b9da-c914f87023ea"
+  },
+  "db-Supine_Chest_Throw": {
+    "video": "uBX4Ao_7j8I",
+    "kinetic": "e97ad536-e628-41c8-b2dc-eb2d1671f95c"
+  },
+  "db-Supine_One-Arm_Overhead_Throw": {
+    "video": "DViEHLvy-M8",
+    "kinetic": "863289ef-3d3c-4aee-b0db-68b3a5142c43"
+  },
+  "db-Supine_Two-Arm_Overhead_Throw": {
+    "video": "GKs19qrNrPw",
+    "kinetic": "f63eba04-8f53-4e89-a72f-ea36c9c22330"
+  },
+  "db-Suspended_Fallout": {
+    "video": "0FAMdxWgFnA",
+    "kinetic": "89627ed1-e187-43d3-9c33-1b9ca8104bf5"
+  },
+  "db-Suspended_Push-Up": {
+    "video": "LWGm1xC_fgU",
+    "kinetic": "f4ca31f8-9837-4ca4-a1d8-27a3e5883cf9"
+  },
+  "db-Suspended_Reverse_Crunch": {
+    "video": "hCt7npR4bDM",
+    "kinetic": "ca365674-3190-46c1-a758-5b8c4760d7bb"
+  },
+  "db-Suspended_Row": {
+    "video": "NZ3iGQbI69M",
+    "kinetic": "8270212f-8b02-4210-a2b4-05e2308747f3"
+  },
+  "db-Suspended_Split_Squat": {
+    "video": "6F2Rcx62z3U",
+    "kinetic": "01d9fca1-8937-4801-bd3f-88b95bf75067"
+  },
+  "db-Svend_Press": {
+    "video": "cIoUZOnypS8",
+    "kinetic": "148db404-d327-4a0d-9cc2-049afde9646d"
+  },
+  "db-Swimming_Backstroke": {
+    "video": "8PkF7euQZBo"
+  },
+  "db-Swimming_Breaststroke": {
+    "video": "EElzlIMjk_c"
+  },
+  "db-Swimming_Butterfly": {
+    "video": "x-CB6aD4S2s"
+  },
+  "db-Swimming_Freestyle": {
+    "video": "6_vXycbD2TM"
+  },
+  "db-T-Bar_Row_with_Handle": {
+    "video": "KDEl3AmZbVE",
+    "kinetic": "da19239a-e8fe-4da8-be31-ccc3e973fbf3"
+  },
+  "db-Tate_Press": {
+    "video": "cCSxFRaN2Kg",
+    "kinetic": "b5a53ff9-f40b-4c89-97f9-5b6c9cda515a"
+  },
+  "db-The_Straddle": {
+    "video": "326lTFTkGpw",
+    "kinetic": "d5717951-d753-44e1-b17b-ad2aa761c224"
+  },
+  "db-Thigh_Abductor": {
+    "video": "OjI5OpV6IWA",
+    "kinetic": "d46c606d-35d1-4783-82ee-b26d6d11f0c4"
+  },
+  "db-Thigh_Adductor": {
+    "video": "yucB1Zxw6-c",
+    "kinetic": "d7bf6fb7-0c2d-4b72-a25f-d870802a6fa3"
+  },
+  "db-Tire_Flip": {
+    "video": "YoCSGfccgzU",
+    "kinetic": "6e206f4f-34db-4d94-9f70-fd2f2a57b770"
+  },
+  "db-Toe_Touchers": {
+    "video": "xiGnJ11nlx0",
+    "kinetic": "aa1a96b9-fc8b-49cf-813b-78ccf5c7b184"
+  },
+  "db-Torso_Rotation": {
+    "video": "EnJTqLyH9ZI",
+    "kinetic": "3a16a734-344c-4f58-a22a-d775da468cd8"
+  },
+  "db-Trail_Running_Walking": {
+    "video": "pHS3SEHo-Rk",
+    "kinetic": "e0629da0-3493-48ac-bd2a-38c8d79a45da"
+  },
+  "db-Tricep_Dumbbell_Kickback": {
+    "video": "3Bv1n7-DN7c",
+    "kinetic": "8481f0ac-5e42-48e9-90f9-22b7de32a98a"
+  },
+  "db-Tricep_Side_Stretch": {
+    "video": "Uvk1Y8O1_yM",
+    "kinetic": "d83236a4-df45-4224-a553-747eb2a622d1"
+  },
+  "db-Triceps_Overhead_Extension_with_Rope": {
+    "video": "GzmlxvSFE7A",
+    "kinetic": "95bc6cf9-f5f0-42bc-8f22-1f4b825257b7"
+  },
+  "db-Triceps_Pushdown_-_Rope_Attachment": {
+    "video": "NvZKjiZ8NYc",
+    "kinetic": "e4ee0194-ca75-4f99-a067-67c494b6921d"
+  },
+  "db-Triceps_Pushdown_-_V-Bar_Attachment": {
+    "video": "u6sqENBsXjg",
+    "kinetic": "a2faa3f8-886a-4078-b847-86e9d169da66"
+  },
+  "db-Triceps_Stretch": {
+    "video": "zzvDO56B0HE",
+    "kinetic": "835bb3cc-7ab9-44fa-a781-0f8f97c3bf8c"
+  },
+  "db-Tuck_Crunch": {
+    "video": "xIX-RdJlNlc",
+    "kinetic": "3f1622e6-9100-46d5-92dc-18434f5864d7"
+  },
+  "db-Two-Arm_Dumbbell_Preacher_Curl": {
+    "video": "EEStsiL9sG8",
+    "kinetic": "878167ae-ab23-40ba-8c1e-e06872884f82"
+  },
+  "db-Two-Arm_Kettlebell_Clean": {
+    "video": "5l9WeYcQGbg",
+    "kinetic": "95fec3c0-d4ad-4ed6-877e-7cd81d6d7903"
+  },
+  "db-Two-Arm_Kettlebell_Jerk": {
+    "video": "gTzU2IV5Gzw",
+    "kinetic": "d832c937-f03b-490d-99f3-e1216e5fec43"
+  },
+  "db-Two-Arm_Kettlebell_Military_Press": {
+    "video": "ioD3Q6d9PSk",
+    "kinetic": "8d81cbf9-b4be-48fc-a545-2fc026ecf485"
+  },
+  "db-Two-Arm_Kettlebell_Row": {
+    "video": "NmN3t5Hg6QI",
+    "kinetic": "37381749-d644-481b-945e-71d22cd97774"
+  },
+  "db-Underhand_Cable_Pulldowns": {
+    "video": "5YC67yVpBGE",
+    "kinetic": "26d8bcd3-8faa-4cd0-b91f-53e8e069084c"
+  },
+  "db-Upper_Back-Leg_Grab": {
+    "video": "JHgSsIuGlB4",
+    "kinetic": "5a4576ca-0bc6-45b4-8c40-c98d8ceff6c7"
+  },
+  "db-Upper_Back_Stretch": {
+    "video": "wbF7obvVWaI",
+    "kinetic": "738a8995-b928-4c2e-8702-147cfa26b6d1"
+  },
+  "db-Upright_Barbell_Row": {
+    "video": "U-KG4oahSLA",
+    "kinetic": "0b6ec147-bc98-493e-b1e9-f926f0610e7c"
+  },
+  "db-Upright_Cable_Row": {
+    "video": "08rSGGhk8Wk",
+    "kinetic": "ad5ae2dc-bb3a-4ce7-8441-c4759a5bda6c"
+  },
+  "db-Upright_Row_-_With_Bands": {
+    "video": "VhpnXlphu88",
+    "kinetic": "d13bd517-b60d-4a81-b895-0de8f60e2cb9"
+  },
+  "db-Upward_Stretch": {
+    "video": "wnLxdiaGjOA",
+    "kinetic": "7b319d4f-5ae5-491b-bdb7-08fc7fcdb629"
+  },
+  "db-V-Bar_Pulldown": {
+    "video": "Rkuua2mx1Ws",
+    "kinetic": "19555d90-6ae1-46e1-a109-82acd3b70f38"
+  },
+  "db-V-Bar_Pullup": {
+    "video": "feWrZs4IVx8",
+    "kinetic": "0beeaf62-309c-4b2c-99d2-7e5c81104e11"
+  },
+  "db-Vertical_Swing": {
+    "video": "BDoUCMlqW6g",
+    "kinetic": "9d814062-04a3-47fb-b512-993858f350bc"
+  },
+  "db-Walking_Treadmill": {
+    "video": "vdsaHSr1H_E",
+    "kinetic": "8171d494-3edd-49ae-8974-bbf7b086d5c3"
+  },
+  "db-Weighted_Ball_Hyperextension": {
+    "video": "tsjMEbjBt3g",
+    "kinetic": "56943c88-2590-4c38-a5da-edce3c1b705d"
+  },
+  "db-Weighted_Ball_Side_Bend": {
+    "video": "ZCl_uYW8fcQ",
+    "kinetic": "c2f3b23e-995d-497c-b807-998bb98b2627"
+  },
+  "db-Weighted_Bench_Dip": {
+    "video": "c3ZGl4pAwZ4",
+    "kinetic": "1c13ecda-5506-4190-b704-156eb078765c"
+  },
+  "db-Weighted_Crunches": {
+    "video": "Pxkw6dUt_Ok",
+    "kinetic": "c0f1b0ef-1c73-4266-9090-0df1d23fb561"
+  },
+  "db-Weighted_Jump_Squat": {
+    "video": "XOTO2qWRy9U",
+    "kinetic": "69dbe11f-cb2f-4e55-99b1-1ffb4edc3404"
+  },
+  "db-Weighted_Pull_Ups": {
+    "video": "WYfy2KWYO4w",
+    "kinetic": "2099b43d-9683-4711-b6a4-d7e5d9773d73"
+  },
+  "db-Weighted_Sissy_Squat": {
+    "video": "vFoUXHFyP44",
+    "kinetic": "b8425a9b-4211-468c-8eba-fe1b53d515b0"
+  },
+  "db-Weighted_Sit-Ups_-_With_Bands": {
+    "video": "n6vuDoTkWjg",
+    "kinetic": "797aa798-594a-455e-b70f-b823b9614f58"
+  },
+  "db-Weighted_Squat": {
+    "video": "gcNh17Ckjgg",
+    "kinetic": "e2e77fbc-d632-4c6a-ad6e-2833cba31df7"
+  },
+  "db-Wide-Grip_Barbell_Bench_Press": {
+    "video": "iFheDEgOhhc",
+    "kinetic": "6aa19e99-87ad-4d70-adca-a8e90d98099c"
+  },
+  "db-Wide-Grip_Decline_Barbell_Bench_Press": {
+    "video": "iLl4ghLEgB4",
+    "kinetic": "c094e8ff-ebac-4543-a3e8-cfa276bd6311"
+  },
+  "db-Wide-Grip_Decline_Barbell_Pullover": {
+    "video": "_Tz-N-2U90Q",
+    "kinetic": "20eba140-4cb1-4e63-abc2-373cfe00e8e2"
+  },
+  "db-Wide-Grip_Pulldown_Behind_The_Neck": {
+    "video": "I8FXgUKsPg0",
+    "kinetic": "5287f8d1-b076-4ff0-a08e-05e4041a80c7"
+  },
+  "db-Wide-Grip_Rear_Pull-Up": {
+    "video": "FZNXMxkqamM",
+    "kinetic": "3db91b47-191d-443c-a5d7-d8f235b1bac3"
+  },
+  "db-Wide-Grip_Standing_Barbell_Curl": {
+    "video": "crk9ZzNAG_Q",
+    "kinetic": "2335e77d-383b-4ffd-b747-61c2991eea74"
+  },
+  "db-Wide_Stance_Barbell_Squat": {
+    "video": "JXdGBp_YYz0",
+    "kinetic": "8e778100-40b9-4d48-bf93-e6d8e153301b"
+  },
+  "db-Wide_Stance_Stiff_Legs": {
+    "video": "6Gxc1XL9p0I",
+    "kinetic": "fd5024bd-8dd2-4f9f-872e-a4b6d5052dbb"
+  },
+  "db-Wind_Sprints": {
+    "video": "mRE8b8jjPDw",
+    "kinetic": "10bd3491-77f6-40b0-b12f-955338c6efef"
+  },
+  "db-Windmills": {
+    "video": "a-KqiYR7CZc",
+    "kinetic": "2284d700-521d-44bf-b66e-263b82ee8451"
+  },
+  "db-Worlds_Greatest_Stretch": {
+    "video": "-CiWQ2IvY34",
+    "kinetic": "1c22cadc-8416-43c4-8dcf-a0feee3a8b96"
+  },
+  "db-Wrist_Circles": {
+    "video": "wRSk1_C6yOM",
+    "kinetic": "407580f8-cb32-409e-8754-6eb3decd2e4e"
+  },
+  "db-Wrist_Roller": {
+    "video": "gUYXMoBpT8o",
+    "kinetic": "94aad2b0-0302-40ce-ba7a-3be62f9c00ad"
+  },
+  "db-Wrist_Rotations_with_Straight_Bar": {
+    "video": "_O3JdshSmVA",
+    "kinetic": "03402c45-ca89-40de-b355-4c92f97d8970"
+  },
+  "db-Yoke_Walk": {
+    "video": "ZmPadd9HuX8",
+    "kinetic": "00018811-f1ad-4023-b491-90f9def9e651"
+  },
+  "db-Zercher_Squats": {
+    "video": "eDf49a4Vx5k",
+    "kinetic": "1e35399e-5ac1-4c39-80b1-9c64936e1e50"
+  },
+  "db-Zottman_Preacher_Curl": {
+    "video": "prfNS4YiAqU",
+    "kinetic": "5a55b56b-f4ff-4fad-837e-65d9179704c6"
+  },
+  "wger-9": {
+    "video": "HXVrtSMbQxI"
+  },
+  "wger-20": {
+    "video": "6K_N9AGhItQ",
+    "kinetic": "774fd9ba-a8cd-4acf-9dbb-9d6be2383970"
+  },
+  "wger-43": {
+    "video": "0tn5K9NlCfo",
+    "kinetic": "24eed82f-285b-49e5-bd65-51f2d88109b9"
+  },
+  "wger-46": {
+    "video": "ci4rsmlOk24",
+    "kinetic": "5bd73c95-7e16-4d47-a014-0d66da98896e"
+  },
+  "wger-50": {
+    "video": "xvvN9HZvaBE",
+    "kinetic": "04ce1c78-5792-4672-8937-44c5a94c6e12"
+  },
+  "wger-56": {
+    "video": "cNYhKlKdWXM",
+    "variant": "Karın stabilizasyonu örnekleri"
+  },
+  "wger-57": {
+    "video": "3wa38e4MtPM"
+  },
+  "wger-71": {
+    "video": "82IuSLk5zNc"
+  },
+  "wger-75": {
+    "video": "1V3vpcaxRYQ",
+    "kinetic": "040c3ef8-9101-4d01-a6e0-262695aefa9f"
+  },
+  "wger-79": {
+    "video": "eO-UIN-qTOQ",
+    "variant": "Dambılla yüksek çekiş örneği. Gövde açısı değişebilir."
+  },
+  "wger-81": {
+    "video": "qN54-QNO1eQ",
+    "kinetic": "25a42cb6-a4aa-4c88-a955-f131760c8a38"
+  },
+  "wger-83": {
+    "video": "UL8ZcK64KxA",
+    "kinetic": "44ca00db-6c3b-4e4b-a3e0-1e44c2deda08"
+  },
+  "wger-84": {
+    "video": "SzPxYvZqL6k",
+    "kinetic": "86cf0212-7e53-4127-808e-1fc2a171b51d"
+  },
+  "wger-91": {
+    "video": "54x2WF1_Suc",
+    "kinetic": "e8db53da-73ac-4a4b-af78-132775a0cdbd"
+  },
+  "wger-92": {
+    "video": "cBSD6mQIPQk",
+    "kinetic": "dc04b2c1-9a52-41c0-9dfd-eeb6e2639e55"
+  },
+  "wger-94": {
+    "video": "B2I8dj-5ZA4",
+    "kinetic": "d449c653-6ace-431f-ac2a-94e9256b6098"
+  },
+  "wger-95": {
+    "video": "cikXJydntCk",
+    "kinetic": "4b1f659e-3c18-4662-a905-7a451bc611b7"
+  },
+  "wger-112": {
+    "video": "p14Ehwqy-Zs",
+    "kinetic": "7eaa66a1-8d04-4ce0-a876-570eca417e6e"
+  },
+  "wger-124": {
+    "video": "FjuES-hReaQ",
+    "variant": "Kutuya yapılan plakalı varyasyon"
+  },
+  "wger-129": {
+    "video": "CqSa88orYIc",
+    "kinetic": "a679cb2b-7a29-4f59-9e5e-7faf06664e6d"
+  },
+  "wger-135": {
+    "video": "fgXSA2-o0NM",
+    "kinetic": "4aba0e31-4c5b-45d3-b32b-1bc3480b06c7"
+  },
+  "wger-137": {
+    "video": "oGxc2ph8Fnw",
+    "variant": "Pec deck örneği. Tutuş değişebilir."
+  },
+  "wger-139": {
+    "video": "nc2dAacSYJE",
+    "kinetic": "0bc6c3be-db6f-4858-8456-a62a466639bc"
+  },
+  "wger-145": {
+    "video": "DoACGlPyQTI",
+    "kinetic": "1057673a-abab-48e1-9b1b-3df1ee355e29"
+  },
+  "wger-146": {
+    "video": "IrxfRHGiGE0",
+    "kinetic": "c7f8ce72-a495-49cb-89a5-1e13ff363b9e"
+  },
+  "wger-148": {
+    "video": "IS_EokNZJBY"
+  },
+  "wger-158": {
+    "video": "Rkuua2mx1Ws",
+    "kinetic": "19555d90-6ae1-46e1-a109-82acd3b70f38"
+  },
+  "wger-161": {
+    "video": "qFTbq-4NGu0",
+    "kinetic": "de519a53-a5f9-4f27-a940-6a190dbe9aca"
+  },
+  "wger-165": {
+    "video": "3aQXaB4PU_A",
+    "kinetic": "9746aa95-d060-4187-adb8-14b682ed64bb"
+  }
+}
