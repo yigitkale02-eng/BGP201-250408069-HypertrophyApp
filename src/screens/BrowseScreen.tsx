@@ -112,7 +112,7 @@ export default function BrowseScreen() {
                         retry={() => attempt((n) => n + 1)}
                       />
                     ) : playing && clip ? <FormPlayer key={e.id+retry} source={clip.url} height={h-48} label={'wger · '+clip.author+' · CC BY-SA'} retry={()=>attempt(n=>n+1)}/> : playing && trainer ? (
-                      stream === e.id ? (
+                      stream === e.id || (atlasModel==='male' && e.equipment.includes('smith')) ? (
                         <YoutubeForm link={trainer} height={h - 48} />
                       ) : (
                         <Pressable

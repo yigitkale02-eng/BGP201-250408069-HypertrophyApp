@@ -42,7 +42,7 @@ function StillMedia({ ex, height, wide, play }: { ex: Exercise; height: number; 
   const pics =
     !wide && matched
       ? [matched.poster]
-      : !female && gallery.length
+      : !female && (play || !link) && gallery.length
         ? gallery
         : link
           ? [{ uri: 'https://i.ytimg.com/vi/' + link.video + '/hqdefault.jpg' }]

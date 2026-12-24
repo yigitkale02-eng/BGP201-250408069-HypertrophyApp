@@ -34,7 +34,7 @@ function Viewer({ ex, height, female }: Props & { female: boolean }) {
     [busy, wait] = useState(false),
     [error, report] = useState(''),
     [attempt, increment] = useState(0),
-    [mode, select] = useState<Mode>(local && sameModel ? 'hd' : !female && clip ? 'remote' : (female ? women : video) ? 'preview' : 'model');
+    [mode, select] = useState<Mode>(local && sameModel ? 'hd' : !female && clip ? 'remote' : !female && video && ex.equipment.includes('smith') ? 'youtube' : (female ? women : video) ? 'preview' : 'model');
   useEffect(() => {
     let live = true;
     if (Platform.OS !== 'web')

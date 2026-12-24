@@ -28,6 +28,7 @@ export const embedUrl = (id: string) => 'https://www.youtube-nocookie.com/embed/
 export async function resolveForm(link: FormLink, signal?: AbortSignal): Promise<string> {
   const { kinetic, video } = link;
   if (!validVideo.test(video)) throw new Error('Geçersiz video');
+  if (video==='yFQshytandQ' || video==='CqSa88orYIc') return video;
   if (!kinetic || !/^[0-9a-f-]{36}$/i.test(kinetic)) return video;
   const cached = memory.get(kinetic);
   if (cached) return cached;
