@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { ActivityIndicator, Linking, Text, View } from 'react-native';
+import { ActivityIndicator, Linking, Text, View, Image, Pressable } from 'react-native';
 import { useEvent } from 'expo';
 import { VideoView, useVideoPlayer } from 'expo-video';
 import { C, U } from '../constants/theme';
@@ -20,8 +20,11 @@ export function YoutubeForm({
 }) {
   const [code, setCode] = useState(''),
     [error, setError] = useState(false);
+  const [playing, play] = useState(false);
+  const [noPoster, hidePoster] = useState(false);
   const { kinetic, video } = link;
   useEffect(() => {
+    if (!playing) return;
     const controller = new AbortController();
     resolveForm({ kinetic, video }, controller.signal)
       .then((id) => {
@@ -29,10 +32,32 @@ export function YoutubeForm({
       })
       .catch(() => setError(true));
     return () => controller.abort();
-  }, [kinetic, video]);
+  }, [kinetic, video, playing]);
   return (
     <View style={{ gap: 6 }}>
-      {code ? (
+      {!playing ? (
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel="Form videosunu oynat"
+          style={[U.center, { height, backgroundColor: C.bg }]}
+          onPress={() => play(true)}
+        >
+          {!noPoster && (
+            <Image
+              source={{ uri: 'https://i.ytimg.com/vi/' + video + '/hqdefault.jpg' }}
+              style={{ position: 'absolute', width: '100%', height }}
+              resizeMode="contain"
+              onError={() => hidePoster(true)}
+            />
+          )}
+          <View
+            style={[U.row, { backgroundColor: C.red, paddingHorizontal: 18, paddingVertical: 11, borderRadius: 25 }]}
+          >
+            <Text style={U.label}>▶ {caption === 'Kadın eğitmen' ? 'Kadın eğitmeni izle' : 'Formu izle'}</Text>
+          </View>
+          {noPoster && <Text style={[U.small, { marginTop: 12 }]}>Bu video için internet bağlantısı gerekir.</Text>}
+        </Pressable>
+      ) : code ? (
         <FormEmbed code={code} height={height} />
       ) : (
         <View style={[U.center, { height }]}>
