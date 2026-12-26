@@ -23,7 +23,7 @@ Proje sağlık ve spor kategorisinde, bireysel bir antrenman günlüğüdür. Bu
 | Hata, yüklenme, boş durumlar | 4 | Kimlik, katalog, geçmiş ve antrenman ekranlarında ilgili durumlar ayrıldı. API erişilemezken yerel katalog kullanılabilir. |
 | Arayüz | 6 | Ortak tema, iki anatomik model, ön ve arka kas seçimi ve detay haritası. Telefon genişliğinde etkileşim sınandı. Fiziksel cihaz kontrolü açık. |
 | Kod ve klasörler | 4 | 13 ekran, her biri 300 satırın altında. Stack ve 5 sekme, bağlamlar, servisler, tipler ve tema ayrı. TypeScript, lint ve Expo Doctor geçti. |
-| README ve demo | 4 | Öğrenci bilgisi, kurulum, kaynaklar, yapay zekâ beyanı, ekran görüntüleri ve 2 dakika 38 saniyelik demo hazır. |
+| README ve demo | 4 | Öğrenci bilgisi, kurulum, kaynaklar, yapay zekâ beyanı, ekran görüntüleri ve 2–3 dakika aralığında demo hazır. |
 
 ## Dönem içi ve bonuslar
 
@@ -68,7 +68,7 @@ Haftalık bonus her hedef için +1, dönem toplamı en fazla +5. Donanım için 
 
 - `npm ci` ile bağımsız kurulum yapıldı. Ortam dosyası ve özel klipler olmadan misafir akışı açıldı. Bu kurulumdan Android, iOS ve web paketleri üretildi. Web paketinde sanal kamera ile profil ve üç açı çekimi, önizleme, kaydetme, iptal, kaldırma, galeriden değiştirme ve izin reddinde kaydı koruma sınandı.
 - `npm test`, `npx tsc --noEmit`, `npx expo lint` ve `npx expo-doctor` geçti. Mobil dışa aktarım APK üretmez.
-- Android ve iOS paketlerinin her birinde 98 çevrimdışı MP4 klibi (97 CC0, 1 CC BY-SA) doğrulandı. 1.161 egzersizin her iki modeldeki poz verileri otomatik kontrol edildi. 40 program seçeneği sınandı.
+- Android ve iOS paketlerinin her birinde 98 çevrimdışı MP4 klibi (97 CC0, 1 CC BY-SA) doğrulandı. 1.161 egzersizde iki profil için toplam 2.322 video seçimi otomatik kontrol edildi. Bu kontrol, uzaktaki her videonun her cihazda oynatılabildiğini göstermez. 40 program seçeneği sınandı.
 - Son npm audit taramasında 0 açık bulundu.
 - Firebase CLI ve uygun Java çalışma ortamı ile `firebase emulators:exec --only auth,firestore --project demo-kalefit --config firebase.test.json "node tests/firebase.cjs"` çalıştırılabilir. Test yalın bir demo kimliği ve yerel bağlantı noktaları kullanır. Başka kullanıcıya ait belgeye erişim denemelerindeki izin retleri testin beklenen sonucudur.
 
@@ -84,6 +84,8 @@ Haftalık bonus her hedef için +1, dönem toplamı en fazla +5. Donanım için 
 | 6–8 dk | Kod üzerinden durum yönetimini, API yanıtını ve kullanıcıya göre Firestore sorgusunu anlat. |
 
 ### Kod soru-cevap provası
+
+- **Form videosu nasıl seçiliyor?** `primaryVideo` profil ve egzersiz kimliğiyle ortak bir kaynak seçer. `BrowseScreen` ve `MovementVideo` aynı seçimi kullanır. Reverse Fly Machine için kadın profilinde eğitmen videosu, erkek profilinde yerel HD video açılır.
 
 - **Bir kasa dokununca hangi kod çalışıyor?** `Atlas.tsx` seçili modele göre SVG yolunu çizer. `MuscleScreen.tsx` bölge adıyla `browse` ekranını açar. `useCatalog.ts` listeyi filtreler ve hedef kasa göre sıralar.
 - **Kadın modelini seçmek profil bilgisini değiştirir mi?** Seçim cihazdaki antrenman ayarına yazılır. Profil cinsiyeti ayrıca değiştirildiğinde model varsayılanı buna uyar.

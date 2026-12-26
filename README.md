@@ -4,7 +4,7 @@
 BGP 201 Mobil Programlama • Bireysel dönem projesi
 React Native • Expo SDK 58 • TypeScript
 
-[2 dakika 38 saniyelik demo](docs/KaleFit-demo.mp4) · [Kamera demosu](docs/KaleFit-kamera.mp4) · [Gizlilik politikası](docs/gizlilik.md) · [Teslim kontrolü ve sunum provası](docs/teslim-kontrol.md) · [Tüm egzersizler](docs/tum-egzersizler.md) · [Kayıtlardaki hareketler ve video kaynakları](docs/hareketler.md)
+[KaleFit uygulama demosu](docs/KaleFit-demo.mp4) · [Kamera demosu](docs/KaleFit-kamera.mp4) · [Gizlilik politikası](docs/gizlilik.md) · [Teslim kontrolü ve sunum provası](docs/teslim-kontrol.md) · [Tüm egzersizler](docs/tum-egzersizler.md) · [Kayıtlardaki hareketler ve video kaynakları](docs/hareketler.md)
 
 ## Uygulamanın amacı
 
@@ -12,7 +12,7 @@ KaleFit, kas haritasından egzersiz seçip haftalık program oluşturmayı ve ya
 
 ## Özellikler
 
-- **Hareket formları** — Giriş, kayıt ve misafir ekranında Kadın veya Erkek seçin. Uygun HD klipler otomatik oynar. Kadın eğitmen filtresiyle örnek videoları listeleyin. Detaylarda model, video ve yarım hız seçenekleri bulunur.
+- **Hareket formları** — Giriş, kayıt ve misafir ekranında Kadın veya Erkek seçin. Uygun HD klipler otomatik oynar. Kadın eğitmen filtresiyle örnek videoları listeleyin. Hareket kartında ve ayrıntılarda aynı video seçimi uygulanır. Cihazdaki videolarda yarım hız, duraklatma ve baştan oynatma seçenekleri var. Çevrimiçi videoları oynatmak için kapağa dokunun.
 
 - **Hesap** — E-posta ve şifre ile kayıt, giriş, şifre sıfırlama, form doğrulama ve misafir modu.
 - **Kas haritası** — Kadın ve erkek modellerinin ön ve arka çizimleri üzerinde 25 dokunulabilir alan bulunur. Kalça dahil her bölgeden egzersiz listesine geçilebilir. Model seçimi cihazda tutulur ve profil bilgisini değiştirmez. Profilde cinsiyet değişince harita bu tercihe döner. Görünüm ön ve arka ile sınırlıdır.
@@ -67,6 +67,8 @@ Geliştirmede Metro, [sunucu kodunu](src/services/coachServer.cjs) yükler. `GEM
 | ![Antrenman](docs/screenshots/11-antrenman.jpg) | ![Özet](docs/screenshots/12-ozet.jpg) | ![KaleBot](docs/screenshots/13-kalebot.jpg) |
 | **Kalça analizi • erkek** | **Profil** | **Fotoğrafı değiştir** |
 | ![Kalça](docs/screenshots/17-erkek-kalca.jpg) | ![Profil](docs/screenshots/18-profil.jpg) | ![Fotoğraf seçimi](docs/screenshots/19-fotograf.jpg) |
+| **Reverse Fly Machine** | **Bench Press seti** | **Kayıt sonrası** |
+| ![Kadın eğitmen ve cihazdaki video](docs/screenshots/20-reverse-fly.jpg) | ![Set kaydı](docs/screenshots/21-set.jpg) | ![Antrenman geçmişi](docs/screenshots/22-gecmis.jpg) |
 | **Açı seçimi sonrası** | **Kamera izni reddi** | **Çekim ve kayıt** |
 | ![Ön görünüm](docs/screenshots/23-ilerleme.jpg) | ![Kamera izni verilmedi](docs/screenshots/24-izin.jpg) | [Kısa ekran kaydı](docs/KaleFit-kamera.mp4) · Yeşil görüntü tarayıcının sanal test kamerasıdır. |
 
@@ -102,8 +104,9 @@ npx expo export --platform android --platform ios --platform web --output-dir .e
 - [Free Exercise DB](https://github.com/yuhonas/free-exercise-db) egzersiz verileri, İngilizce açıklamalar ve görsel çiftleri sağlar. Bazı görseller için internet gerekir.
 - [wger REST API](https://wger.de/api/v2/exerciseinfo/?limit=40&language=2) liste verisi sağlar. 81 video bağlantısının eser, üretici ve lisans bilgileri [hareket dizininde](docs/hareketler.md) bulunur. Bağlantılar zamanla değişebilir.
 - [Hareket kaynakları](docs/form-kaynaklari.md) 1.161 yerel egzersizi listeler. 97 farklı çevrimdışı 720p klip [Workout Free Videos](https://github.com/namnq/workout-free-videos/tree/b7a5096d57322df97018f7ce33a4ba1f9a077e55) projesinden (CC0) alındı. Bazı varyasyonlar ortak kaynak kullanır.
-- [Kinetic](https://kinetic.place/) bağlantıları için [lisans](docs/kinetic-LICENSE.txt) eklendi. YouTube videoları bağlantı üzerinden açılır. Kadın sporcu içeren 221 hareket eşleşmesi var. Bunların çoğu çevrimiçi örneklerdir. Gömülü oynatıcı kullanılamazsa YouTube’da aç seçeneğini kullanın.
-- İki modelde çevrimdışı şematik animasyon sunulur. 795 kayıtta referans pozlardan elde edilen eklem verileri, diğerlerinde ortak hareket kalıpları kullanılır. [MediaPipe Pose](https://github.com/opencv/opencv_zoo/tree/main/models/pose_estimation_mediapipe) ile çevrimdışı çıkarılan pozlar tahminidir. Bazı açılar, ekipmanlar ve varyasyonlar birebir temsil edilmez. Teknik öğrenmek için ayrıca uzman gösterimini kontrol edin.
+- [Kinetic](https://kinetic.place/) bağlantıları için [lisans](docs/kinetic-LICENSE.txt) eklendi. YouTube videoları bağlantı üzerinden açılır. Kadın sporcu içeren 222 hareket eşleşmesi var. Bunların çoğu çevrimiçi örneklerdir. Gömülü oynatıcı kullanılamazsa YouTube’da aç seçeneğini kullanın.
+- `primaryVideo` her iki profilde de önce eşleşen yerel klibi seçer. Kadın profilinde uygun kadın eğitmen varsa onu açar. Uygun klip yoksa genel HD, wger veya YouTube kaynağına geçer. Yerel katalogdaki her egzersizin en az bir video kaynağı vardır. Benzer varyasyonlar aynı gösterimi kullanabilir. Yeni API kayıtlarında video yoksa YouTube’da arama seçeneği çıkar.
+- [Reverse Fly Machine · Kelly Matthews](https://www.youtube.com/watch?v=wsNAD1BpiaE&t=147s) kadın profilinde ters açış bölümünden başlar. Bağlantı sorunu yaşarsanız **Cihazdaki HD** veya hareket ayrıntılarından **Genel HD** seçeneğini kullanın.
 - Kişisel kayıtlar, .env ve node_modules Git kapsamı dışındadır.
 
 ## Yapay zekâ kullanım beyanı
