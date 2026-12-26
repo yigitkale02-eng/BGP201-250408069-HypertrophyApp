@@ -55,3 +55,4 @@ console.log('PASS', db.length, 'egzersiz,', ZONES.length, 'alan,', TEMPLATES.len
 require('./catalog.cjs');
 require('./api.cjs');
 require('./avatar.cjs');
+require('./photos.cjs');
