@@ -17,7 +17,7 @@ const config: ExpoConfig = {
       'expo-image-picker',
       {
         photosPermission: 'KaleFit seçtiğin fotoğrafı veya egzersiz klibini cihazına eklemek için galeriye erişir.',
-        cameraPermission: false,
+        cameraPermission: 'KaleFit, profil ve ilerleme fotoğraflarını çekebilmen için kameraya erişmek istiyor.',
         microphonePermission: false,
       },
     ],

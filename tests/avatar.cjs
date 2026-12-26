@@ -22,7 +22,6 @@ class FakeFile {
 const dependencies = {
   'react-native': { Platform: { OS: 'ios' } },
   'expo-file-system': { File: FakeFile, Paths: { document: 'documents' } },
-  'expo-image-picker': { launchImageLibraryAsync: async () => ({ canceled: true }) },
   './local': {
     readLocal: async (key, fallback) => data.get(key) ?? fallback,
     writeLocal: async (key, value) => {
@@ -35,10 +34,9 @@ const path = require.resolve('../src/services/avatar.ts');
 const avatar = new Module(path);
 avatar.require = (id) => dependencies[id];
 avatar.load(path);
-const { pickAvatar, loadAvatar, storeAvatar } = avatar.exports;
+const { loadAvatar, storeAvatar } = avatar.exports;
 
 async function test() {
-  assert.equal(await pickAvatar(), null);
   const first = await storeAvatar('a', 'gallery/original.png');
   assert.equal(await loadAvatar('a'), first);
   assert.equal(await loadAvatar('b'), '');
@@ -61,7 +59,7 @@ async function test() {
   data.set('avatar.a', '../gallery/original.png');
   await storeAvatar('a', '');
   assert.ok(photos.has('gallery/original.png') && photos.has('gallery/second.jpg'));
-  console.log('PASS profil fotoğrafı, iki kullanıcı, iptal, değiştirme, kaldırma ve kayıt hatası');
+  console.log('PASS profil fotoğrafı, iki kullanıcı, değiştirme, kaldırma ve kayıt hatası');
 }
 test().catch((error) => {
   console.error(error);

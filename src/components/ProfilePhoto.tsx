@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import { Image, Pressable, Text, View } from 'react-native';
 import { C, U } from '../constants/theme';
-import { loadAvatar, pickAvatar, storeAvatar } from '../services/avatar';
-import { Action, Button, Icon } from './Ui';
+import { loadAvatar, storeAvatar } from '../services/avatar';
+import { PhotoSources } from './PhotoSources';
+import { Action, Icon } from './Ui';
 
 export function useProfilePhoto(uid?: string) {
   const [saved, setSaved] = useState('');
@@ -34,18 +35,6 @@ export function useProfilePhoto(uid?: string) {
     setError('');
     setDraft(uri);
   }
-  async function pick() {
-    setPicking(true);
-    setError('');
-    try {
-      const selected = await pickAvatar();
-      if (selected) change(selected);
-    } catch {
-      setError('Fotoğraf açılamadı. Galeri iznini kontrol et veya başka bir fotoğraf seç.');
-    } finally {
-      setPicking(false);
-    }
-  }
   async function commit() {
     if (!uid || draft === saved) return;
     const uri = await storeAvatar(uid, draft);
@@ -58,7 +47,8 @@ export function useProfilePhoto(uid?: string) {
     error,
     loading,
     picking,
-    pick,
+    setPicking,
+    change,
     commit,
     reset: () => {
       setDraft(undefined);
@@ -134,26 +124,22 @@ export function PhotoEditor({
   return (
     <View style={{ gap: 6 }}>
       <View style={[U.row, { gap: 14 }]}>
-        <ProfilePhoto uri={photo.draft} name={name} size={74} />
-        <View style={[U.fill, { gap: 6 }]}>
-          <View style={U.row}>
-            <Button
-              small
-              mode="dark"
-              icon="images-outline"
-              style={U.fill}
-              label={photo.draft ? 'Fotoğrafı değiştir' : 'Fotoğraf ekle'}
-              busy={photo.picking || photo.loading}
-              disabled={busy}
-              onPress={photo.pick}
-            />
-            {!!photo.draft && !busy && !photo.picking && (
-              <Action name="trash-outline" color={C.link} label="Fotoğrafı kaldır" onPress={photo.remove} />
-            )}
-          </View>
-          <Text style={U.small}>Yalnızca bu cihazda saklanır.</Text>
+        <View style={[U.center, { gap: 4 }]}>
+          <ProfilePhoto uri={photo.draft} name={name} size={74} />
+          {!!photo.draft && !busy && !photo.picking && (
+            <Action name="trash-outline" color={C.link} label="Fotoğrafı kaldır" onPress={photo.remove} />
+          )}
+        </View>
+        <View style={U.fill}>
+          <PhotoSources
+            purpose="avatar"
+            busy={busy || photo.loading || photo.picking}
+            setBusy={photo.setPicking}
+            onSelect={photo.change}
+          />
         </View>
       </View>
+      <Text style={U.small}>Profil fotoğrafın bu cihazda saklanır.</Text>
       {!!photo.error && <Text style={U.danger}>{photo.error}</Text>}
     </View>
   );
