@@ -4,7 +4,7 @@
 BGP 201 Mobil Programlama • Bireysel dönem projesi
 React Native • Expo SDK 58 • TypeScript
 
-[2 dakika 38 saniyelik demo](docs/KaleFit-demo.mp4) · [Teslim kontrolü ve sunum provası](docs/teslim-kontrol.md) · [Tüm egzersizler](docs/tum-egzersizler.md) · [Kayıtlardaki hareketler ve video kaynakları](docs/hareketler.md)
+[2 dakika 38 saniyelik demo](docs/KaleFit-demo.mp4) · [Kamera demosu](docs/KaleFit-kamera.mp4) · [Gizlilik politikası](docs/gizlilik.md) · [Teslim kontrolü ve sunum provası](docs/teslim-kontrol.md) · [Tüm egzersizler](docs/tum-egzersizler.md) · [Kayıtlardaki hareketler ve video kaynakları](docs/hareketler.md)
 
 ## Uygulamanın amacı
 
@@ -21,7 +21,9 @@ KaleFit, kas haritasından egzersiz seçip haftalık program oluşturmayı ve ya
 - **Programlar** — 40 hazır seçenek, yeni program oluşturma, çoklu hareket seçimi, sıralama, gün atama ve haftalık kas dağılımı.
 - **Takvim ve antrenman** — Planlı veya serbest antrenman, zamanlayıcı, set onayı, kg ve tekrar girişi, yarım kalan oturuma devam, özet, geçmiş kayıtlarını görüntüleme, düzenleme ve silme.
 - **Gelişim ve profil** — Dönemsel grafikler, sağ ve sol ölçümler, ilerleme fotoğrafları, antrenman geçmişi ve ekipman tercihleri.
-- **Profil fotoğrafı** — Profil → Profilini düzenle → Fotoğraf ekle yoluyla galeriden bir görsel seçin. Önizlemeyi kontrol edip **Değişiklikleri kaydet** düğmesine dokunun. **Fotoğrafı değiştir** ile yeni görsel seçebilir, çöp kutusuyla fotoğrafı kaldırabilir veya × ile kaydetmeden çıkabilirsiniz. Fotoğraf bu cihazda hesap başına ayrı tutulur. Misafir modundaki kişiler aynı yerel profili kullanır.
+- **Profil fotoğrafı** — Profil → Profili düzenle ekranında **Fotoğraf çek** veya **Galeriden seç** düğmesini kullanın. Önizlemeyi kontrol edip **Değişiklikleri kaydet** düğmesine dokunun. Aynı yerden görseli değiştirebilir veya kaldırabilirsiniz.
+- **İlerleme fotoğrafları** — Profil → Ölçülerim → Yeni kayıt ekranında bir ölçü girin. Ön, Yan ve Arka alanlarına tek tek dokunarak kamerayı veya galeriyi seçin. Her açı için **Fotoğrafı kaydet** ile onaylayın. Ölçüm kaydını ayrıca **Kaydet** ile tamamlayın.
+- **İzinler** — Kamera yalnızca çekim seçildiğinde açılır. İzin reddinde kayıt korunur. Galeriyi kullanabilir veya izni ayarlardan açabilirsiniz. Web kamerası için HTTPS veya localhost gerekir. Fotoğraflar cihazda hesap başına ayrı tutulur. Misafirler aynı yerel profili kullanır.
 - **KaleBot** — Yerel yanıtlar, düzenlenebilir program taslağı ve isteğe bağlı Gemini bağlantısı. KaleFit içinde gösterilen Pro özellikleri ücretsizdir.
 
 Kas renkleri ve kas boyu sınıfları yaklaşık yorumlardır. Bazı varyasyonlar için baskın kas boyu bilinmediğinde “Değişken” gösterilir. MSS göstergesi hareketin türüne, seviyesine, set sayısına ve hedef RIR'a bağlı bir planlama tahminidir. Merkezi sinir sistemi yorgunluğunu ölçmez. Varsayılan hedefler düzenlenebilir örneklerdir.
@@ -65,6 +67,8 @@ Geliştirmede Metro, [sunucu kodunu](src/services/coachServer.cjs) yükler. `GEM
 | ![Antrenman](docs/screenshots/11-antrenman.jpg) | ![Özet](docs/screenshots/12-ozet.jpg) | ![KaleBot](docs/screenshots/13-kalebot.jpg) |
 | **Kalça analizi • erkek** | **Profil** | **Fotoğrafı değiştir** |
 | ![Kalça](docs/screenshots/17-erkek-kalca.jpg) | ![Profil](docs/screenshots/18-profil.jpg) | ![Fotoğraf seçimi](docs/screenshots/19-fotograf.jpg) |
+| **Açı seçimi sonrası** | **Kamera izni reddi** | **Çekim ve kayıt** |
+| ![Ön görünüm](docs/screenshots/23-ilerleme.jpg) | ![Kamera izni verilmedi](docs/screenshots/24-izin.jpg) | [Kısa ekran kaydı](docs/KaleFit-kamera.mp4) · Yeşil görüntü tarayıcının sanal test kamerasıdır. |
 
 Demo, Expo web önizlemesindeki gerçek kullanım kayıtları ve ekran görüntülerinden açıklamalı olarak kurgulandı. Örnek veriler misafir moduna aittir. Görüntüler farklı geliştirme aşamalarından alındığı için bazı küçük görsel farklar olabilir.
 
@@ -85,10 +89,10 @@ Demo, Expo web önizlemesindeki gerçek kullanım kayıtları ve ekran görünt�
 npm test
 npx tsc --noEmit
 npx expo lint
-npx expo export --platform android --platform ios --output-dir .expo/verify
+npx expo export --platform android --platform ios --platform web --output-dir .expo/verify
 ```
 
-`node tests/check.cjs --catalog` hareket dizinlerini yeniden üretir. Testler tüm yerel kayıtların program öğesine dönüşümünü, detay verilerini, hazır programların tutarlılığını, sayısal girişleri ve mevcut yerel kliplerin dosya yapısını kontrol eder. Fotoğraf testleri iki hesap arasındaki ayrımı, değiştirme, kaldırma ve saklama hatalarını taklit edilmiş bir dosya sisteminde sınar. Yerel Firebase emülatörlerinde kimlik doğrulama, antrenman işlemleri ve kullanıcılar arası erişim denetimleri geçti. Mobil paket üretimi fiziksel telefon testinin yerini tutmaz. Canlı Firebase üzerinde geçici hesapla giriş ve antrenman işlemleri doğrulandı. Test verisi ve hesap kaldırıldı.
+`node tests/check.cjs --catalog` hareket dizinlerini yeniden üretir. Testler tüm yerel kayıtların program öğesine dönüşümünü, detay verilerini, hazır programların tutarlılığını, sayısal girişleri ve mevcut yerel kliplerin dosya yapısını kontrol eder. Fotoğraf testleri kamera ve galeri izinlerini, üç açıyı, iki hesap arasındaki ayrımı, değiştirme, kaldırma ve saklama hatalarını taklit edilmiş bir dosya sisteminde sınar. Yerel Firebase emülatörlerinde kimlik doğrulama, antrenman işlemleri ve kullanıcılar arası erişim denetimleri geçti. Mobil paket üretimi fiziksel telefon testinin yerini tutmaz. Canlı Firebase üzerinde geçici hesapla giriş ve antrenman işlemleri doğrulandı. Test verisi ve hesap kaldırıldı.
 
 ## Kaynaklar ve medya
 
