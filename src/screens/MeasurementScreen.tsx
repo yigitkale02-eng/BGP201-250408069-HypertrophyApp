@@ -72,7 +72,7 @@ export default function MeasurementScreen() {
           />
         ))}
       </View>
-      {all.length > 0 && (
+      {all.length > 0 && !form && (
         <>
           <Text style={U.note}>SON ÖLÇÜM FOTOĞRAFLARI</Text>
           <PhotoStrip album={all[0].date.slice(0, 10)} />
