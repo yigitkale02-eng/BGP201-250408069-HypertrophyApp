@@ -44,19 +44,29 @@ const links = require('../src/data/formLinks.json');
 const women = require('../src/data/womenForms.json');
 const { clipModel } = require('../src/services/formVideo');
 const { createHash } = require('node:crypto');
-const { motion } = require('../src/utils/formMotion');
+const { primaryVideo, remoteForm, embedUrl, videoUrl } = require('../src/services/formVideo');
 for (const e of db) {
-  const scene = motion(e);
   for (const female of [true, false]) {
-    const poses = [0, 0.5, 1].map((t) => scene.frame(t, female));
-    for (const { head, side } of poses) {
-      assert.equal(side.length, 2);
-      assert.ok([...head, ...side.flatMap((x) => Object.values(x).flat())].every(Number.isFinite), e.name);
-    }
-    if (!scene.hold) assert.notDeepEqual(poses[0], poses[2], e.name);
+    const source = primaryVideo(e.id, female, e.formClip);
+    const found = {
+      hd: ids[e.id],
+      women: women[e.id],
+      youtube: links[e.id]?.video,
+      remote: remoteForm(e.id, e.formClip)?.url,
+    };
+    assert.ok(found[source], e.name);
+    if (clipModel(e.id) === (female ? 'female' : 'male')) assert.equal(source, 'hd');
+    else if (female && women[e.id]) assert.equal(source, 'women');
   }
 }
-console.log('PASS', db.length * 2, 'model ve hareket eşleşmesi');
+assert.equal(primaryVideo('reverse_pec', true), 'women');
+assert.equal(primaryVideo('reverse_pec', false), 'hd');
+assert.match(embedUrl(women.reverse_pec), /start=147/);
+assert.match(videoUrl(women.reverse_pec), /t=147s/);
+assert.equal(primaryVideo('smith_incline', false), 'youtube');
+assert.equal(primaryVideo('machine_incline_press', false), 'hd');
+assert.equal(primaryVideo('new-exercise', false), 'search');
+console.log('PASS', db.length * 2, 'profil ve video kaynağı eşleşmesi');
 const forms = path.join(root, 'assets/forms');
 const code = /^[a-zA-Z0-9_-]{11}$/;
 for (const [slug, record] of Object.entries(manifest)) {
@@ -102,7 +112,7 @@ if (process.argv.includes('--catalog')) {
     '| Hareket | Çevrimdışı HD | Kadın sporcu | Genel kaynak | wger |',
     '|---|---|---|---|---|',
   ];
-  const yt = (v) => (v ? '[İzle](https://www.youtube.com/watch?v=' + v + ')' : '—');
+  const yt = (v) => (v ? '[İzle](' + videoUrl(v) + ')' : '—');
   for (const { id, name } of db) {
     const hd = ids[id] ? '[' + clipModel(id) + '](../assets/forms/' + ids[id] + '.mp4)' : '—';
     refs.push(

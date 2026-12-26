@@ -21,14 +21,32 @@ export function remoteForm(id: string, clip?: RemoteClip): RemoteClip | undefine
   if (clip && /^https:\/\/wger\.de\/media\/exercise-video\/\d+\/[a-f0-9-]+\.mp4$/i.test(clip.url)) return clip;
   return clips[id as keyof typeof clips];
 }
+export function primaryVideo(id: string, female: boolean, extra?: RemoteClip) {
+  const local = clipModel(id);
+  if (local === (female ? 'female' : 'male')) return 'hd';
+  if (female && womenForm(id)) return 'women';
+  if (local) return 'hd';
+  if (remoteForm(id, extra)) return 'remote';
+  if (formLink(id)) return 'youtube';
+  if (womenForm(id)) return 'women';
+  return 'search';
+}
+export const searchUrl = (name: string, female: boolean) =>
+  'https://www.youtube.com/results?search_query=' +
+  encodeURIComponent(name + (female ? ' female' : '') + ' exercise demonstration');
+
 const memory = new Map<string, string>();
 const validVideo = /^[A-Za-z0-9_-]{11}$/;
-export const videoUrl = (id: string) => 'https://www.youtube.com/watch?v=' + id;
-export const embedUrl = (id: string) => 'https://www.youtube-nocookie.com/embed/' + id + '?playsinline=1&autoplay=1&rel=0';
+// The first chapter is a chest fly. The reverse fly demonstration starts at 02:27.
+const startSeconds = (id: string) => (id === 'wsNAD1BpiaE' ? 147 : 0);
+export const videoUrl = (id: string) =>
+  'https://www.youtube.com/watch?v=' + id + (startSeconds(id) ? '&t=' + startSeconds(id) + 's' : '');
+export const embedUrl = (id: string) =>
+  'https://www.youtube-nocookie.com/embed/' + id + '?playsinline=1&autoplay=1&mute=1&rel=0&start=' + startSeconds(id);
 export async function resolveForm(link: FormLink, signal?: AbortSignal): Promise<string> {
   const { kinetic, video } = link;
   if (!validVideo.test(video)) throw new Error('Geçersiz video');
-  if (video==='yFQshytandQ' || video==='CqSa88orYIc') return video;
+  if (video === 'yFQshytandQ' || video === 'CqSa88orYIc') return video;
   if (!kinetic || !/^[0-9a-f-]{36}$/i.test(kinetic)) return video;
   const cached = memory.get(kinetic);
   if (cached) return cached;

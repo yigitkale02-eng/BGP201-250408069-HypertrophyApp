@@ -1,5 +1,5 @@
 import { useState, useRef } from 'react';
-import { FlatList, Pressable, Text, View } from 'react-native';
+import { FlatList, Alert, Linking, Text, View } from 'react-native';
 import { router, useLocalSearchParams } from 'expo-router';
 import { ZONES, zoneName } from '../data/regions';
 import { C, U, S } from '../constants/theme';
@@ -7,10 +7,9 @@ import { MUSCLE, EQUIP } from '../constants/labels';
 import { Action, Button, Empty, Page, Sheet } from '../components/Ui';
 import { CatalogList } from '../components/Catalog';
 import { ExerciseGuide } from '../components/ExerciseGuide';
-import { FormModel } from '../components/FormModel';
 import { FormPlayer, YoutubeForm } from '../components/FormPlayer';
 import { localForm } from '../data/formClips';
-import { clipModel, womenForm, formLink, remoteForm } from '../services/formVideo';
+import { clipModel, womenForm, formLink, remoteForm, primaryVideo, searchUrl } from '../services/formVideo';
 import { Media, heatFor, rearView } from '../components/ExerciseMedia';
 import { Atlas } from '../components/Atlas';
 import { useCatalog } from '../hooks/useCatalog';
@@ -22,7 +21,7 @@ export default function BrowseScreen() {
   const zone = ZONES.find((z) => zoneName(z) === params.region);
   const catalog = useCatalog(zone, !!params.favorites),
     { list } = catalog;
-  const [stream, setStream] = useState('');
+  const [offlineId, showOffline] = useState('');
   const [retry, attempt] = useState(0);
   const { atlasModel, favorites, toggle, plan, preset, remember, insert, save, active, error } = useTraining();
   const [feed, setFeed] = useState(!!zone),
@@ -56,6 +55,7 @@ export default function BrowseScreen() {
           name={feed ? 'search-outline' : 'albums-outline'}
           label={feed ? 'Liste ve filtre' : 'Kart görünümü'}
           onPress={() => {
+            showOffline('');
             setFeed(!feed);
             setIndex(0);
           }}
@@ -72,6 +72,7 @@ export default function BrowseScreen() {
               pagingEnabled
               showsVerticalScrollIndicator={false}
               initialScrollIndex={Math.min(index, Math.max(0, list.length - 1))}
+              extraData={[index, panel, atlasModel, offlineId, retry]}
               initialNumToRender={2}
               windowSize={3}
               getItemLayout={(_, i) => ({ length: height, offset: i * height, index: i })}
@@ -85,16 +86,15 @@ export default function BrowseScreen() {
               renderItem={({ item: e, index: i }) => {
                 const fav = favorites.includes(e.id);
                 const h = Math.max(110, height - (e.name.length > 25 ? 306 : 280));
-                const hd = clipModel(e.id) === atlasModel ? localForm(e.id) : null;
+                const female = atlasModel === 'female';
+                const source = offlineId === e.id && localForm(e.id) ? 'hd' : primaryVideo(e.id, female, e.formClip);
+                const hd = source === 'hd' ? localForm(e.id) : null;
                 const playing = i === index && !panel;
-                const trainer = atlasModel === 'female' ? womenForm(e.id) : formLink(e.id);
-                const clip=atlasModel==='male'?remoteForm(e.id,e.formClip):undefined;
-                const label =
-                  atlasModel === 'female'
-                    ? womenForm(e.id)
-                      ? 'Kadın eğitmen'
-                      : 'Kas haritası ve genel video'
-                    : 'Hareket formu';
+                const trainer = source === 'women' ? womenForm(e.id) : formLink(e.id);
+                const clip = source === 'remote' ? remoteForm(e.id, e.formClip) : undefined;
+                const playerHeight = Math.max(100, h - 48);
+                const hdLabel = e.id === 'machine_incline_press' ? '1080p · Goulart · CC BY-SA' : 'HD 720p';
+                const general = female && source !== 'women' && clipModel(e.id) !== 'female';
                 return (
                   <View style={{ height, justifyContent: 'space-between', paddingVertical: 12 }}>
                     <View style={[U.between, { paddingHorizontal: 17 }]}>
@@ -103,68 +103,36 @@ export default function BrowseScreen() {
                         {i + 1} / {list.length}
                       </Text>
                     </View>
-                    {hd && playing ? (
+                    {!playing ? (
+                      <Media ex={e} height={h} wide />
+                    ) : hd || clip ? (
                       <FormPlayer
                         key={e.id + retry}
-                        source={hd.source}
-                        height={h - 48}
-                        label={e.id==='machine_incline_press'?'1080p · Goulart · CC BY-SA':'HD 720p'}
+                        source={hd ? hd.source : clip!.url}
+                        height={playerHeight}
+                        label={(general ? 'Genel · ' : '') + (hd ? hdLabel : 'wger · ' + clip!.author + ' · CC BY-SA')}
                         retry={() => attempt((n) => n + 1)}
                       />
-                    ) : playing && clip ? <FormPlayer key={e.id+retry} source={clip.url} height={h-48} label={'wger · '+clip.author+' · CC BY-SA'} retry={()=>attempt(n=>n+1)}/> : playing && trainer ? (
-                      stream === e.id || (atlasModel==='male' && e.equipment.includes('smith')) ? (
-                        <YoutubeForm link={trainer} height={h - 48} />
-                      ) : (
-                        <Pressable
-                          accessibilityRole="button"
-                          accessibilityLabel={label}
-                          style={U.center}
-                          onPress={() => setStream(e.id)}
-                        >
-                          <Media ex={e} height={h} wide />
-                          <View
-                            style={[
-                              U.row,
-                              {
-                                position: 'absolute',
-                                bottom: 12,
-                                backgroundColor: C.red,
-                                paddingVertical: 11,
-                                paddingHorizontal: 17,
-                                borderRadius: 26,
-                              },
-                            ]}
-                          >
-                            <Text style={U.label}>▶ {label}</Text>
-                          </View>
-                        </Pressable>
-                      )
-                    ) : playing ? (
-                      <FormModel ex={e} height={h - 48} />
+                    ) : trainer ? (
+                      <YoutubeForm
+                        offline={localForm(e.id) ? () => showOffline(e.id) : undefined}
+                        key={trainer.video}
+                        link={trainer}
+                        height={playerHeight}
+                        caption={source === 'women' ? 'Kadın eğitmen' : general ? 'Genel video' : undefined}
+                      />
                     ) : (
-                      <Pressable
-                        accessibilityRole="button"
-                        accessibilityLabel={label}
-                        style={U.center}
-                        onPress={() => show(e, 'info')}
-                      >
-                        <Media ex={e} height={h} wide play={playing} />
-                        <View
-                          style={[
-                            U.row,
-                            {
-                              position: 'absolute',
-                              bottom: 10,
-                              backgroundColor: C.veil,
-                              paddingHorizontal: 14,
-                              paddingVertical: 9,
-                              borderRadius: 24,
-                            },
-                          ]}
-                        >
-                          <Text style={U.label}>▶ {label}</Text>
-                        </View>
-                      </Pressable>
+                      <View style={U.center}>
+                        <Media ex={e} height={playerHeight} wide />
+                        <Button
+                          label="YouTube’da ara"
+                          small
+                          icon="search"
+                          onPress={() =>
+                            Linking.openURL(searchUrl(e.name, female)).catch(() => Alert.alert('Arama açılamadı.'))
+                          }
+                        />
+                      </View>
                     )}
                     <View style={{ padding: 17, gap: 12 }}>
                       <View style={U.row}>
@@ -184,7 +152,10 @@ export default function BrowseScreen() {
                             numberOfLines={3}
                             style={[
                               U.title,
-                              { fontSize: e.name.length > 25 ? S.h : S.title, lineHeight: e.name.length > 25 ? 27 : 33 },
+                              {
+                                fontSize: e.name.length > 25 ? S.h : S.title,
+                                lineHeight: e.name.length > 25 ? 27 : 33,
+                              },
                             ]}
                           >
                             {e.name}
@@ -201,7 +172,11 @@ export default function BrowseScreen() {
                       <View style={U.row}>
                         <Button style={U.fill} label="Detayları gör" onPress={() => show(e, 'info')} />
                         <Button label="Ekle" mode="dark" icon="add" onPress={() => show(e, 'add')} />
-                        <Action name="chevron-down" label="Sonraki egzersiz" onPress={() => go((i + 1) % list.length)} />
+                        <Action
+                          name="chevron-down"
+                          label="Sonraki egzersiz"
+                          onPress={() => go((i + 1) % list.length)}
+                        />
                       </View>
                     </View>
                   </View>

@@ -254,7 +254,7 @@ Aynı ana hareketi kullanan varyasyonlar ortak kaynak içerebilir. Klipler ve ba
 | Plate Hold | — | [İzle](https://www.youtube.com/watch?v=viEyxih3TLM) | [İzle](https://www.youtube.com/watch?v=jFTV3DQf3HE) | — |
 | Wrist Curl | [male](../assets/forms/dumbbell-wrist-curl.mp4) | [İzle](https://www.youtube.com/watch?v=b8agsJgAoz4) | [İzle](https://www.youtube.com/watch?v=yio7CGPjQ-8) | — |
 | Rack Hold | — | — | [İzle](https://www.youtube.com/watch?v=EadmSaAGjKk) · Süreli bar tutuşu | — |
-| Reverse Fly Machine | [male](../assets/forms/machine-reverse-fly.mp4) | — | [İzle](https://www.youtube.com/watch?v=nc2dAacSYJE) | [İzle](https://wger.de/media/exercise-video/1775/a0d24896-15c7-402b-ab00-3c8289b62615.mp4) |
+| Reverse Fly Machine | [male](../assets/forms/machine-reverse-fly.mp4) | [İzle](https://www.youtube.com/watch?v=wsNAD1BpiaE&t=147s) | [İzle](https://www.youtube.com/watch?v=nc2dAacSYJE) | [İzle](https://wger.de/media/exercise-video/1775/a0d24896-15c7-402b-ab00-3c8289b62615.mp4) |
 | Single Arm Cable Reverse Fly | — | — | [İzle](https://www.youtube.com/watch?v=QQE5K39T8JY) | — |
 | Chest Supported Dumbbell Reverse Fly | [male](../assets/forms/dumbbell-reverse-fly-on-incline-bench.mp4) | [İzle](https://www.youtube.com/watch?v=C28ElwA48zM) | — | — |
 | Dumbbell Reverse Fly | [male](../assets/forms/bent-over-dumbbell-reverse-fly.mp4) | [İzle](https://www.youtube.com/watch?v=VJGulJXkqiE) | [İzle](https://www.youtube.com/watch?v=xvEkgGUrGPM) | [İzle](https://wger.de/media/exercise-video/82/47041d26-85e6-427c-93c0-2c8991aa32c1.mp4) |

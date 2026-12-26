@@ -7,18 +7,29 @@ import { Button, Action } from './Ui';
 import { FormEmbed } from './FormEmbed';
 import { resolveForm, videoUrl, type FormLink } from '../services/formVideo';
 
-export function YoutubeForm({ link, height }: { link: FormLink; height: number }) {
+export function YoutubeForm({
+  link,
+  height,
+  caption,
+  offline,
+}: {
+  link: FormLink;
+  height: number;
+  caption?: string;
+  offline?: () => void;
+}) {
   const [code, setCode] = useState(''),
     [error, setError] = useState(false);
+  const { kinetic, video } = link;
   useEffect(() => {
     const controller = new AbortController();
-    resolveForm(link, controller.signal)
+    resolveForm({ kinetic, video }, controller.signal)
       .then((id) => {
         if (!controller.signal.aborted) setCode(id);
       })
       .catch(() => setError(true));
     return () => controller.abort();
-  }, [link]);
+  }, [kinetic, video]);
   return (
     <View style={{ gap: 6 }}>
       {code ? (
@@ -30,7 +41,11 @@ export function YoutubeForm({ link, height }: { link: FormLink; height: number }
         </View>
       )}
       <View style={[U.between, { paddingHorizontal: 14 }]}>
-        <Text style={[U.small, U.fill]}>{link.kinetic ? 'Kinetic.place · YouTube' : 'YouTube'}</Text>
+        {offline ? (
+          <Button label="Cihazdaki HD" small icon="play" onPress={offline} />
+        ) : (
+          <Text style={[U.small, U.fill]}>{caption ?? (link.kinetic ? 'Kinetic.place · YouTube' : 'YouTube')}</Text>
+        )}
         <Button
           label="YouTube’da aç"
           small
