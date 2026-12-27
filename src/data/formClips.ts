@@ -1,7 +1,7 @@
 // Workout Free Videos (CC0). Static references for Expo's offline bundles.
 import type { ImageSourcePropType } from 'react-native';
-import ids from './formIds.json';
-const clips: Record<string, {source: number | string; poster: ImageSourcePropType}> = {
+import FORM_IDS from './formIds.json';
+const FORM_CLIPS: Record<string, {source: number | string; poster: ImageSourcePropType}> = {
   'legend-incline': {source:require('../../assets/forms/legend-incline.mp4'),poster:require('../../assets/forms/legend-incline.jpg')},
   '45-degree-leg-press-calf-raise': { source: require('../../assets/forms/45-degree-leg-press-calf-raise.mp4'), poster: require('../../assets/forms/45-degree-leg-press-calf-raise.jpg') },
   'abdominal-barbell-rollouts': { source: require('../../assets/forms/abdominal-barbell-rollouts.mp4'), poster: require('../../assets/forms/abdominal-barbell-rollouts.jpg') },
@@ -101,4 +101,4 @@ const clips: Record<string, {source: number | string; poster: ImageSourcePropTyp
   'v-bar-pull-down': { source: require('../../assets/forms/v-bar-pull-down.mp4'), poster: require('../../assets/forms/v-bar-pull-down.jpg') },
   'weighted-crunch': { source: require('../../assets/forms/weighted-crunch.mp4'), poster: require('../../assets/forms/weighted-crunch.jpg') },
 };
-export const localForm = (id: string) => clips[ids[id as keyof typeof ids]];
+export const localForm = (id: string) => FORM_CLIPS[FORM_IDS[id as keyof typeof FORM_IDS]];

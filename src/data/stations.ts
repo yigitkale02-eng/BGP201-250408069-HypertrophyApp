@@ -1,5 +1,5 @@
 // Kaynakta yalnızca "other" veya "machine" etiketi bulunan hareketlerin araçları.
-const stations: [RegExp, string][] = [
+const STATIONS: [RegExp, string][] = [
   [/^Ab Roller$/i, 'Karın tekerleği'],
   [/tibialis-smr/i, 'Masaj çubuğu'],
   [/foot-smr/i, 'Masaj topu'],
@@ -85,5 +85,5 @@ const stations: [RegExp, string][] = [
   [/stairmaster|step mill/i, 'Merdiven makinesi'],
 ];
 export function stationFor(name: string) {
-  return stations.find(([pattern]) => pattern.test(name))?.[1];
+  return STATIONS.find(([pattern]) => pattern.test(name))?.[1];
 }

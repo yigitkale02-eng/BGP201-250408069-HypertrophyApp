@@ -27,9 +27,9 @@ require.extensions['.ts'] = (module, file) => {
     file,
   );
 };
-const { auth, db, signIn, signOutUser } = require('../src/services/firebase');
-connectAuthEmulator(auth, 'http://127.0.0.1:9198', { disableWarnings: true });
-connectFirestoreEmulator(db, '127.0.0.1', 8788);
+const { FIREBASE_AUTH, FIRESTORE_DB, signIn, signOutUser } = require('../src/services/firebase');
+connectAuthEmulator(FIREBASE_AUTH, 'http://127.0.0.1:9198', { disableWarnings: true });
+connectFirestoreEmulator(FIRESTORE_DB, '127.0.0.1', 8788);
 const { registerAccount, createAccount, saveLoginGender } = require('../src/services/authService');
 const api = require('../src/services/firestoreService');
 const { draft } = require('../src/utils/plans');
@@ -62,10 +62,10 @@ async function run() {
     plan = draft(profile, 'science', 6);
   const uid = await registerAccount(email, pass, profile);
   await signOutUser();
-  assert.equal(auth.currentUser, null);
+  assert.equal(FIREBASE_AUTH.currentUser, null);
   await assert.rejects(signIn(email, pass + 'x'));
   await signIn(email, pass);
-  assert.equal(auth.currentUser.uid, uid);
+  assert.equal(FIREBASE_AUTH.currentUser.uid, uid);
   await api.saveProgram(uid, plan);
   await saveLoginGender(uid, 'female');
   const [p, program] = await once(api.watchUserDocument, uid);
@@ -96,14 +96,14 @@ async function run() {
   await signOutUser();
   const other = await createAccount('other-' + email, pass);
   const denied = (e) => e.code === 'permission-denied';
-  await assert.rejects(getDoc(doc(db, 'users', uid)), denied);
-  await assert.rejects(getDoc(doc(db, 'workouts', id)), denied);
+  await assert.rejects(getDoc(doc(FIRESTORE_DB, 'users', uid)), denied);
+  await assert.rejects(getDoc(doc(FIRESTORE_DB, 'workouts', id)), denied);
   await assert.rejects(api.updateWorkoutSets(id, [set]), denied);
   await assert.rejects(api.deleteWorkout(id), denied);
   await assert.rejects(api.addWorkout(row), denied);
   assert.deepEqual((await once(api.watchWorkouts, other))[0], []);
   await signOutUser();
-  await assert.rejects(getDoc(doc(db, 'workouts', id)), denied);
+  await assert.rejects(getDoc(doc(FIRESTORE_DB, 'workouts', id)), denied);
   await signIn(email, pass);
   await api.deleteWorkout(id);
   assert.equal((await once(api.watchWorkouts, uid))[0].length, 0);
@@ -118,6 +118,6 @@ run()
     process.exitCode = 1;
   })
   .finally(async () => {
-    await terminate(db);
-    await deleteApp(auth.app);
+    await terminate(FIRESTORE_DB);
+    await deleteApp(FIREBASE_AUTH.app);
   });

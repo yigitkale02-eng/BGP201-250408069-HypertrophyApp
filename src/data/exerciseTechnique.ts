@@ -1,6 +1,6 @@
 import type { Exercise, MovementPattern, MuscleGroup } from '../types';
 
-const groups: Record<MovementPattern, readonly string[]> = {
+const MOVEMENT_GROUPS: Record<MovementPattern, readonly string[]> = {
   horizontalPress: ['chest_press','flat_bench','db_bench','smith_flat','push_up','band_pushup','closegrip_pushup','decline_barbell_press','decline_dumbbell_press','cable_chest_press','singlearm_cable_press','dumbbell_squeeze_press','chest_dip','closegrip_bench'],
   inclinePress: ['smith_incline','incline_db','incline_bb','machine_incline_press'],
   overheadPress: ['machine_shoulder','barbell_ohp','db_shoulder_press','landmine_press','arnold_press','z_press'],
@@ -19,9 +19,9 @@ const groups: Record<MovementPattern, readonly string[]> = {
   trunkFlexion: ['cable_crunch','reverse_crunch','decline_situp'], hangingLegRaise: ['hanging_leg_raise'], trunkBrace: ['dead_bug','plank','copenhagen_plank','ab_wheel_rollout','weighted_plank','side_plank'], trunkRotation: ['pallof_press','woodchop','cable_pallof_hold'],
 };
 
-const byId = new Map(Object.entries(groups).flatMap(([pattern, ids]) => ids.map((id) => [id, pattern as MovementPattern])));
+const PATTERN_BY_ID = new Map(Object.entries(MOVEMENT_GROUPS).flatMap(([pattern, ids]) => ids.map((id) => [id, pattern as MovementPattern])));
 export const movementPatternFor = (id: string, name = ''): MovementPattern | null => {
-  const known = byId.get(id);
+  const known = PATTERN_BY_ID.get(id);
   if (known) return known;
   const text = `${id} ${name}`.toLocaleLowerCase('en');
   if (/rear.?delt|face.?pull|reverse.?fly/.test(text)) return 'rearDeltFly';
@@ -70,7 +70,7 @@ export function movementPatternForExercise(exercise: Pick<Exercise, 'id' | 'name
 }
 
 export interface ExerciseTechnique { setup: string[]; breathing: string; mistakes: string[]; start: string; finish: string; }
-const technique: Record<MovementPattern, ExerciseTechnique> = {
+const TECHNIQUE_BY_PATTERN: Record<MovementPattern, ExerciseTechnique> = {
   horizontalPress: { setup: ['Kürek kemiklerini kontrollü sabitle; ayakları yere bas ve bilekleri ön kolla hizala.', 'Ağırlığı göğüs hizasına kontrollü indir; dirsekleri gövdeye göre rahat bir açıda tut.', 'Ağırlığı gövde üzerinde dengeli bir hatta it; omuzları öne yuvarlama.'], breathing: 'İnişte nefes alıp gövdeyi sabitle; itişte nefes ver.', mistakes: ['Omuzları kulaklara çekmek veya kürekleri kontrolsüz bırakmak.', 'Ağırlığı sektirmek ya da bileği geriye kırmak.'], start: 'Ağırlık göğüs hizasında, dirsekler bükülü', finish: 'Kollar kontrollü uzamış, omuzlar sabit' },
   inclinePress: { setup: ['Sehpa eğimini hafif-orta seviyede ayarla; sırt ve ayakları sabitle.', 'Dambıl/barı üst göğüs hattına indir; bilek-dirsek hizasını koru.', 'Ağırlığı omuzları öne kaçırmadan yukarı it.'], breathing: 'İnişte nefes al; itişte nefes ver.', mistakes: ['Sehpayı gereğinden dik ayarlayıp hareketi omuz pressine çevirmek.', 'Belden aşırı köprü kurmak veya dambılları çarptırmak.'], start: 'Ağırlık üst göğüste', finish: 'Ağırlık kontrollü biçimde yukarıda' },
   overheadPress: { setup: ['Kaburgaları pelvis üzerinde tut; kalça ve karın hafif gergin olsun.', 'Ağırlığı omuz önünde başlat; ön kolu dik tut.', 'Baş ağırlığın yolundan çekilsin; ağırlık baş üstünde dengelensin.'], breathing: 'İnişte nefes al; yukarı iterken nefes ver, beli aşırı çukurlaştırma.', mistakes: ['Belden geriye aşırı yatmak.', 'Ağırlığı yüzden uzakta dolaştırmak veya dirsekleri zorla kilitlemek.'], start: 'Ağırlık omuz hizasında', finish: 'Ağırlık baş üstünde dengeli' },
@@ -100,6 +100,6 @@ const technique: Record<MovementPattern, ExerciseTechnique> = {
   trunkRotation: { setup: ['Pelvis ve gövdeyi kontrollü hizala; kaburgaları pelvis üzerinde tut.', 'Direnç bandı/kabloyu gövdeden uzağa kontrollü taşı.', 'Belden savurmak yerine gövdeyi kontrollü döndür veya anti-rotasyonla sabitle.'], breathing: 'Zorlayıcı bölümde nefes ver; dönüşte nefes al.', mistakes: ['Belden hızlı savrulmak veya diz/kalçayı kontrolsüz döndürmek.', 'Ağırlıkla hareket açıklığını zorlamak.'], start: 'Direnç kontrollü başlangıç yanında', finish: 'Gövde kontrollü dönmüş veya anti-rotasyonda sabit' },
 };
 
-export const techniqueFor = (id: string): ExerciseTechnique => technique[movementPatternFor(id) ?? 'trunkBrace'];
-export const techniqueForPattern = (pattern: MovementPattern): ExerciseTechnique => technique[pattern];
+export const techniqueFor = (id: string): ExerciseTechnique => TECHNIQUE_BY_PATTERN[movementPatternFor(id) ?? 'trunkBrace'];
+export const techniqueForPattern = (pattern: MovementPattern): ExerciseTechnique => TECHNIQUE_BY_PATTERN[pattern];
 export const techniqueForExercise = (exercise: Pick<Exercise, 'id'>): ExerciseTechnique => techniqueFor(exercise.id);

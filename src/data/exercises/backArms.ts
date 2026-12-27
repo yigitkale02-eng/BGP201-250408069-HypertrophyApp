@@ -1,5 +1,5 @@
 import { createCatalog, type ExerciseSpec } from './factory';
-const backArms: ExerciseSpec[] = [
+const BACK_ARM_SPECS: ExerciseSpec[] = [
   {id:'tbar_row',name:'Chest-Supported T-Bar Row',primary:['back'],secondary:['biceps','rear_delts','traps'],equipment:['plate_machine'],pattern:'row',variation:'row',profile:'lengthened',mechanics:'compound',tension:9,stability:8,description:'Göğüs destekli T-bar çekiş; dirsekleri kalça yönüne çekip göğsü pedde tut.'},
   {id:'seal_row',name:'Barbell Seal Row',primary:['back'],secondary:['biceps','rear_delts'],equipment:['barbell'],pattern:'row',variation:'row',profile:'lengthened',mechanics:'compound',tension:9,stability:8,description:'Yüksek sehpada yüzüstü barbell row; gövde desteğiyle bel ivmesini azaltır.'},
   {id:'pendlay_row',name:'Pendlay Row',primary:['back'],secondary:['biceps','traps','lower_back'],equipment:['barbell'],pattern:'row',variation:'row',profile:'balanced',mechanics:'compound',tension:9,stability:5,contraindications:['lower_back'],description:'Her tekrarda zeminden başlayan barbell row; omurgayı sabitle ve barı gövdeye çek.'},
@@ -26,4 +26,4 @@ const backArms: ExerciseSpec[] = [
   {id:'reverse_grip_pushdown',name:'Reverse-Grip Pushdown',primary:['triceps'],secondary:[],equipment:['cable'],pattern:'tricepsExtension',variation:'triceps_extension',profile:'shortened',mechanics:'isolation',tension:6,stability:7,description:'Ters tutuş kablo pushdown; bilek hizasını koruyup dirseği sabit tut.'},
   {id:'crossbody_hammer_curl',name:'Cross-Body Hammer Curl',primary:['biceps','forearms'],secondary:[],equipment:['dumbbell'],pattern:'bicepsCurl',variation:'biceps_curl',profile:'balanced',mechanics:'isolation',tension:7,stability:7,description:'Dambılı karşı omuz yönüne kaldıran nötr tutuş curl; dirseği ileri savurma.'},
 ];
-export const BACK_ARM_EXERCISES = createCatalog(backArms);
+export const BACK_ARM_EXERCISES = createCatalog(BACK_ARM_SPECS);

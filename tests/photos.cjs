@@ -70,7 +70,7 @@ function load(service) {
 }
 async function test() {
   const { selectImage, PhotoAccessError } = load('photoSource');
-  const { angles, loadPhotos, savePhoto } = load('photos');
+  const { ANGLES, loadPhotos, savePhoto } = load('photos');
   const source = await selectImage('camera', 'avatar');
   assert.equal(source, 'camera/snap.jpg');
   assert.equal(calls.shift(), 'request camera');
@@ -108,7 +108,7 @@ async function test() {
   assert.equal(calls[2].kind, 'gallery');
   console.log('PASS kamera, galeri, izin reddi, kapalı izin, ayarlardan dönüş, iptal, profil kırpma ve tam kadraj');
   const day = '2026-12-26';
-  for (const angle of angles) await savePhoto('a', day, angle, source);
+  for (const angle of ANGLES) await savePhoto('a', day, angle, source);
   const original = await loadPhotos('a', day);
   assert.equal(new Set(Object.values(original)).size, 3);
   assert.deepEqual(await loadPhotos('b', day), {});

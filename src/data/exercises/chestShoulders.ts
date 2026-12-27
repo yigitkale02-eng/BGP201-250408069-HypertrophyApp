@@ -1,5 +1,5 @@
 import { createCatalog, type ExerciseSpec } from './factory';
-const chest: ExerciseSpec[] = [
+const CHEST_SHOULDER_SPECS: ExerciseSpec[] = [
   {id:'decline_barbell_press',name:'Decline Barbell Press',primary:['chest'],secondary:['triceps','front_delts'],equipment:['barbell'],pattern:'horizontalPress',variation:'decline_press',profile:'lengthened',mechanics:'compound',tension:9,stability:7,description:'Decline sehpada barbell press; alt göğüs liflerini yükler, omuz pozisyonunu rahat tut.'},
   {id:'decline_dumbbell_press',name:'Decline Dumbbell Press',primary:['chest'],secondary:['triceps','front_delts'],equipment:['dumbbell'],pattern:'horizontalPress',variation:'decline_press',profile:'lengthened',mechanics:'compound',tension:8,stability:6,description:'Dambıl ile bağımsız kol yolu ve kontrollü alt göğüs press varyasyonu.'},
   {id:'machine_incline_press',name:'Incline Converging Machine Press',primary:['chest'],secondary:['front_delts','triceps'],equipment:['machine'],pattern:'inclinePress',variation:'incline_press',profile:'balanced',mechanics:'compound',tension:8,stability:9,description:'Yakınsayan kol yolu ile üst göğüs pressi; oturağı tutacaklar göğüs hizasına gelecek şekilde ayarla.'},
@@ -23,4 +23,4 @@ const chest: ExerciseSpec[] = [
   {id:'cable_reverse_fly',name:'Cable Reverse Fly',primary:['rear_delts'],secondary:['traps'],equipment:['cable'],pattern:'rearDeltFly',variation:'rear_delt',profile:'balanced',mechanics:'isolation',tension:7,stability:6,description:'Çapraz kablo arka omuz açışı; kolları yana açarken kürekleri aşırı sıkma.'},
   {id:'band_lateral_raise',name:'Band Lateral Raise',primary:['side_delts'],secondary:[],equipment:['band'],pattern:'lateralRaise',variation:'lateral_raise',profile:'shortened',mechanics:'isolation',tension:6,stability:7,description:'Bantla yana açış; alt pozisyonda bant gerilimini ve kontrollü ritmi koru.'},
 ];
-export const CHEST_SHOULDER_EXERCISES = createCatalog(chest);
+export const CHEST_SHOULDER_EXERCISES = createCatalog(CHEST_SHOULDER_SPECS);

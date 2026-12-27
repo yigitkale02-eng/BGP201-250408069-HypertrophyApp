@@ -95,14 +95,15 @@ export function detectPlateaus(workouts: WorkoutDocument[]): string[] {
 const statusOf = (value: number, range: Range): VolumeStatus =>
   value < range.min ? 'low' : value > range.max ? 'high' : 'optimal';
 
+const MUSCLE_GROUPS: MuscleGroup[][] = [
+  ['chest', 'front_delts', 'side_delts', 'triceps'],
+  ['back', 'rear_delts', 'biceps'],
+  ['quads', 'hamstrings', 'glutes', 'calves'],
+];
+
 function findNeglected(sets: WorkoutSet[], totals: Record<MuscleGroup, number>): MuscleGroup[] {
-  const groups: MuscleGroup[][] = [
-    ['chest', 'front_delts', 'side_delts', 'triceps'],
-    ['back', 'rear_delts', 'biceps'],
-    ['quads', 'hamstrings', 'glutes', 'calves'],
-  ];
   const trained = new Set(sets.flatMap((s) => (s.externalExercise ?? findExercise(s.exerciseId))?.primaryMuscles ?? []));
-  return groups
+  return MUSCLE_GROUPS
     .filter((g) => g.some((m) => trained.has(m)))
     .flat()
     .filter((m) => totals[m] === 0);

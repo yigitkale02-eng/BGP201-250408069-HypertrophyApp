@@ -1,8 +1,8 @@
 import type { Exercise, EquipmentTag, MuscleGroup, ExperienceLevel } from '../types';
-import names from './seriesNames.json';
-type Family = keyof typeof names;
+import SERIES_NAMES from './seriesNames.json';
+type Family = keyof typeof SERIES_NAMES;
 type Pattern = [MuscleGroup[], MuscleGroup[], string];
-const patterns: Record<Family, Pattern> = {
+const PATTERNS: Record<Family, Pattern> = {
   incline: [
     ['chest'],
     ['front_delts', 'triceps'],
@@ -118,7 +118,7 @@ const patterns: Record<Family, Pattern> = {
   ],
 };
 // Aynı hareketin daha önce kaydedilmiş kimliği ve fotoğrafları korunur.
-const aliases: Record<string, string> = {
+const ALIASES: Record<string, string> = {
   'Smith Machine Incline Bench Press': 'smith_incline',
   'Incline Bench Press': 'incline_bb',
   'Dumbbell Incline Chest Press': 'incline_db',
@@ -215,10 +215,10 @@ export function mergeSeries(db: Exercise[]) {
   const byName = new Map(db.map((e) => [key(e.name), e]));
   const keyed = new Map(db.map((e) => [e.id, e]));
   const series: Exercise[] = [];
-  for (const f of Object.keys(names) as Family[]) {
-    for (const name of names[f]) {
-      const match = keyed.get(aliases[name]) ?? byName.get(key(name));
-      const [main, secondary, description] = patterns[f];
+  for (const f of Object.keys(SERIES_NAMES) as Family[]) {
+    for (const name of SERIES_NAMES[f]) {
+      const match = keyed.get(ALIASES[name]) ?? byName.get(key(name));
+      const [main, secondary, description] = PATTERNS[f];
       const equipment = tools(name);
       const weighted = name === 'Weighted Dips',
         step = name === 'Dumbbell Back Stepping Lunge';

@@ -3,19 +3,19 @@ import { File, Paths } from 'expo-file-system';
 import { readLocal, writeLocal } from './local';
 
 const keyFor = (uid: string) => 'avatar.' + uid;
-const ownedName = /^kalefit-avatar-\d+-[a-z0-9]+\.(jpg|jpeg|png|webp|heic|heif|avif|gif)$/;
+const OWNED_NAME = /^kalefit-avatar-\d+-[a-z0-9]+\.(jpg|jpeg|png|webp|heic|heif|avif|gif)$/;
 
 export async function loadAvatar(uid: string) {
   const value = await readLocal(keyFor(uid), '');
   if (Platform.OS === 'web') return value.startsWith('data:image/jpeg;base64,') ? value : '';
   // Only store the relative filename. The app directory can move on iOS.
-  if (!ownedName.test(value)) return '';
+  if (!OWNED_NAME.test(value)) return '';
   const file = new File(Paths.document, value);
   return file.exists ? file.uri : '';
 }
 
 function removeCopy(name: string) {
-  if (!ownedName.test(name)) return;
+  if (!OWNED_NAME.test(name)) return;
   try {
     const old = new File(Paths.document, name);
     if (old.exists) old.delete();

@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Image, View, Text, Pressable, useWindowDimensions } from 'react-native';
 import { U, C } from '../constants/theme';
-import { angles, loadPhotos, savePhoto, type Angle } from '../services/photos';
+import { ANGLES, loadPhotos, savePhoto, type Angle } from '../services/photos';
 import { Icon, Sheet, Button } from './Ui';
 import { PhotoSources } from './PhotoSources';
 import { useAuth } from '../context/AuthContext';
@@ -66,7 +66,7 @@ function Album({ uid, date }: { uid: string; date: string }) {
   return (
     <View style={{ gap: 9 }}>
       <View style={U.row}>
-        {angles.map((slot) => (
+        {ANGLES.map((slot) => (
           <Pressable
             key={slot}
             accessibilityRole="button"

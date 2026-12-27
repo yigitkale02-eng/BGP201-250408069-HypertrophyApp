@@ -25,13 +25,14 @@ export const GROUPS: Metric[][] = [
 ];
 export const GROUP_NAMES = ['Üst vücut', 'Gövde', 'Alt vücut'];
 export const unit = (m: Metric) => (m === 'weight' ? 'kg' : m === 'fat' ? '%' : 'cm');
+const SYMMETRY_PAIRS: [Metric, Metric, string][] = [
+  ['armL', 'armR', 'Kol'],
+  ['thighL', 'thighR', 'Bacak'],
+  ['calfL', 'calfR', 'Baldır'],
+];
+
 export function symmetry(rows: Measurement[]) {
-  const pairs: [Metric, Metric, string][] = [
-    ['armL', 'armR', 'Kol'],
-    ['thighL', 'thighR', 'Bacak'],
-    ['calfL', 'calfR', 'Baldır'],
-  ];
-  return pairs.flatMap(([left, right, label]) => {
+  return SYMMETRY_PAIRS.flatMap(([left, right, label]) => {
     const row = rows.find((r) => r[left] && r[right]);
     if (!row) return [];
     const a = Number(row[left]),

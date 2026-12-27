@@ -8,7 +8,7 @@ import { Icon, type IconName } from './Ui';
 import {
   difficulty,
   equipmentText,
-  intensity,
+  INTENSITY,
   isStatic,
   lengthNote,
   lengthType,
@@ -88,7 +88,7 @@ export function ExerciseDetails({ ex: e, item }: { ex: Exercise; item: ProgramEx
           heat={heat}
           onPick={(z) => {
             const label = zoneName(z);
-            const strength = intensity.find((s) => s.color === (heat[label] ?? heat[z.muscle]));
+            const strength = INTENSITY.find((s) => s.color === (heat[label] ?? heat[z.muscle]));
             setSelected(label + ' · ' + (strength?.title ?? 'Bu harekette işaretlenmemiş'));
           }}
         />
@@ -96,7 +96,7 @@ export function ExerciseDetails({ ex: e, item }: { ex: Exercise; item: ProgramEx
           {selected || 'Kas adını görmek için dokun'}
         </Text>
         <View style={[U.wrap, U.center]}>
-          {intensity.map(({ color, title }) => (
+          {INTENSITY.map(({ color, title }) => (
             <View key={title} style={[U.row, { gap: 5 }]}>
               <View style={{ width: 11, height: 11, borderRadius: 7, backgroundColor: color }} />
               <Text style={[U.small, { color: C.white }]}>{title}</Text>

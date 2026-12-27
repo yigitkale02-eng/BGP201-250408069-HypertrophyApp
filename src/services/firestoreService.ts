@@ -1,6 +1,6 @@
 import { addDoc, collection, deleteDoc, doc, onSnapshot, query, setDoc, updateDoc, where } from 'firebase/firestore';
 import type { UserProfile, WorkoutDocument, WorkoutProgram, WorkoutSet } from '../types';
-import { db } from './firebase';
+import { FIRESTORE_DB } from './firebase';
 
 export function firestoreErrorMessage(error: unknown): string {
   const code =
@@ -12,9 +12,9 @@ export function firestoreErrorMessage(error: unknown): string {
 }
 
 export const saveProfile = (uid: string, profile: UserProfile): Promise<void> =>
-  setDoc(doc(db, 'users', uid), { profile }, { mergeFields: ['profile'] });
+  setDoc(doc(FIRESTORE_DB, 'users', uid), { profile }, { mergeFields: ['profile'] });
 export const saveProgram = (uid: string, program: WorkoutProgram | null): Promise<void> =>
-  setDoc(doc(db, 'users', uid), { program }, { mergeFields: ['program'] });
+  setDoc(doc(FIRESTORE_DB, 'users', uid), { program }, { mergeFields: ['program'] });
 
 export const watchUserDocument = (
   uid: string,
@@ -22,7 +22,7 @@ export const watchUserDocument = (
   onError: (error: unknown) => void,
 ) =>
   onSnapshot(
-    doc(db, 'users', uid),
+    doc(FIRESTORE_DB, 'users', uid),
     (snap) => {
       if (!snap.exists()) {
         onChange(null, null);
@@ -35,10 +35,10 @@ export const watchUserDocument = (
   );
 
 export const addWorkout = async (workout: Omit<WorkoutDocument, 'id'>): Promise<string> =>
-  (await addDoc(collection(db, 'workouts'), workout)).id;
+  (await addDoc(collection(FIRESTORE_DB, 'workouts'), workout)).id;
 export const updateWorkoutSets = (id: string, sets: WorkoutSet[]): Promise<void> =>
-  updateDoc(doc(db, 'workouts', id), { sets });
-export const deleteWorkout = (id: string): Promise<void> => deleteDoc(doc(db, 'workouts', id));
+  updateDoc(doc(FIRESTORE_DB, 'workouts', id), { sets });
+export const deleteWorkout = (id: string): Promise<void> => deleteDoc(doc(FIRESTORE_DB, 'workouts', id));
 
 export const watchWorkouts = (
   uid: string,
@@ -46,7 +46,7 @@ export const watchWorkouts = (
   onError: (error: unknown) => void,
 ) =>
   onSnapshot(
-    query(collection(db, 'workouts'), where('userId', '==', uid)),
+    query(collection(FIRESTORE_DB, 'workouts'), where('userId', '==', uid)),
     (snap) => {
       const list = snap.docs.map((d) => ({ ...(d.data() as Omit<WorkoutDocument, 'id'>), id: d.id }));
       onChange(list.sort((a, b) => b.date.localeCompare(a.date)));

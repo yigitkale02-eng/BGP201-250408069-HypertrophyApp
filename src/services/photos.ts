@@ -2,8 +2,8 @@ import { Platform } from 'react-native';
 import { File, Paths } from 'expo-file-system';
 import { readLocal, writeLocal } from './local';
 
-export const angles = ['Ön', 'Yan', 'Arka'] as const;
-export type Angle = (typeof angles)[number];
+export const ANGLES = ['Ön', 'Yan', 'Arka'] as const;
+export type Angle = (typeof ANGLES)[number];
 type Album = Partial<Record<Angle, string>>;
 const keyFor = (uid: string, date: string) => 'photo.' + uid + '.' + date;
 
@@ -25,7 +25,7 @@ function discard(value?: string) {
 
 function resolve(album: Album): Album {
   const result: Album = {};
-  for (const angle of angles) {
+  for (const angle of ANGLES) {
     const value = album[angle];
     if (!value) continue;
     if (Platform.OS === 'web') {

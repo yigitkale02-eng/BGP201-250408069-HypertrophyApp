@@ -5,7 +5,7 @@ import { VideoView, useVideoPlayer } from 'expo-video';
 import { C, U } from '../constants/theme';
 import { Icon } from './Ui';
 
-const variants: Record<string, string> = {
+const VARIANTS: Record<string, string> = {
   'kf-hangpowercleanpushpress': 'Tek kol dambıl varyasyonu',
   'kf-singlelegglutefocusedextension': '45° dambıl varyasyonu',
 };
@@ -65,7 +65,7 @@ export function QuickClip({
         ]}
       >
         <Icon name={isPlaying ? 'pause' : 'play'} size={14} />
-        <Text style={[U.small, { color: C.white }]}>{variants[id] ?? 'Kısa önizleme'}</Text>
+        <Text style={[U.small, { color: C.white }]}>{VARIANTS[id] ?? 'Kısa önizleme'}</Text>
       </Pressable>
     </View>
   );

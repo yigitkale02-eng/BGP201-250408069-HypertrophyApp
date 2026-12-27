@@ -1,13 +1,13 @@
 import { mergeSeries } from '../series';
-import { EXERCISE_DATABASE as base, MUSCLE_LABELS } from './base';
+import { EXERCISE_DATABASE as BASE_EXERCISES, MUSCLE_LABELS } from './base';
 import { BACK_ARM_EXERCISES } from './backArms';
 import { CHEST_SHOULDER_EXERCISES } from './chestShoulders';
 import { LEG_CORE_EXERCISES } from './legsCore';
-import catalog from '../catalog.json';
+import CATALOG from '../catalog.json';
 import type { EquipmentTag, Exercise, MuscleGroup } from '../../types';
 
 export { MUSCLE_LABELS };
-export const CORE = [...base, ...CHEST_SHOULDER_EXERCISES, ...BACK_ARM_EXERCISES, ...LEG_CORE_EXERCISES];
+export const CORE = [...BASE_EXERCISES, ...CHEST_SHOULDER_EXERCISES, ...BACK_ARM_EXERCISES, ...LEG_CORE_EXERCISES];
 const MUSCLE_MAP: Record<string, MuscleGroup> = {
   abdominals: 'abs',
   abductors: 'glutes',
@@ -39,7 +39,7 @@ const EQUIPMENT: Record<string, EquipmentTag> = {
   'foam roll': 'roller',
   kettlebells: 'kettlebell',
 };
-function convert(row: (typeof catalog)[number]): Exercise {
+function convert(row: (typeof CATALOG)[number]): Exercise {
   const groups = (labels: string[]) =>
     Array.from(
       new Set(
@@ -84,7 +84,7 @@ function convert(row: (typeof catalog)[number]): Exercise {
 }
 export const EXERCISE_DATABASE: Exercise[] = mergeSeries([
   ...CORE,
-  ...catalog.map(convert).filter((e) => e.primaryMuscles.length > 0),
+  ...CATALOG.map(convert).filter((e) => e.primaryMuscles.length > 0),
 ]);
 const BY_ID = new Map(EXERCISE_DATABASE.map((e) => [e.id, e]));
 export const findExercise = (id: string) => BY_ID.get(id);

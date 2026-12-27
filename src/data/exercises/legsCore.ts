@@ -1,5 +1,5 @@
 import { createCatalog, type ExerciseSpec } from './factory';
-const legsCore: ExerciseSpec[] = [
+const LEG_CORE_SPECS: ExerciseSpec[] = [
   {id:'conventional_deadlift',name:'Conventional Deadlift',primary:['glutes','hamstrings'],secondary:['quads','back','forearms','lower_back'],equipment:['barbell'],pattern:'hipHinge',variation:'deadlift',profile:'balanced',mechanics:'compound',tension:10,stability:5,contraindications:['lower_back'],description:'Yerden barbell deadlift; barı bacağa yakın tut, omurgayı nötrle ve kontrollü ayağa kalk.'},
   {id:'sumo_deadlift',name:'Sumo Deadlift',primary:['glutes','adductors'],secondary:['hamstrings','quads','back'],equipment:['barbell'],pattern:'hipHinge',variation:'deadlift',profile:'balanced',mechanics:'compound',tension:9,stability:5,contraindications:['lower_back'],description:'Geniş duruş deadlift; dizleri ayak yönünde takip ettir ve zemini iterek yüksel.'},
   {id:'pause_back_squat',name:'Paused Back Squat',primary:['quads'],secondary:['glutes','adductors','abs'],equipment:['barbell'],pattern:'squat',variation:'squat',profile:'balanced',mechanics:'compound',tension:9,stability:5,contraindications:['knee','lower_back'],description:'Alt pozisyonda kısa kontrollü duraklamalı squat; dengeni kaybetmeden yüksel.'},
@@ -29,4 +29,4 @@ const legsCore: ExerciseSpec[] = [
   {id:'cable_pallof_hold',name:'Tall-Kneeling Pallof Hold',primary:['obliques'],secondary:['abs'],equipment:['cable'],pattern:'trunkRotation',variation:'anti_rotation',profile:'balanced',mechanics:'isolation',tension:6,stability:5,description:'Diz üstünde kabloyu göğüsten uzağa tut; gövdenin dönmesine diren.'},
   {id:'side_plank',name:'Side Plank',primary:['obliques'],secondary:['abs','glutes'],equipment:['bodyweight'],pattern:'trunkBrace',variation:'core_brace',profile:'balanced',mechanics:'isolation',tension:6,stability:5,description:'Yan plankte omuz, kalça ve ayak bileğini hizala; nefes almayı sürdür.'},
 ];
-export const LEG_CORE_EXERCISES = createCatalog(legsCore);
+export const LEG_CORE_EXERCISES = createCatalog(LEG_CORE_SPECS);

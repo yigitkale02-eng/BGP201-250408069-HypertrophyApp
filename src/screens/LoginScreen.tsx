@@ -17,7 +17,7 @@ import { Action, Button, Field, Logo, Icon } from '../components/Ui';
 import { C, U } from '../constants/theme';
 import { useAuth } from '../context/AuthContext';
 import { validateCredentials } from '../utils/validation';
-import { hasFirebaseConfig } from '../services/firebase';
+import { HAS_FIREBASE_CONFIG } from '../services/firebase';
 import { resetPassword } from '../services/authService';
 export function Account({ creating = false }: { creating?: boolean }) {
   const { visit, login, register, loginGender, chooseGender } = useAuth();
@@ -49,7 +49,7 @@ export function Account({ creating = false }: { creating?: boolean }) {
         (check.errors.email ? emailInput : passwordInput).current?.focus();
         return setMessage(check.errors.email ?? check.errors.password ?? 'Alanları kontrol et.');
       }
-      if (!hasFirebaseConfig) return setMessage('Bu kurulumda Firebase ayarları eksik. Misafir olarak devam edebilirsin.');
+      if (!HAS_FIREBASE_CONFIG) return setMessage('Bu kurulumda Firebase ayarları eksik. Misafir olarak devam edebilirsin.');
       if (action === 'reset') {
         await resetPassword(email.trim());
         setMessage('Kayıtlı adres için gelen kutunu kontrol et.');

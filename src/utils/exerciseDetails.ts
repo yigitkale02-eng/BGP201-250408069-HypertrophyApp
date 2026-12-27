@@ -3,7 +3,7 @@ import { EQUIP, MUSCLE } from '../constants/labels';
 import { C } from '../constants/palette';
 import { stationFor } from '../data/stations';
 import { skill } from '../data/series';
-export const intensity = [
+export const INTENSITY = [
   { color: C.red, title: 'Ana kas' },
   { color: C.coral, title: 'Çok yüksek' },
   { color: C.gold, title: 'Yüksek' },
@@ -28,6 +28,14 @@ export function lengthType(e: Exercise) {
     return 'Kısa';
   return e.source && !e.series ? 'Değişken' : 'Dengeli';
 }
+const LENGTH_NOTES = {
+  Sabit: 'Hedef kaslar seçilen eklem açısını korumaya çalışır. Kas boyu duruşa göre değişir.',
+  Uzun: 'Hareketin kasın gerildiği bölümünde yüklenme öne çıkabilir.',
+  Kısa: 'Kasın kısaldığı ve sıkıştığı bölüm öne çıkabilir.',
+  Dengeli: 'Gerilme ve kısalma evreleri birlikte çalışılır. Direnç yönü ve hareket açıklığı vurguyu değiştirir.',
+  Değişken: 'Bu varyasyon için baskın bir kas boyu belirtilmemiş. Eklem açısı ve yükün yönü belirleyicidir.',
+};
+
 export function lengthNote(e: Exercise) {
   const main = e.primaryMuscles.map((m) => MUSCLE[m]).join(' ve ');
   if (e.name === 'Weighted Dips')
@@ -42,16 +50,9 @@ export function lengthNote(e: Exercise) {
     return 'Üst kol gövdenin gerisinde ve dirsek açıkken biceps uzun konumdadır. Dirsek bükülürken kısalır.';
   if (e.series === 'tri' && /overhead/i.test(e.name))
     return 'Kol baş üzerindeyken tricepsin uzun başı daha uzun konumdadır. Dirsek açılırken kas kısalır.';
-  const notes = {
-    Sabit: 'Hedef kaslar seçilen eklem açısını korumaya çalışır. Kas boyu duruşa göre değişir.',
-    Uzun: 'Hareketin kasın gerildiği bölümünde yüklenme öne çıkabilir.',
-    Kısa: 'Kasın kısaldığı ve sıkıştığı bölüm öne çıkabilir.',
-    Dengeli: 'Gerilme ve kısalma evreleri birlikte çalışılır. Direnç yönü ve hareket açıklığı vurguyu değiştirir.',
-    Değişken: 'Bu varyasyon için baskın bir kas boyu belirtilmemiş. Eklem açısı ve yükün yönü belirleyicidir.',
-  };
-  return main + ' · ' + notes[lengthType(e)];
+  return main + ' · ' + LENGTH_NOTES[lengthType(e)];
 }
-const equipmentRules: [RegExp, string][] = [
+const EQUIPMENT_RULES: [RegExp, string][] = [
   [/^Single Leg Glute Focused Extension$/i, 'Sırt ekstansiyonu sehpası'],
   [/^Single Arm DB Hang Power Clean/i, 'Tek dambıl'],
   [/^Barbell Ab Rollout$/i, 'Halter ve iki eş çaplı plaka'],
@@ -98,7 +99,7 @@ const equipmentRules: [RegExp, string][] = [
   [/^hip thruster$/i, 'Hip thrust makinesi'],
 ];
 export function equipmentText(e: Exercise) {
-  const rule = equipmentRules.find(([pattern]) => pattern.test(e.name));
+  const rule = EQUIPMENT_RULES.find(([pattern]) => pattern.test(e.name));
   if (rule) return rule[1];
   const tools = e.equipment.map((k) => EQUIP[k]);
   if (/GHD/i.test(e.name)) tools.push('GHD sehpası');
@@ -114,7 +115,7 @@ export function muscleColors(e: Exercise): Record<string, string> {
   const colors: Record<string, string> = {};
   const set = (tier: number, ...keys: MuscleGroup[]) =>
     keys.forEach((k) => {
-      colors[k] = intensity[tier].color;
+      colors[k] = INTENSITY[tier].color;
     });
   set(4, ...e.secondaryMuscles);
   set(3, ...e.secondaryMuscles.filter((k) => !['forearms', 'abs', 'lower_back', 'calves'].includes(k)));

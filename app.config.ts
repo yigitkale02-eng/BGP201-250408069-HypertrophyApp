@@ -1,5 +1,5 @@
 import type { ExpoConfig } from 'expo/config';
-const config: ExpoConfig = {
+const APP_CONFIG: ExpoConfig = {
   name: 'KaleFit',
   slug: 'BGP201-250408069-HypertrophyApp',
   scheme: 'kalefit',
@@ -33,4 +33,4 @@ const config: ExpoConfig = {
   },
   web: { favicon: './assets/favicon.png', bundler: 'metro' },
 };
-export default config;
+export default APP_CONFIG;
