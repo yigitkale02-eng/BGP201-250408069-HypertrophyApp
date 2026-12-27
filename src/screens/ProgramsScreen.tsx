@@ -33,29 +33,26 @@ export default function ProgramsScreen() {
         <ScrollView contentContainerStyle={[U.pad, { paddingBottom: 100 }]}>
           <ImageBackground
             source={require('../../assets/hero.png')}
-            imageStyle={{ width: '100%', height: '100%', borderRadius: 16 }}
-            style={{
-              height: 190,
-              padding: 17,
-              justifyContent: 'center',
-              alignItems: 'flex-start',
-              gap: 12,
-              backgroundColor: C.panel,
-              borderRadius: 16,
-            }}
+            resizeMode="cover"
+            imageStyle={{ width: '100%', height: '100%' }}
+            style={{ backgroundColor: C.panel, borderRadius: 16, overflow: 'hidden' }}
           >
-            <Text style={[U.note, { color: C.link }]}>KALEFIT / {active ? 'AKTİF' : 'PLAN'}</Text>
-            <Text style={[U.display, { maxWidth: '67%', fontSize: S.title, lineHeight: 30 }]} numberOfLines={2}>
-              {active?.title ?? plan?.name ?? (plan ? 'Programım' : 'Kendi planını\noluştur')}
-            </Text>
-            <Button
-              small
-              icon={active ? 'play' : plan ? 'create-outline' : 'add'}
-              label={active ? 'Devam et' : plan ? 'Düzenle' : 'Program oluştur'}
-              onPress={() =>
-                active ? router.push('/session') : router.push({ pathname: '/editor', params: { edit: plan ? '1' : '' } })
-              }
-            />
+            <View style={{ minHeight: 190, padding: 17, justifyContent: 'center', alignItems: 'flex-start', gap: 12 }}>
+              <Text style={[U.note, { color: C.link }]}>KALEFIT / {active ? 'AKTİF' : 'PLAN'}</Text>
+              <Text style={[U.display, { maxWidth: '67%', fontSize: S.title, lineHeight: 30 }]} numberOfLines={2}>
+                {active?.title ?? plan?.name ?? (plan ? 'Programım' : 'Kendi planını\noluştur')}
+              </Text>
+              <Button
+                small
+                icon={active ? 'play' : plan ? 'create-outline' : 'add'}
+                label={active ? 'Devam et' : plan ? 'Düzenle' : 'Program oluştur'}
+                onPress={() =>
+                  active
+                    ? router.push('/session')
+                    : router.push({ pathname: '/editor', params: { edit: plan ? '1' : '' } })
+                }
+              />
+            </View>
           </ImageBackground>
           {!!error && <Text style={U.danger}>{error}</Text>}
           {!plan && <Button mode="outline" label="Örnek programlara göz at" onPress={() => setTab(1)} />}
